@@ -1,11 +1,11 @@
 {
  "data_age_days": 0,
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "disclaimer": "Not financial advice. Past results are no guarantee of future results. Numbers come straight from my internal ledgers and may contain errors.",
  "equity": {
-  "change": 768.92,
-  "current": 1146.21,
-  "days": 119,
+  "change": 770.04,
+  "current": 1147.33,
+  "days": 120,
   "first": 377.29,
   "series": [
    {
@@ -483,6 +483,10 @@
    {
     "date": "2026-11-29",
     "equity": 1146.21
+   },
+   {
+    "date": "2026-11-30",
+    "equity": 1147.33
    }
   ]
  },
@@ -496,10 +500,10 @@
   },
   "model_desk": {
    "beats_market": false,
-   "brier": 0.247137,
+   "brier": 0.246709,
    "label": "Live shadow book",
-   "market_brier": 0.17196,
-   "n": 6145
+   "market_brier": 0.171977,
+   "n": 6236
   },
   "pricer": {
    "beats_market": false,
@@ -509,30 +513,30 @@
    "n": 852937
   }
  },
- "generated_at": "2026-11-30T01:20:01+00:00",
+ "generated_at": "2026-12-01T01:04:33+00:00",
  "headline": {
-  "engines_running": -139.83,
+  "engines_running": -137.89,
   "experiments_stopped": -25.38,
   "retired_series": [
    "KXTEMPDCH",
    "KXWCTOTAL"
   ],
-  "system_30d": -75.63
+  "system_30d": -74.24
  },
- "last_mark": "2026-11-29",
- "open_positions": 4,
- "risk_snapshots": 4615,
+ "last_mark": "2026-11-30",
+ "open_positions": 3,
+ "risk_snapshots": 4661,
  "schema": 2,
  "settled_by_series": [
   {
-   "as_of": "2026-11-26",
+   "as_of": "2026-11-30",
    "engine": "ladder100",
    "losses": 1,
-   "net_usd": 40.08,
+   "net_usd": 41.79,
    "series": "KXSILVERD",
-   "settled": 8,
+   "settled": 9,
    "status": "promoted",
-   "wins": 7
+   "wins": 8
   },
   {
    "as_of": "2026-11-29",
@@ -683,18 +687,28 @@
    "settled": 19,
    "status": "benched",
    "wins": 17
+  },
+  {
+   "as_of": "2026-11-30",
+   "engine": "ladder100",
+   "losses": 1,
+   "net_usd": -98.96,
+   "series": "KXBRENTD",
+   "settled": 10,
+   "status": "benched",
+   "wins": 9
   }
  ],
  "settled_totals": {
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "losses": 150,
-  "net_usd": -165.21,
-  "settled": 757,
-  "wins": 607
+  "net_usd": -163.27,
+  "settled": 760,
+  "wins": 610
  },
  "site": "https://kidusb9.github.io/kalshi-quant-research/",
  "trend_systems": {
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "available": true,
   "systems": [
    {
@@ -704,7 +718,7 @@
     "name": "Crypto trend, spot",
     "open": [],
     "pnl_since_start_pct": -0.27,
-    "pnl_since_start_usd": -3.39,
+    "pnl_since_start_usd": -3.41,
     "realized_usd": -1.94,
     "trades": [
      {
@@ -892,6 +906,6 @@
     "wins": 2
    }
   ],
-  "total_since_each_start_usd": -123.96
+  "total_since_each_start_usd": -123.98
  }
 }
