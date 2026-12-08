@@ -541,7 +541,7 @@
    "n": 852937
   }
  },
- "generated_at": "2026-12-08T01:06:47+00:00",
+ "generated_at": "2026-12-08T01:20:02+00:00",
  "headline": {
   "engines_running": -125.57,
   "experiments_stopped": -25.38,
@@ -553,7 +553,7 @@
  },
  "last_mark": "2026-12-07",
  "open_positions": 4,
- "risk_snapshots": 4976,
+ "risk_snapshots": 4977,
  "schema": 2,
  "settled_by_series": [
   {
@@ -746,7 +746,7 @@
     "name": "Crypto trend, spot",
     "open": [],
     "pnl_since_start_pct": -0.28,
-    "pnl_since_start_usd": -3.53,
+    "pnl_since_start_usd": -3.52,
     "realized_usd": -1.94,
     "trades": [
      {
@@ -934,6 +934,6 @@
     "wins": 2
    }
   ],
-  "total_since_each_start_usd": -123.78
+  "total_since_each_start_usd": -123.77
  }
 }
