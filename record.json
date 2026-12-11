@@ -553,7 +553,7 @@
    "n": 852937
   }
  },
- "generated_at": "2026-12-11T01:10:03+00:00",
+ "generated_at": "2026-12-11T01:20:02+00:00",
  "headline": {
   "engines_running": -118.77,
   "experiments_stopped": -25.38,
@@ -565,7 +565,7 @@
  },
  "last_mark": "2026-12-10",
  "open_positions": 3,
- "risk_snapshots": 5110,
+ "risk_snapshots": 5111,
  "schema": 2,
  "settled_by_series": [
   {
