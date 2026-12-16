@@ -1,11 +1,11 @@
 {
  "data_age_days": 0,
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "disclaimer": "Not financial advice. Past results are no guarantee of future results. Numbers come straight from my internal ledgers and may contain errors.",
  "equity": {
-  "change": 806.5,
-  "current": 1183.79,
-  "days": 134,
+  "change": 821.17,
+  "current": 1198.46,
+  "days": 135,
   "first": 377.29,
   "series": [
    {
@@ -543,23 +543,27 @@
    {
     "date": "2026-12-14",
     "equity": 1183.79
+   },
+   {
+    "date": "2026-12-15",
+    "equity": 1198.46
    }
   ]
  },
  "forecast_scores": {
   "analyst": {
    "beats_market": false,
-   "brier": 0.159451,
+   "brier": 0.158958,
    "label": "Language model",
-   "market_brier": 0.071631,
-   "n": 9168
+   "market_brier": 0.071435,
+   "n": 9199
   },
   "model_desk": {
    "beats_market": false,
-   "brier": 0.243148,
+   "brier": 0.242675,
    "label": "Live shadow book",
-   "market_brier": 0.170148,
-   "n": 7059
+   "market_brier": 0.170328,
+   "n": 7115
   },
   "pricer": {
    "beats_market": false,
@@ -569,30 +573,30 @@
    "n": 852937
   }
  },
- "generated_at": "2026-12-15T01:20:02+00:00",
+ "generated_at": "2026-12-16T01:03:14+00:00",
  "headline": {
-  "engines_running": -115.6,
+  "engines_running": -109.81,
   "experiments_stopped": -25.38,
   "retired_series": [
    "KXTEMPDCH",
    "KXWCTOTAL"
   ],
-  "system_30d": 100.98
+  "system_30d": 109.48
  },
- "last_mark": "2026-12-14",
+ "last_mark": "2026-12-15",
  "open_positions": 1,
- "risk_snapshots": 5290,
+ "risk_snapshots": 5336,
  "schema": 2,
  "settled_by_series": [
   {
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-14",
    "engine": "ladder100",
    "losses": 1,
-   "net_usd": 56.9,
+   "net_usd": 57.75,
    "series": "KXSILVERD",
-   "settled": 15,
+   "settled": 16,
    "status": "promoted",
-   "wins": 14
+   "wins": 15
   },
   {
    "as_of": "2026-11-29",
@@ -725,46 +729,46 @@
    "wins": 19
   },
   {
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-14",
    "engine": "ladder100",
    "losses": 2,
-   "net_usd": -33.35,
+   "net_usd": -33.28,
    "series": "KXGOLDD",
-   "settled": 18,
+   "settled": 19,
    "status": "benched",
-   "wins": 16
+   "wins": 17
   },
   {
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-14",
    "engine": "ladder100",
    "losses": 3,
-   "net_usd": -83.0,
+   "net_usd": -82.93,
    "series": "KXWTI",
-   "settled": 28,
+   "settled": 29,
    "status": "benched",
-   "wins": 25
+   "wins": 26
   },
   {
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-14",
    "engine": "ladder100",
    "losses": 1,
-   "net_usd": -98.39,
+   "net_usd": -98.2,
    "series": "KXBRENTD",
-   "settled": 14,
+   "settled": 15,
    "status": "benched",
-   "wins": 13
+   "wins": 14
   }
  ],
  "settled_totals": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-14",
   "losses": 155,
-  "net_usd": -140.98,
-  "settled": 798,
-  "wins": 643
+  "net_usd": -135.19,
+  "settled": 804,
+  "wins": 649
  },
  "site": "https://kidusb9.github.io/kalshi-quant-research/",
  "trend_systems": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "available": true,
   "systems": [
    {
@@ -774,7 +778,7 @@
     "name": "Crypto trend, spot",
     "open": [],
     "pnl_since_start_pct": -0.28,
-    "pnl_since_start_usd": -3.54,
+    "pnl_since_start_usd": -3.55,
     "realized_usd": -1.94,
     "trades": [
      {
@@ -901,11 +905,11 @@
     "open": [
      {
       "asset": "SGOV",
-      "unrealized_usd": 0.0
+      "unrealized_usd": 0.04
      }
     ],
-    "pnl_since_start_pct": -20.81,
-    "pnl_since_start_usd": -104.02,
+    "pnl_since_start_pct": -20.8,
+    "pnl_since_start_usd": -103.98,
     "realized_usd": -105.27,
     "trades": [
      {
@@ -962,6 +966,6 @@
     "wins": 2
    }
   ],
-  "total_since_each_start_usd": -123.44
+  "total_since_each_start_usd": -123.41
  }
 }
