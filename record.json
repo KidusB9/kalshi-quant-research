@@ -564,10 +564,10 @@
   },
   "model_desk": {
    "beats_market": false,
-   "brier": 0.243157,
+   "brier": 0.243124,
    "label": "Live shadow book",
-   "market_brier": 0.170391,
-   "n": 7167
+   "market_brier": 0.170369,
+   "n": 7168
   },
   "pricer": {
    "beats_market": false,
@@ -577,7 +577,7 @@
    "n": 852937
   }
  },
- "generated_at": "2026-12-17T01:01:09+00:00",
+ "generated_at": "2026-12-17T01:20:02+00:00",
  "headline": {
   "engines_running": -95.1,
   "experiments_stopped": -25.38,
@@ -589,7 +589,7 @@
  },
  "last_mark": "2026-12-16",
  "open_positions": 0,
- "risk_snapshots": 5381,
+ "risk_snapshots": 5382,
  "schema": 2,
  "settled_by_series": [
   {
