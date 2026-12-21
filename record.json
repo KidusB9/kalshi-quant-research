@@ -1,11 +1,11 @@
 {
  "data_age_days": 0,
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "disclaimer": "Not financial advice. Past results are no guarantee of future results. Numbers come straight from my internal ledgers and may contain errors.",
  "equity": {
-  "change": 826.03,
-  "current": 1203.32,
-  "days": 139,
+  "change": 826.02,
+  "current": 1203.31,
+  "days": 140,
   "first": 377.29,
   "series": [
    {
@@ -563,23 +563,27 @@
    {
     "date": "2026-12-19",
     "equity": 1203.32
+   },
+   {
+    "date": "2026-12-20",
+    "equity": 1203.31
    }
   ]
  },
  "forecast_scores": {
   "analyst": {
    "beats_market": false,
-   "brier": 0.158411,
+   "brier": 0.158359,
    "label": "Language model",
-   "market_brier": 0.071574,
-   "n": 9269
+   "market_brier": 0.071551,
+   "n": 9272
   },
   "model_desk": {
    "beats_market": false,
-   "brier": 0.242782,
+   "brier": 0.242885,
    "label": "Live shadow book",
-   "market_brier": 0.169986,
-   "n": 7361
+   "market_brier": 0.169958,
+   "n": 7367
   },
   "pricer": {
    "beats_market": false,
@@ -589,7 +593,7 @@
    "n": 852937
   }
  },
- "generated_at": "2026-12-20T01:20:02+00:00",
+ "generated_at": "2026-12-21T01:01:14+00:00",
  "headline": {
   "engines_running": -90.32,
   "experiments_stopped": -25.38,
@@ -597,11 +601,11 @@
    "KXTEMPDCH",
    "KXWCTOTAL"
   ],
-  "system_30d": 113.04
+  "system_30d": 108.89
  },
- "last_mark": "2026-12-19",
- "open_positions": 0,
- "risk_snapshots": 5518,
+ "last_mark": "2026-12-20",
+ "open_positions": 1,
+ "risk_snapshots": 5563,
  "schema": 2,
  "settled_by_series": [
   {
@@ -784,7 +788,7 @@
  },
  "site": "https://kidusb9.github.io/kalshi-quant-research/",
  "trend_systems": {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "available": true,
   "systems": [
    {
@@ -794,7 +798,7 @@
     "name": "Crypto trend, spot",
     "open": [],
     "pnl_since_start_pct": -0.28,
-    "pnl_since_start_usd": -3.5,
+    "pnl_since_start_usd": -3.51,
     "realized_usd": -1.94,
     "trades": [
      {
@@ -982,6 +986,6 @@
     "wins": 2
    }
   ],
-  "total_since_each_start_usd": -124.45
+  "total_since_each_start_usd": -124.46
  }
 }
