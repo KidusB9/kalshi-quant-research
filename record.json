@@ -1,11 +1,11 @@
 {
  "data_age_days": 0,
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "disclaimer": "Not financial advice. Past results are no guarantee of future results. Numbers come straight from my internal ledgers and may contain errors.",
  "equity": {
-  "change": 826.02,
-  "current": 1203.31,
-  "days": 140,
+  "change": 827.0,
+  "current": 1204.29,
+  "days": 141,
   "first": 377.29,
   "series": [
    {
@@ -567,23 +567,27 @@
    {
     "date": "2026-12-20",
     "equity": 1203.31
+   },
+   {
+    "date": "2026-12-21",
+    "equity": 1204.29
    }
   ]
  },
  "forecast_scores": {
   "analyst": {
    "beats_market": false,
-   "brier": 0.158359,
+   "brier": 0.158274,
    "label": "Language model",
-   "market_brier": 0.071551,
-   "n": 9272
+   "market_brier": 0.071535,
+   "n": 9281
   },
   "model_desk": {
    "beats_market": false,
-   "brier": 0.242885,
+   "brier": 0.243129,
    "label": "Live shadow book",
-   "market_brier": 0.169958,
-   "n": 7367
+   "market_brier": 0.169874,
+   "n": 7427
   },
   "pricer": {
    "beats_market": false,
@@ -593,19 +597,19 @@
    "n": 852937
   }
  },
- "generated_at": "2026-12-21T01:20:02+00:00",
+ "generated_at": "2026-12-22T01:09:27+00:00",
  "headline": {
-  "engines_running": -90.32,
+  "engines_running": -90.19,
   "experiments_stopped": -25.38,
   "retired_series": [
    "KXTEMPDCH",
    "KXWCTOTAL"
   ],
-  "system_30d": 108.89
+  "system_30d": 115.12
  },
- "last_mark": "2026-12-20",
- "open_positions": 1,
- "risk_snapshots": 5563,
+ "last_mark": "2026-12-21",
+ "open_positions": 0,
+ "risk_snapshots": 5607,
  "schema": 2,
  "settled_by_series": [
   {
@@ -782,13 +786,13 @@
  "settled_totals": {
   "as_of": "2026-12-17",
   "losses": 155,
-  "net_usd": -115.7,
-  "settled": 814,
-  "wins": 659
+  "net_usd": -115.57,
+  "settled": 815,
+  "wins": 660
  },
  "site": "https://kidusb9.github.io/kalshi-quant-research/",
  "trend_systems": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "available": true,
   "systems": [
    {
@@ -798,7 +802,7 @@
     "name": "Crypto trend, spot",
     "open": [],
     "pnl_since_start_pct": -0.28,
-    "pnl_since_start_usd": -3.51,
+    "pnl_since_start_usd": -3.53,
     "realized_usd": -1.94,
     "trades": [
      {
@@ -925,11 +929,11 @@
     "open": [
      {
       "asset": "SGOV",
-      "unrealized_usd": -1.05
+      "unrealized_usd": -1.01
      }
     ],
-    "pnl_since_start_pct": -21.02,
-    "pnl_since_start_usd": -105.07,
+    "pnl_since_start_pct": -21.01,
+    "pnl_since_start_usd": -105.03,
     "realized_usd": -105.27,
     "trades": [
      {
@@ -986,6 +990,6 @@
     "wins": 2
    }
   ],
-  "total_since_each_start_usd": -124.46
+  "total_since_each_start_usd": -124.44
  }
 }
