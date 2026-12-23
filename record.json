@@ -601,7 +601,7 @@
    "n": 852937
   }
  },
- "generated_at": "2026-12-23T01:09:33+00:00",
+ "generated_at": "2026-12-23T01:20:03+00:00",
  "headline": {
   "engines_running": -89.21,
   "experiments_stopped": -25.38,
@@ -613,7 +613,7 @@
  },
  "last_mark": "2026-12-22",
  "open_positions": 0,
- "risk_snapshots": 5652,
+ "risk_snapshots": 5653,
  "schema": 2,
  "settled_by_series": [
   {
@@ -796,9 +796,204 @@
  },
  "site": "https://kidusb9.github.io/kalshi-quant-research/",
  "trend_systems": {
-  "as_of": null,
-  "available": false,
-  "systems": [],
-  "total_since_each_start_usd": null
+  "as_of": "2026-12-22",
+  "available": true,
+  "systems": [
+   {
+    "closed_trades": 6,
+    "live_since": "2026-08-20",
+    "losses": 3,
+    "name": "Crypto trend, spot",
+    "open": [],
+    "pnl_since_start_pct": -0.28,
+    "pnl_since_start_usd": -3.5,
+    "realized_usd": -1.94,
+    "trades": [
+     {
+      "asset": "BTC",
+      "date": "2026-10-14",
+      "pnl_usd": -11.04,
+      "price_usd": 81710.13,
+      "side": "SELL"
+     },
+     {
+      "asset": "BTC",
+      "date": "2026-10-09",
+      "pnl_usd": null,
+      "price_usd": 82596.66842192691,
+      "side": "BUY"
+     },
+     {
+      "asset": "ETH",
+      "date": "2026-10-07",
+      "pnl_usd": -7.32,
+      "price_usd": 2557.51,
+      "side": "SELL"
+     },
+     {
+      "asset": "ETH",
+      "date": "2026-10-03",
+      "pnl_usd": null,
+      "price_usd": 2696.65,
+      "side": "BUY"
+     },
+     {
+      "asset": "BTC",
+      "date": "2026-10-03",
+      "pnl_usd": null,
+      "price_usd": 85052.55,
+      "side": "BUY"
+     },
+     {
+      "asset": "ETH",
+      "date": "2026-10-01",
+      "pnl_usd": 9.41,
+      "price_usd": 2703.06,
+      "side": "SELL"
+     },
+     {
+      "asset": "BTC",
+      "date": "2026-10-01",
+      "pnl_usd": -1.25,
+      "price_usd": 84787.66,
+      "side": "SELL"
+     },
+     {
+      "asset": "BTC",
+      "date": "2026-09-21",
+      "pnl_usd": null,
+      "price_usd": 85553.97,
+      "side": "BUY"
+     },
+     {
+      "asset": "ETH",
+      "date": "2026-09-12",
+      "pnl_usd": null,
+      "price_usd": 2530.1,
+      "side": "BUY"
+     },
+     {
+      "asset": "BTC",
+      "date": "2026-09-10",
+      "pnl_usd": 2.16,
+      "price_usd": 76806.56545454546,
+      "side": "SELL"
+     },
+     {
+      "asset": "ETH",
+      "date": "2026-09-05",
+      "pnl_usd": 6.1,
+      "price_usd": 2479.45,
+      "side": "SELL"
+     },
+     {
+      "asset": "ETH",
+      "date": "2026-08-20",
+      "pnl_usd": null,
+      "price_usd": 2370.89,
+      "side": "BUY"
+     }
+    ],
+    "venue": "a US spot crypto exchange",
+    "wins": 3
+   },
+   {
+    "closed_trades": 1,
+    "live_since": "2026-10-11",
+    "losses": 1,
+    "name": "Crypto trend, 2x futures",
+    "open": [],
+    "pnl_since_start_pct": -1.59,
+    "pnl_since_start_usd": -15.88,
+    "realized_usd": -14.97,
+    "trades": [
+     {
+      "asset": "BTC",
+      "date": "2026-10-14",
+      "pnl_usd": -14.97,
+      "price_usd": 81620.0,
+      "side": "SELL"
+     },
+     {
+      "asset": "BTC",
+      "date": "2026-10-10",
+      "pnl_usd": null,
+      "price_usd": 82930.0,
+      "side": "BUY"
+     }
+    ],
+    "venue": "Coinbase Financial Markets",
+    "wins": 0
+   },
+   {
+    "closed_trades": 3,
+    "live_since": "2026-10-11",
+    "losses": 1,
+    "name": "Nasdaq trend, 2x fund",
+    "open": [
+     {
+      "asset": "SGOV",
+      "unrealized_usd": -1.01
+     }
+    ],
+    "pnl_since_start_pct": -21.01,
+    "pnl_since_start_usd": -105.03,
+    "realized_usd": -105.27,
+    "trades": [
+     {
+      "asset": "SGOV",
+      "date": "2026-11-16",
+      "pnl_usd": null,
+      "price_usd": 100.56,
+      "side": "BUY"
+     },
+     {
+      "asset": "QLD",
+      "date": "2026-11-13",
+      "pnl_usd": 0.66,
+      "price_usd": 79.5917,
+      "side": "SELL"
+     },
+     {
+      "asset": "QLD",
+      "date": "2026-11-12",
+      "pnl_usd": null,
+      "price_usd": 79.455,
+      "side": "BUY"
+     },
+     {
+      "asset": "SGOV",
+      "date": "2026-11-12",
+      "pnl_usd": 0.11,
+      "price_usd": 100.52,
+      "side": "SELL"
+     },
+     {
+      "asset": "SGOV",
+      "date": "2026-11-06",
+      "pnl_usd": null,
+      "price_usd": 100.4898,
+      "side": "BUY"
+     },
+     {
+      "asset": "QLD",
+      "date": "2026-11-06",
+      "pnl_usd": -106.04,
+      "price_usd": 74.61,
+      "side": "SELL"
+     },
+     {
+      "asset": "QLD",
+      "date": "2026-10-14",
+      "pnl_usd": null,
+      "price_usd": 94.95,
+      "side": "BUY"
+     }
+    ],
+    "venue": "Alpaca",
+    "wins": 2
+   }
+  ],
+  "total_since_each_start_usd": -124.41
  }
 }
