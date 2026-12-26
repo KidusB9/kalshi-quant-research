@@ -1,11 +1,11 @@
 {
  "data_age_days": 0,
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "disclaimer": "Not financial advice. Past results are no guarantee of future results. Numbers come straight from my internal ledgers and may contain errors.",
  "equity": {
-  "change": 823.26,
-  "current": 1200.55,
-  "days": 144,
+  "change": 823.44,
+  "current": 1200.73,
+  "days": 145,
   "first": 377.29,
   "series": [
    {
@@ -583,23 +583,27 @@
    {
     "date": "2026-12-24",
     "equity": 1200.55
+   },
+   {
+    "date": "2026-12-25",
+    "equity": 1200.73
    }
   ]
  },
  "forecast_scores": {
   "analyst": {
    "beats_market": false,
-   "brier": 0.158311,
+   "brier": 0.158286,
    "label": "Language model",
-   "market_brier": 0.071646,
-   "n": 9290
+   "market_brier": 0.071661,
+   "n": 9293
   },
   "model_desk": {
    "beats_market": false,
-   "brier": 0.243248,
+   "brier": 0.243099,
    "label": "Live shadow book",
-   "market_brier": 0.16985,
-   "n": 7518
+   "market_brier": 0.1697,
+   "n": 7528
   },
   "pricer": {
    "beats_market": false,
@@ -609,19 +613,19 @@
    "n": 852937
   }
  },
- "generated_at": "2026-12-25T01:20:17+00:00",
+ "generated_at": "2026-12-26T01:04:39+00:00",
  "headline": {
-  "engines_running": -94.42,
+  "engines_running": -96.13,
   "experiments_stopped": -25.38,
   "retired_series": [
    "KXTEMPDCH",
    "KXWCTOTAL"
   ],
-  "system_30d": 59.18
+  "system_30d": 53.38
  },
- "last_mark": "2026-12-24",
- "open_positions": 1,
- "risk_snapshots": 5733,
+ "last_mark": "2026-12-25",
+ "open_positions": 0,
+ "risk_snapshots": 5775,
  "schema": 2,
  "settled_by_series": [
   {
@@ -808,13 +812,13 @@
  "settled_totals": {
   "as_of": "2026-12-24",
   "losses": 156,
-  "net_usd": -119.8,
-  "settled": 821,
-  "wins": 665
+  "net_usd": -121.51,
+  "settled": 822,
+  "wins": 666
  },
  "site": "https://kidusb9.github.io/kalshi-quant-research/",
  "trend_systems": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "available": true,
   "systems": [
    {
