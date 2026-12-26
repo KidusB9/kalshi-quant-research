@@ -1,1021 +1,930 @@
 {
- "data_age_days": 0,
  "date": "2026-12-25",
- "disclaimer": "Not financial advice. Past results are no guarantee of future results. Numbers come straight from my internal ledgers and may contain errors.",
- "equity": {
-  "change": 823.44,
-  "current": 1200.73,
-  "days": 145,
-  "first": 377.29,
-  "series": [
-   {
-    "date": "2026-07-13",
-    "equity": 377.29
-   },
-   {
-    "date": "2026-07-14",
-    "equity": 423.92
-   },
-   {
-    "date": "2026-07-15",
-    "equity": 376.03
-   },
-   {
-    "date": "2026-07-16",
-    "equity": 371.81
-   },
-   {
-    "date": "2026-07-17",
-    "equity": 366.2
-   },
-   {
-    "date": "2026-07-18",
-    "equity": 348.81
-   },
-   {
-    "date": "2026-07-19",
-    "equity": 342.66
-   },
-   {
-    "date": "2026-07-20",
-    "equity": 338.27
-   },
-   {
-    "date": "2026-07-21",
-    "equity": 341.41
-   },
-   {
-    "date": "2026-07-22",
-    "equity": 338.75
-   },
-   {
-    "date": "2026-07-23",
-    "equity": 338.24
-   },
-   {
-    "date": "2026-07-24",
-    "equity": 336.98
-   },
-   {
-    "date": "2026-07-25",
-    "equity": 334.64
-   },
-   {
-    "date": "2026-07-26",
-    "equity": 320.36
-   },
-   {
-    "date": "2026-07-27",
-    "equity": 320.3
-   },
-   {
-    "date": "2026-07-28",
-    "equity": 320.09
-   },
-   {
-    "date": "2026-07-29",
-    "equity": 320.74
-   },
-   {
-    "date": "2026-07-30",
-    "equity": 321.55
-   },
-   {
-    "date": "2026-07-31",
-    "equity": 320.93
-   },
-   {
-    "date": "2026-08-01",
-    "equity": 324.26
-   },
-   {
-    "date": "2026-08-02",
-    "equity": 326.47
-   },
-   {
-    "date": "2026-08-03",
-    "equity": 328.26
-   },
-   {
-    "date": "2026-08-04",
-    "equity": 329.13
-   },
-   {
-    "date": "2026-08-05",
-    "equity": 327.75
-   },
-   {
-    "date": "2026-08-06",
-    "equity": 329.6
-   },
-   {
-    "date": "2026-08-07",
-    "equity": 328.82
-   },
-   {
-    "date": "2026-08-08",
-    "equity": 329.71
-   },
-   {
-    "date": "2026-08-09",
-    "equity": 331.81
-   },
-   {
-    "date": "2026-08-10",
-    "equity": 331.54
-   },
-   {
-    "date": "2026-08-12",
-    "equity": 331.29
-   },
-   {
-    "date": "2026-08-13",
-    "equity": 330.24
-   },
-   {
-    "date": "2026-08-22",
-    "equity": 332.21
-   },
-   {
-    "date": "2026-08-23",
-    "equity": 332.13
-   },
-   {
-    "date": "2026-08-24",
-    "equity": 330.85
-   },
-   {
-    "date": "2026-08-25",
-    "equity": 332.57
-   },
-   {
-    "date": "2026-08-26",
-    "equity": 332.32
-   },
-   {
-    "date": "2026-08-27",
-    "equity": 331.9
-   },
-   {
-    "date": "2026-08-28",
-    "equity": 331.62
-   },
-   {
-    "date": "2026-08-29",
-    "equity": 332.44
-   },
-   {
-    "date": "2026-08-30",
-    "equity": 331.74
-   },
-   {
-    "date": "2026-08-31",
-    "equity": 331.45
-   },
-   {
-    "date": "2026-09-01",
-    "equity": 330.99
-   },
-   {
-    "date": "2026-09-02",
-    "equity": 330.99
-   },
-   {
-    "date": "2026-09-03",
-    "equity": 333.16
-   },
-   {
-    "date": "2026-09-04",
-    "equity": 334.17
-   },
-   {
-    "date": "2026-09-05",
-    "equity": 334.3
-   },
-   {
-    "date": "2026-09-06",
-    "equity": 334.38
-   },
-   {
-    "date": "2026-09-07",
-    "equity": 333.7
-   },
-   {
-    "date": "2026-09-08",
-    "equity": 333.53
-   },
-   {
-    "date": "2026-09-12",
-    "equity": 336.21
-   },
-   {
-    "date": "2026-09-13",
-    "equity": 336.44
-   },
-   {
-    "date": "2026-09-14",
-    "equity": 337.02
-   },
-   {
-    "date": "2026-09-15",
-    "equity": 337.07
-   },
-   {
-    "date": "2026-09-16",
-    "equity": 335.8
-   },
-   {
-    "date": "2026-09-26",
-    "equity": 335.75
-   },
-   {
-    "date": "2026-09-27",
-    "equity": 335.75
-   },
-   {
-    "date": "2026-09-28",
-    "equity": 335.69
-   },
-   {
-    "date": "2026-09-29",
-    "equity": 335.86
-   },
-   {
-    "date": "2026-09-30",
-    "equity": 335.35
-   },
-   {
-    "date": "2026-10-01",
-    "equity": 336.41
-   },
-   {
-    "date": "2026-10-02",
-    "equity": 336.79
-   },
-   {
-    "date": "2026-10-03",
-    "equity": 341.23
-   },
-   {
-    "date": "2026-10-04",
-    "equity": 342.26
-   },
-   {
-    "date": "2026-10-05",
-    "equity": 341.1
-   },
-   {
-    "date": "2026-10-06",
-    "equity": 341.74
-   },
-   {
-    "date": "2026-10-07",
-    "equity": 341.55
-   },
-   {
-    "date": "2026-10-08",
-    "equity": 338.72
-   },
-   {
-    "date": "2026-10-09",
-    "equity": 338.72
-   },
-   {
-    "date": "2026-10-10",
-    "equity": 338.72
-   },
-   {
-    "date": "2026-10-11",
-    "equity": 338.68
-   },
-   {
-    "date": "2026-10-12",
-    "equity": 338.61
-   },
-   {
-    "date": "2026-10-13",
-    "equity": 331.89
-   },
-   {
-    "date": "2026-10-14",
-    "equity": 333.5
-   },
-   {
-    "date": "2026-10-15",
-    "equity": 333.64
-   },
-   {
-    "date": "2026-10-16",
-    "equity": 333.57
-   },
-   {
-    "date": "2026-10-17",
-    "equity": 338.72
-   },
-   {
-    "date": "2026-10-18",
-    "equity": 644.48
-   },
-   {
-    "date": "2026-10-19",
-    "equity": 1142.97
-   },
-   {
-    "date": "2026-10-20",
-    "equity": 1144.22
-   },
-   {
-    "date": "2026-10-21",
-    "equity": 1141.6
-   },
-   {
-    "date": "2026-10-22",
-    "equity": 1205.58
-   },
-   {
-    "date": "2026-10-23",
-    "equity": 1470.88
-   },
-   {
-    "date": "2026-10-24",
-    "equity": 1460.18
-   },
-   {
-    "date": "2026-10-25",
-    "equity": 1323.47
-   },
-   {
-    "date": "2026-10-26",
-    "equity": 1469.95
-   },
-   {
-    "date": "2026-10-27",
-    "equity": 1408.62
-   },
-   {
-    "date": "2026-10-28",
-    "equity": 1388.72
-   },
-   {
-    "date": "2026-10-29",
-    "equity": 1447.23
-   },
-   {
-    "date": "2026-10-30",
-    "equity": 1416.89
-   },
-   {
-    "date": "2026-10-31",
-    "equity": 1337.5
-   },
-   {
-    "date": "2026-11-01",
-    "equity": 1393.38
-   },
-   {
-    "date": "2026-11-02",
-    "equity": 1374.87
-   },
-   {
-    "date": "2026-11-03",
-    "equity": 2258.31
-   },
-   {
-    "date": "2026-11-04",
-    "equity": 1179.97
-   },
-   {
-    "date": "2026-11-05",
-    "equity": 1187.01
-   },
-   {
-    "date": "2026-11-06",
-    "equity": 1114.13
-   },
-   {
-    "date": "2026-11-07",
-    "equity": 1115.22
-   },
-   {
-    "date": "2026-11-08",
-    "equity": 1116.99
-   },
-   {
-    "date": "2026-11-09",
-    "equity": 1017.93
-   },
-   {
-    "date": "2026-11-10",
-    "equity": 1029.84
-   },
-   {
-    "date": "2026-11-11",
-    "equity": 1037.95
-   },
-   {
-    "date": "2026-11-12",
-    "equity": 1071.39
-   },
-   {
-    "date": "2026-11-13",
-    "equity": 1073.52
-   },
-   {
-    "date": "2026-11-14",
-    "equity": 1074.67
-   },
-   {
-    "date": "2026-11-15",
-    "equity": 1071.29
-   },
-   {
-    "date": "2026-11-16",
-    "equity": 1086.51
-   },
-   {
-    "date": "2026-11-17",
-    "equity": 1133.15
-   },
-   {
-    "date": "2026-11-18",
-    "equity": 1161.81
-   },
-   {
-    "date": "2026-11-19",
-    "equity": 1082.57
-   },
-   {
-    "date": "2026-11-20",
-    "equity": 1087.68
-   },
-   {
-    "date": "2026-11-21",
-    "equity": 1080.91
-   },
-   {
-    "date": "2026-11-22",
-    "equity": 1075.97
-   },
-   {
-    "date": "2026-11-23",
-    "equity": 1129.29
-   },
-   {
-    "date": "2026-11-24",
-    "equity": 1137.89
-   },
-   {
-    "date": "2026-11-25",
-    "equity": 1142.39
-   },
-   {
-    "date": "2026-11-26",
-    "equity": 1146.66
-   },
-   {
-    "date": "2026-11-27",
-    "equity": 1147.24
-   },
-   {
-    "date": "2026-11-28",
-    "equity": 1147.73
-   },
-   {
-    "date": "2026-11-29",
-    "equity": 1146.21
-   },
-   {
-    "date": "2026-11-30",
-    "equity": 1147.33
-   },
-   {
-    "date": "2026-12-01",
-    "equity": 1147.96
-   },
-   {
-    "date": "2026-12-02",
-    "equity": 1150.82
-   },
-   {
-    "date": "2026-12-03",
-    "equity": 1153.44
-   },
-   {
-    "date": "2026-12-04",
-    "equity": 1156.74
-   },
-   {
-    "date": "2026-12-05",
-    "equity": 1156.82
-   },
-   {
-    "date": "2026-12-06",
-    "equity": 1156.83
-   },
-   {
-    "date": "2026-12-07",
-    "equity": 1168.43
-   },
-   {
-    "date": "2026-12-08",
-    "equity": 1171.87
-   },
-   {
-    "date": "2026-12-09",
-    "equity": 1174.54
-   },
-   {
-    "date": "2026-12-10",
-    "equity": 1179.04
-   },
-   {
-    "date": "2026-12-11",
-    "equity": 1179.29
-   },
-   {
-    "date": "2026-12-12",
-    "equity": 1179.09
-   },
-   {
-    "date": "2026-12-13",
-    "equity": 1179.55
-   },
-   {
-    "date": "2026-12-14",
-    "equity": 1183.79
-   },
-   {
-    "date": "2026-12-15",
-    "equity": 1198.46
-   },
-   {
-    "date": "2026-12-16",
-    "equity": 1202.13
-   },
-   {
-    "date": "2026-12-17",
-    "equity": 1203.18
-   },
-   {
-    "date": "2026-12-18",
-    "equity": 1203.24
-   },
-   {
-    "date": "2026-12-19",
-    "equity": 1203.32
-   },
-   {
-    "date": "2026-12-20",
-    "equity": 1203.31
-   },
-   {
-    "date": "2026-12-21",
-    "equity": 1204.29
-   },
-   {
-    "date": "2026-12-22",
-    "equity": 1204.42
-   },
-   {
-    "date": "2026-12-23",
-    "equity": 1199.21
-   },
-   {
-    "date": "2026-12-24",
-    "equity": 1200.55
-   },
-   {
-    "date": "2026-12-25",
-    "equity": 1200.73
-   }
-  ]
- },
- "forecast_scores": {
-  "analyst": {
-   "beats_market": false,
-   "brier": 0.158286,
-   "label": "Language model",
-   "market_brier": 0.071661,
-   "n": 9293
-  },
-  "model_desk": {
-   "beats_market": false,
-   "brier": 0.243099,
-   "label": "Live shadow book",
-   "market_brier": 0.1697,
-   "n": 7528
-  },
-  "pricer": {
+ "disclaimer": "Not financial advice. Past results are no guarantee of future results. These numbers come from my own records, may contain errors and have not been audited by a third party.",
+ "forecast_scores": [
+  {
    "beats_market": false,
    "brier": 0.04638,
-   "label": "Trained pricer",
+   "forecasts": 852937,
    "market_brier": 0.04281,
-   "n": 852937
-  }
- },
- "generated_at": "2026-12-26T01:20:01+00:00",
- "headline": {
-  "engines_running": -96.13,
-  "experiments_stopped": -25.38,
-  "retired_series": [
-   "KXTEMPDCH",
-   "KXWCTOTAL"
-  ],
-  "system_30d": 53.38
- },
- "last_mark": "2026-12-25",
- "open_positions": 0,
- "risk_snapshots": 5776,
- "schema": 2,
- "settled_by_series": [
-  {
-   "as_of": "2026-12-24",
-   "engine": "ladder100",
-   "losses": 1,
-   "net_usd": 84.38,
-   "series": "KXCOPPERD",
-   "settled": 12,
-   "status": "promoted",
-   "wins": 11
+   "name": "Trained pricing model"
   },
   {
-   "as_of": "2026-12-14",
-   "engine": "ladder100",
-   "losses": 1,
-   "net_usd": 57.75,
-   "series": "KXSILVERD",
-   "settled": 16,
-   "status": "promoted",
-   "wins": 15
+   "beats_market": false,
+   "brier": 0.243099,
+   "forecasts": 7528,
+   "market_brier": 0.1697,
+   "name": "Practice model"
   },
   {
-   "as_of": "2026-11-29",
-   "engine": "ladder100",
-   "losses": 3,
-   "net_usd": 4.97,
-   "series": "KXBTCD",
-   "settled": 28,
-   "status": "promoted",
-   "wins": 25
-  },
-  {
-   "as_of": "2026-09-06",
-   "engine": "convergence",
-   "losses": 2,
-   "net_usd": 2.74,
-   "series": "KXWNBATOTAL",
-   "settled": 17,
-   "status": "promoted",
-   "wins": 15
-  },
-  {
-   "as_of": "2026-09-06",
-   "engine": "convergence",
-   "losses": 3,
-   "net_usd": 0.72,
-   "series": "KXATPMATCH",
-   "settled": 11,
-   "status": "benched",
-   "wins": 8
-  },
-  {
-   "as_of": "2026-09-06",
-   "engine": "convergence",
-   "losses": 3,
-   "net_usd": -0.49,
-   "series": "KXMLBTOTAL",
-   "settled": 11,
-   "status": "benched",
-   "wins": 8
-  },
-  {
-   "as_of": "2026-09-06",
-   "engine": "convergence",
-   "losses": 7,
-   "net_usd": -0.62,
-   "series": "KXATPCHALLENGERMATCH",
-   "settled": 24,
-   "status": "benched",
-   "wins": 17
-  },
-  {
-   "as_of": "2026-09-06",
-   "engine": "convergence",
-   "losses": 3,
-   "net_usd": -1.95,
-   "series": "KXWTAMATCH",
-   "settled": 14,
-   "status": "restored",
-   "wins": 11
-  },
-  {
-   "as_of": "2026-09-06",
-   "engine": "convergence",
-   "losses": 4,
-   "net_usd": -3.11,
-   "series": "KXWTACHALLENGERMATCH",
-   "settled": 10,
-   "status": "benched",
-   "wins": 6
-  },
-  {
-   "as_of": "2026-12-07",
-   "engine": "convergence",
-   "losses": 2,
-   "net_usd": -3.32,
-   "series": "KXUFCFIGHT",
-   "settled": 10,
-   "status": "benched",
-   "wins": 8
-  },
-  {
-   "as_of": "2026-11-25",
-   "engine": "convergence",
-   "losses": 2,
-   "net_usd": -5.24,
-   "series": "KXUCLGAME",
-   "settled": 9,
-   "status": "promoted",
-   "wins": 7
-  },
-  {
-   "as_of": "2026-09-06",
-   "engine": "birth",
-   "losses": 11,
-   "net_usd": -6.78,
-   "series": "KXTEMPDCH",
-   "settled": 11,
-   "status": "benched",
-   "wins": 0
-  },
-  {
-   "as_of": "2026-12-12",
-   "engine": "elecfav",
-   "losses": 8,
-   "net_usd": -11.54,
-   "series": "KXHOUSERACE",
-   "settled": 57,
-   "status": "benched",
-   "wins": 49
-  },
-  {
-   "as_of": "2026-09-06",
-   "engine": "model",
-   "losses": 10,
-   "net_usd": -18.6,
-   "series": "KXWCTOTAL",
-   "settled": 12,
-   "status": "benched",
-   "wins": 2
-  },
-  {
-   "as_of": "2026-11-27",
-   "engine": "ladder100",
-   "losses": 6,
-   "net_usd": -29.42,
-   "series": "KXBTC",
-   "settled": 25,
-   "status": "benched",
-   "wins": 19
-  },
-  {
-   "as_of": "2026-12-23",
-   "engine": "ladder100",
-   "losses": 2,
-   "net_usd": -32.9,
-   "series": "KXGOLDD",
-   "settled": 21,
-   "status": "benched",
-   "wins": 19
-  },
-  {
-   "as_of": "2026-12-17",
-   "engine": "ladder100",
-   "losses": 3,
-   "net_usd": -82.71,
-   "series": "KXWTI",
-   "settled": 31,
-   "status": "benched",
-   "wins": 28
-  },
-  {
-   "as_of": "2026-12-14",
-   "engine": "ladder100",
-   "losses": 1,
-   "net_usd": -98.2,
-   "series": "KXBRENTD",
-   "settled": 15,
-   "status": "benched",
-   "wins": 14
+   "beats_market": false,
+   "brier": 0.156062,
+   "forecasts": 8037,
+   "market_brier": 0.070519,
+   "name": "Language model"
   }
  ],
- "settled_totals": {
-  "as_of": "2026-12-24",
-  "losses": 156,
-  "net_usd": -121.51,
-  "settled": 822,
-  "wins": 666
+ "kalshi": {
+  "as_of": "2026-12-25",
+  "counted_although_a_fault_touched_them": {
+   "markets": 3,
+   "net_usd": 1.03
+  },
+  "first_trade": "2026-06-20",
+  "last_30_days": {
+   "lost": 8,
+   "net_usd": 54.91,
+   "settled": 97,
+   "won": 89
+  },
+  "left_out_of_every_total": {
+   "not_yet_checked": {
+    "markets": 0
+   },
+   "world_cup_fault": {
+    "markets": 4,
+    "net_usd": 129.99
+   }
+  },
+  "open_positions": 0,
+  "split": {
+   "kinds_of_market": [
+    {
+     "items": [
+      {
+       "lost": 32,
+       "name": "Tennis",
+       "net_usd": 3.86,
+       "settled": 91,
+       "won": 59
+      },
+      {
+       "lost": 31,
+       "name": "Soccer",
+       "net_usd": -0.5,
+       "settled": 82,
+       "won": 51
+      },
+      {
+       "lost": 31,
+       "name": "Baseball",
+       "net_usd": -30.9,
+       "settled": 75,
+       "won": 44
+      },
+      {
+       "lost": 15,
+       "name": "Basketball",
+       "net_usd": -11.31,
+       "settled": 50,
+       "won": 35
+      },
+      {
+       "lost": 3,
+       "name": "UFC and boxing",
+       "net_usd": 8.91,
+       "settled": 25,
+       "won": 22
+      },
+      {
+       "lost": 1,
+       "name": "American football",
+       "net_usd": 0.33,
+       "settled": 15,
+       "won": 14
+      },
+      {
+       "lost": 2,
+       "name": "Other sports",
+       "net_usd": -9.36,
+       "settled": 8,
+       "won": 6
+      }
+     ],
+     "lost": 115,
+     "name": "Sports",
+     "net_usd": -38.97,
+     "settled": 346,
+     "won": 231
+    },
+    {
+     "items": [
+      {
+       "lost": 12,
+       "name": "US House",
+       "net_usd": -2.71,
+       "settled": 121,
+       "won": 109
+      },
+      {
+       "lost": 2,
+       "name": "Governor",
+       "net_usd": 14.28,
+       "settled": 18,
+       "won": 16
+      },
+      {
+       "lost": 2,
+       "name": "US Senate",
+       "net_usd": -10.18,
+       "settled": 9,
+       "won": 7
+      }
+     ],
+     "lost": 16,
+     "name": "Elections",
+     "net_usd": 1.39,
+     "settled": 148,
+     "won": 132
+    },
+    {
+     "items": [
+      {
+       "lost": 9,
+       "name": "Bitcoin",
+       "net_usd": -24.45,
+       "settled": 53,
+       "won": 44
+      },
+      {
+       "lost": 3,
+       "name": "Solana",
+       "net_usd": 2.19,
+       "settled": 22,
+       "won": 19
+      },
+      {
+       "lost": 2,
+       "name": "XRP",
+       "net_usd": 5.11,
+       "settled": 20,
+       "won": 18
+      },
+      {
+       "lost": 1,
+       "name": "Hyperliquid",
+       "net_usd": 0.85,
+       "settled": 16,
+       "won": 15
+      },
+      {
+       "lost": 0,
+       "name": "Ether",
+       "net_usd": 11.24,
+       "settled": 14,
+       "won": 14
+      },
+      {
+       "lost": 2,
+       "name": "BNB",
+       "net_usd": -0.74,
+       "settled": 10,
+       "won": 8
+      },
+      {
+       "lost": 2,
+       "name": "Dogecoin",
+       "net_usd": 0.74,
+       "settled": 10,
+       "won": 8
+      }
+     ],
+     "lost": 19,
+     "name": "Crypto prices",
+     "net_usd": -5.06,
+     "settled": 145,
+     "won": 126
+    },
+    {
+     "items": [
+      {
+       "lost": 13,
+       "name": "Daily high temperature",
+       "net_usd": -8.1,
+       "settled": 53,
+       "won": 40
+      },
+      {
+       "lost": 0,
+       "name": "Daily low temperature",
+       "net_usd": 11.14,
+       "settled": 20,
+       "won": 20
+      },
+      {
+       "lost": 19,
+       "name": "Hourly temperature",
+       "net_usd": -15.39,
+       "settled": 19,
+       "won": 0
+      },
+      {
+       "lost": 4,
+       "name": "Rain, earthquakes and other",
+       "net_usd": -13.23,
+       "settled": 14,
+       "won": 10
+      }
+     ],
+     "lost": 36,
+     "name": "Weather and earthquakes",
+     "net_usd": -25.58,
+     "settled": 106,
+     "won": 70
+    },
+    {
+     "items": [
+      {
+       "lost": 4,
+       "name": "Crude oil",
+       "net_usd": -182.93,
+       "settled": 30,
+       "won": 26
+      },
+      {
+       "lost": 1,
+       "name": "Gold",
+       "net_usd": -32.76,
+       "settled": 15,
+       "won": 14
+      },
+      {
+       "lost": 0,
+       "name": "Natural gas",
+       "net_usd": 17.81,
+       "settled": 9,
+       "won": 9
+      },
+      {
+       "lost": 1,
+       "name": "Silver",
+       "net_usd": 41.79,
+       "settled": 9,
+       "won": 8
+      },
+      {
+       "lost": 0,
+       "name": "Copper",
+       "net_usd": 81.96,
+       "settled": 6,
+       "won": 6
+      }
+     ],
+     "lost": 6,
+     "name": "Commodity prices",
+     "net_usd": -74.13,
+     "settled": 69,
+     "won": 63
+    },
+    {
+     "items": [
+      {
+       "lost": 3,
+       "name": "Gasoline and diesel prices",
+       "net_usd": -0.73,
+       "settled": 35,
+       "won": 32
+      },
+      {
+       "lost": 1,
+       "name": "Economic reports",
+       "net_usd": 3.42,
+       "settled": 15,
+       "won": 14
+      },
+      {
+       "lost": 0,
+       "name": "Airport passenger counts",
+       "net_usd": 5.9,
+       "settled": 11,
+       "won": 11
+      }
+     ],
+     "lost": 4,
+     "name": "Economy, fuel and travel",
+     "net_usd": 8.59,
+     "settled": 61,
+     "won": 57
+    },
+    {
+     "items": [
+      {
+       "lost": 1,
+       "name": "Approval ratings",
+       "net_usd": 8.71,
+       "settled": 16,
+       "won": 15
+      },
+      {
+       "lost": 1,
+       "name": "Other questions",
+       "net_usd": -2.73,
+       "settled": 6,
+       "won": 5
+      }
+     ],
+     "lost": 2,
+     "name": "Politics and world events",
+     "net_usd": 5.98,
+     "settled": 22,
+     "won": 20
+    },
+    {
+     "items": [
+      {
+       "lost": 1,
+       "name": "Film, TV and art",
+       "net_usd": 2.55,
+       "settled": 12,
+       "won": 11
+      }
+     ],
+     "lost": 1,
+     "name": "Entertainment",
+     "net_usd": 2.55,
+     "settled": 12,
+     "won": 11
+    },
+    {
+     "items": [
+      {
+       "lost": 0,
+       "name": "AI and space",
+       "net_usd": 3.78,
+       "settled": 10,
+       "won": 10
+      }
+     ],
+     "lost": 0,
+     "name": "Technology",
+     "net_usd": 3.78,
+     "settled": 10,
+     "won": 10
+    },
+    {
+     "items": [
+      {
+       "lost": 3,
+       "name": "Early questions, June 2026",
+       "net_usd": -13.22,
+       "settled": 4,
+       "won": 1
+      }
+     ],
+     "lost": 3,
+     "name": "Other",
+     "net_usd": -13.22,
+     "settled": 4,
+     "won": 1
+    }
+   ],
+   "lost": 202,
+   "net_usd": -134.67,
+   "settled": 923,
+   "settled_since": {
+    "lost": 5,
+    "net_usd": 49.98,
+    "settled": 68,
+    "won": 63
+   },
+   "strategies": [
+    {
+     "first_trade": "2026-10",
+     "last_trade": null,
+     "lost": 6,
+     "name": "Daily commodity prices",
+     "net_usd": -74.13,
+     "settled": 69,
+     "status": "Running",
+     "traded": [
+      {
+       "lost": 4,
+       "name": "Crude oil",
+       "net_usd": -182.93,
+       "settled": 30,
+       "won": 26
+      },
+      {
+       "lost": 1,
+       "name": "Gold",
+       "net_usd": -32.76,
+       "settled": 15,
+       "won": 14
+      },
+      {
+       "lost": 0,
+       "name": "Natural gas",
+       "net_usd": 17.81,
+       "settled": 9,
+       "won": 9
+      },
+      {
+       "lost": 1,
+       "name": "Silver",
+       "net_usd": 41.79,
+       "settled": 9,
+       "won": 8
+      },
+      {
+       "lost": 0,
+       "name": "Copper",
+       "net_usd": 81.96,
+       "settled": 6,
+       "won": 6
+      }
+     ],
+     "won": 63
+    },
+    {
+     "first_trade": "2026-10",
+     "last_trade": null,
+     "lost": 28,
+     "name": "Everyday events",
+     "net_usd": 8.21,
+     "settled": 255,
+     "status": "Running",
+     "traded": [
+      {
+       "lost": 17,
+       "name": "Weather and earthquakes",
+       "net_usd": -10.19,
+       "settled": 87,
+       "won": 70
+      },
+      {
+       "lost": 4,
+       "name": "Economy, fuel and travel",
+       "net_usd": 8.59,
+       "settled": 61,
+       "won": 57
+      },
+      {
+       "lost": 3,
+       "name": "Sports",
+       "net_usd": -2.94,
+       "settled": 32,
+       "won": 29
+      },
+      {
+       "lost": 1,
+       "name": "Elections",
+       "net_usd": 0.44,
+       "settled": 31,
+       "won": 30
+      },
+      {
+       "lost": 2,
+       "name": "Politics and world events",
+       "net_usd": 5.98,
+       "settled": 22,
+       "won": 20
+      },
+      {
+       "lost": 1,
+       "name": "Entertainment",
+       "net_usd": 2.55,
+       "settled": 12,
+       "won": 11
+      },
+      {
+       "lost": 0,
+       "name": "Technology",
+       "net_usd": 3.78,
+       "settled": 10,
+       "won": 10
+      }
+     ],
+     "won": 227
+    },
+    {
+     "first_trade": "2026-10",
+     "last_trade": "2026-10",
+     "lost": 13,
+     "name": "2026 midterm elections",
+     "net_usd": 0.99,
+     "settled": 115,
+     "status": "Finished",
+     "traded": [
+      {
+       "lost": 11,
+       "name": "US House",
+       "net_usd": -3.01,
+       "settled": 91,
+       "won": 80
+      },
+      {
+       "lost": 0,
+       "name": "Governor",
+       "net_usd": 14.18,
+       "settled": 15,
+       "won": 15
+      },
+      {
+       "lost": 2,
+       "name": "US Senate",
+       "net_usd": -10.18,
+       "settled": 9,
+       "won": 7
+      }
+     ],
+     "won": 102
+    },
+    {
+     "first_trade": "2026-10",
+     "last_trade": "2026-11",
+     "lost": 19,
+     "name": "Daily crypto prices",
+     "net_usd": -5.06,
+     "settled": 145,
+     "status": "Stopped",
+     "traded": [
+      {
+       "lost": 9,
+       "name": "Bitcoin",
+       "net_usd": -24.45,
+       "settled": 53,
+       "won": 44
+      },
+      {
+       "lost": 3,
+       "name": "Solana",
+       "net_usd": 2.19,
+       "settled": 22,
+       "won": 19
+      },
+      {
+       "lost": 2,
+       "name": "XRP",
+       "net_usd": 5.11,
+       "settled": 20,
+       "won": 18
+      },
+      {
+       "lost": 1,
+       "name": "Hyperliquid",
+       "net_usd": 0.85,
+       "settled": 16,
+       "won": 15
+      },
+      {
+       "lost": 0,
+       "name": "Ether",
+       "net_usd": 11.24,
+       "settled": 14,
+       "won": 14
+      },
+      {
+       "lost": 2,
+       "name": "BNB",
+       "net_usd": -0.74,
+       "settled": 10,
+       "won": 8
+      },
+      {
+       "lost": 2,
+       "name": "Dogecoin",
+       "net_usd": 0.74,
+       "settled": 10,
+       "won": 8
+      }
+     ],
+     "won": 126
+    },
+    {
+     "first_trade": "2026-07",
+     "last_trade": "2026-11",
+     "lost": 59,
+     "name": "Sports results",
+     "net_usd": -19.28,
+     "settled": 224,
+     "status": "Idle",
+     "traded": [
+      {
+       "lost": 18,
+       "name": "Tennis",
+       "net_usd": 4.76,
+       "settled": 70,
+       "won": 52
+      },
+      {
+       "lost": 15,
+       "name": "Basketball",
+       "net_usd": -11.31,
+       "settled": 50,
+       "won": 35
+      },
+      {
+       "lost": 15,
+       "name": "Baseball",
+       "net_usd": -18.29,
+       "settled": 42,
+       "won": 27
+      },
+      {
+       "lost": 8,
+       "name": "Soccer",
+       "net_usd": 1.98,
+       "settled": 35,
+       "won": 27
+      },
+      {
+       "lost": 2,
+       "name": "UFC and boxing",
+       "net_usd": 9.39,
+       "settled": 23,
+       "won": 21
+      },
+      {
+       "lost": 1,
+       "name": "Other sports",
+       "net_usd": -5.81,
+       "settled": 4,
+       "won": 3
+      }
+     ],
+     "won": 165
+    },
+    {
+     "first_trade": "2026-06",
+     "last_trade": "2026-10",
+     "lost": 77,
+     "name": "Smaller experiments",
+     "net_usd": -45.4,
+     "settled": 115,
+     "status": "Idle",
+     "traded": [
+      {
+       "lost": 32,
+       "name": "First programs, June 2026",
+       "net_usd": -10.77,
+       "settled": 55,
+       "won": 23
+      },
+      {
+       "lost": 15,
+       "name": "Tennis and live games",
+       "net_usd": -2.97,
+       "settled": 25,
+       "won": 10
+      },
+      {
+       "lost": 19,
+       "name": "Hourly temperatures",
+       "net_usd": -15.39,
+       "settled": 19,
+       "won": 0
+      },
+      {
+       "lost": 11,
+       "name": "World Cup goals",
+       "net_usd": -16.27,
+       "settled": 16,
+       "won": 5
+      }
+     ],
+     "won": 38
+    }
+   ],
+   "through": "2026-11-30",
+   "won": 721
+  },
+  "total": {
+   "lost": 207,
+   "net_usd": -84.69,
+   "settled": 991,
+   "won": 784
+  }
  },
+ "method": {
+  "change": "Files with a schema number below 3, the last one from December 25, 2026, took the Kalshi totals from my risk log, which missed some markets and charged some fees twice. They also counted one sale of T-bills as a won trade, booked small jumps of the cash balance as deposits, counted some language model forecasts more than once and gave October 11 as the start of two trend systems instead of the day of their first trade. The pages of those days also put the loss of the first sports strategy at about $90, which was $25.77, and said it had not traded since July 19, but a version that trades far less often started later that month. Compare those files with each other and not with this one.",
+  "forecast_scores": "Each forecast is scored once, against the market price at the time it was made. The score is the average squared gap between the forecast and the result, so lower is better.",
+  "kalshi": "Every market my programs have traded with real money is counted once, except the ones under left_out_of_every_total. The figures come from the exchange's record of filled orders, fees and results, and from the lists of orders my programs keep. The net is what came back minus what was paid, after fees. A market that made money after fees is won, any other is lost. Dates are US Pacific time.",
+  "split": "The total, the last 30 days and the number of open positions are from the day of this file. The figures by strategy and by kind of market run through the date given with them and are updated once a month, because a daily split would show single positions.",
+  "trend_systems": "Each net is the change in the value of the account since its system started, after fees, with deposits taken out. The result of a trade has the fee for selling in it, and for the futures the fee for buying too. It leaves out interest and the regular payments on the futures, so the sum of the trades can differ a little from the net. Dates are US Pacific time."
+ },
+ "posted": {
+  "days": 114,
+  "missed": [
+   "2026-08-27",
+   "2026-08-28",
+   "2026-09-10",
+   "2026-09-17",
+   "2026-09-21",
+   "2026-09-22",
+   "2026-09-23",
+   "2026-09-25"
+  ],
+  "of": 122,
+  "since": "2026-08-26"
+ },
+ "schema": 3,
  "site": "https://kidusb9.github.io/kalshi-quant-research/",
  "trend_systems": {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-24",
   "available": true,
   "systems": [
    {
     "closed_trades": 6,
     "live_since": "2026-08-20",
-    "losses": 3,
+    "lost": 3,
     "name": "Crypto trend, spot",
+    "net_since_start_pct": -0.19,
+    "net_since_start_usd": -2.47,
     "open": [],
-    "pnl_since_start_pct": -0.27,
-    "pnl_since_start_usd": -3.48,
-    "realized_usd": -1.94,
+    "running": true,
     "trades": [
      {
       "asset": "BTC",
       "date": "2026-10-14",
-      "pnl_usd": -11.04,
       "price_usd": 81710.13,
+      "result_usd": -11.04,
       "side": "SELL"
      },
      {
       "asset": "BTC",
       "date": "2026-10-09",
-      "pnl_usd": null,
-      "price_usd": 82596.66842192691,
+      "price_usd": 82596.67,
+      "result_usd": null,
       "side": "BUY"
      },
      {
       "asset": "ETH",
       "date": "2026-10-07",
-      "pnl_usd": -7.32,
       "price_usd": 2557.51,
+      "result_usd": -7.32,
       "side": "SELL"
      },
      {
       "asset": "ETH",
       "date": "2026-10-03",
-      "pnl_usd": null,
       "price_usd": 2696.65,
+      "result_usd": null,
       "side": "BUY"
      },
      {
       "asset": "BTC",
       "date": "2026-10-03",
-      "pnl_usd": null,
       "price_usd": 85052.55,
+      "result_usd": null,
       "side": "BUY"
      },
      {
       "asset": "ETH",
       "date": "2026-10-01",
-      "pnl_usd": 9.41,
       "price_usd": 2703.06,
+      "result_usd": 9.41,
       "side": "SELL"
      },
      {
       "asset": "BTC",
       "date": "2026-10-01",
-      "pnl_usd": -1.25,
       "price_usd": 84787.66,
+      "result_usd": -1.25,
       "side": "SELL"
      },
      {
       "asset": "BTC",
       "date": "2026-09-21",
-      "pnl_usd": null,
       "price_usd": 85553.97,
+      "result_usd": null,
       "side": "BUY"
      },
      {
       "asset": "ETH",
       "date": "2026-09-12",
-      "pnl_usd": null,
       "price_usd": 2530.1,
+      "result_usd": null,
       "side": "BUY"
      },
      {
       "asset": "BTC",
       "date": "2026-09-10",
-      "pnl_usd": 2.16,
-      "price_usd": 76806.56545454546,
+      "price_usd": 76806.57,
+      "result_usd": 2.16,
       "side": "SELL"
      },
      {
       "asset": "ETH",
       "date": "2026-09-05",
-      "pnl_usd": 6.1,
       "price_usd": 2479.45,
+      "result_usd": 6.1,
       "side": "SELL"
      },
      {
       "asset": "ETH",
       "date": "2026-08-20",
-      "pnl_usd": null,
       "price_usd": 2370.89,
+      "result_usd": null,
+      "side": "BUY"
+     },
+     {
+      "asset": "BTC",
+      "date": "2026-08-20",
+      "price_usd": 75573.14,
+      "result_usd": null,
       "side": "BUY"
      }
     ],
     "venue": "a US spot crypto exchange",
-    "wins": 3
+    "won": 3
    },
    {
     "closed_trades": 1,
-    "live_since": "2026-10-11",
-    "losses": 1,
+    "live_since": "2026-10-10",
+    "lost": 1,
     "name": "Crypto trend, 2x futures",
+    "net_since_start_pct": -1.59,
+    "net_since_start_usd": -15.88,
     "open": [],
-    "pnl_since_start_pct": -1.59,
-    "pnl_since_start_usd": -15.88,
-    "realized_usd": -14.97,
+    "running": true,
     "trades": [
      {
       "asset": "BTC",
       "date": "2026-10-14",
-      "pnl_usd": -14.97,
       "price_usd": 81620.0,
+      "result_usd": -14.97,
       "side": "SELL"
      },
      {
       "asset": "BTC",
       "date": "2026-10-10",
-      "pnl_usd": null,
       "price_usd": 82930.0,
+      "result_usd": null,
       "side": "BUY"
      }
     ],
-    "venue": "Coinbase Financial Markets",
-    "wins": 0
+    "venue": "Coinbase Financial Markets (a US futures broker)",
+    "won": 0
    },
    {
-    "closed_trades": 3,
-    "live_since": "2026-10-11",
-    "losses": 1,
+    "closed_trades": 2,
+    "live_since": "2026-10-14",
+    "lost": 1,
     "name": "Nasdaq trend, 2x fund",
+    "net_since_start_pct": -20.7,
+    "net_since_start_usd": -103.52,
     "open": [
      {
-      "asset": "SGOV",
-      "unrealized_usd": -0.74
+      "asset": "T-bills",
+      "unrealized_usd": null
      }
     ],
-    "pnl_since_start_pct": -20.69,
-    "pnl_since_start_usd": -103.46,
-    "realized_usd": -105.27,
+    "running": true,
     "trades": [
      {
-      "asset": "SGOV",
+      "asset": "T-bills",
       "date": "2026-11-16",
-      "pnl_usd": null,
       "price_usd": 100.56,
+      "result_usd": null,
       "side": "BUY"
      },
      {
       "asset": "QLD",
       "date": "2026-11-13",
-      "pnl_usd": 0.66,
-      "price_usd": 79.5917,
+      "price_usd": 79.59,
+      "result_usd": 0.66,
       "side": "SELL"
      },
      {
       "asset": "QLD",
       "date": "2026-11-12",
-      "pnl_usd": null,
-      "price_usd": 79.455,
+      "price_usd": 79.45,
+      "result_usd": null,
       "side": "BUY"
      },
      {
-      "asset": "SGOV",
+      "asset": "T-bills",
       "date": "2026-11-12",
-      "pnl_usd": 0.11,
       "price_usd": 100.52,
+      "result_usd": null,
       "side": "SELL"
      },
      {
-      "asset": "SGOV",
+      "asset": "T-bills",
       "date": "2026-11-06",
-      "pnl_usd": null,
-      "price_usd": 100.4898,
+      "price_usd": 100.49,
+      "result_usd": null,
       "side": "BUY"
      },
      {
       "asset": "QLD",
       "date": "2026-11-06",
-      "pnl_usd": -106.04,
       "price_usd": 74.61,
+      "result_usd": -106.04,
       "side": "SELL"
      },
      {
       "asset": "QLD",
       "date": "2026-10-14",
-      "pnl_usd": null,
       "price_usd": 94.95,
+      "result_usd": null,
       "side": "BUY"
      }
     ],
-    "venue": "Alpaca",
-    "wins": 2
+    "venue": "Alpaca (a US broker)",
+    "won": 1
    }
   ],
-  "total_since_each_start_usd": -122.82
+  "total_since_each_start_usd": -121.87
  }
 }

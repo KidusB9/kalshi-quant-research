@@ -2,231 +2,1178 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Verified Trading Record</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="The unedited daily record of my live trading: a prediction-market operation, three real-money trend systems in crypto and stocks, settled results by market, and the forecasts that failed.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kidus Berhanu: Kalshi and trend following record</title>
+<meta name="description" content="The daily record of my real-money trading, losses included: prediction markets on Kalshi, and trend following in crypto and US stocks.">
 <link rel="canonical" href="https://kidusb9.github.io/kalshi-quant-research/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http:%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox='0 0 16 16'%3E%3Cpath fill='%2354225f' d='M0 0h8v16H0z'/%3E%3Cpath fill='%230a67ae' d='M8 0h8v16H8z'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kidus Berhanu">
-<meta property="og:title" content="Verified Trading Record">
-<meta property="og:description" content="The unedited daily record of my live trading: a prediction-market operation, three real-money trend systems in crypto and stocks, settled results by market, and the forecasts that failed.">
+<meta property="og:title" content="What my trading systems actually did">
+<meta property="og:description" content="The daily record of my real-money trading, losses included: prediction markets on Kalshi, and trend following in crypto and US stocks.">
 <meta property="og:url" content="https://kidusb9.github.io/kalshi-quant-research/">
-<meta property="og:image" content="https://kidusb9.github.io/kalshi-quant-research/og-card.png">
+<meta property="og:image" content="https://kidusb9.github.io/kalshi-quant-research/og-card.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Verified Trading Record">
+<meta property="og:image:alt" content="What my trading systems actually did: prediction markets on Kalshi, and trend following in crypto and US stocks">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-.trades{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 18px}
-.trades th,.trades td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--rule)}
-.trades th{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:normal}
 :root{color-scheme:light;
---paper:#fbfaf7;--card:#ffffff;--ink:#1b1a17;--body:#33322e;--muted:#6f6c64;
---rule:#e6e2d8;--wash:#f3f0e8;--win:#2f6f4e;--loss:#b4552d;--slate:#33566b;
---sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
---serif:ui-serif,Georgia,"Iowan Old Style","Times New Roman",serif;
---mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--body);font-family:var(--sans);
-font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
-.wrap{max-width:880px;margin:0 auto;padding:0 24px 96px}
-a{color:var(--slate)}
-a:hover{color:var(--ink)}
-.rule-top{height:5px;background:var(--ink)}
-header{padding:56px 0 8px}
-.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;
-text-transform:uppercase;color:var(--muted);margin:0 0 18px}
-h1{font-family:var(--serif);font-weight:600;font-size:clamp(34px,6.4vw,54px);
-line-height:1.08;letter-spacing:-.015px;color:var(--ink);margin:0 0 18px}
-.dek{font-size:20px;line-height:1.55;color:var(--body);max-width:34em;margin:0 0 6px}
-.stamp{font-family:var(--mono);font-size:12.5px;color:var(--muted);margin:22px 0 0}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);
-border:1px solid var(--rule);margin:38px 0 8px}
-.stat{background:var(--card);padding:18px 16px}
-.stat .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;
-text-transform:uppercase;color:var(--muted);margin:0 0 8px}
-.stat .v{font-family:var(--serif);font-size:29px;line-height:1.05;color:var(--ink);
-font-variant-numeric:tabular-nums;margin:0}
-.stat .s{font-size:13px;color:var(--muted);margin:7px 0 0;line-height:1.4}
-/* These two MUST out-specify `.stat .v` above (two classes, so --ink wins a tie)
-   or the hero's signed numbers render in plain ink and the page's whole green
-   means won / red means lost system silently stops at the four numbers most
-   readers actually look at. Three classes beats two. */
-.stat .v.pos,.pos{color:var(--win)}
-.stat .v.neg,.neg{color:var(--loss)}
-.stale{background:#fdf4e7;border:1px solid #e6cfa8;border-left:3px solid var(--loss);
-padding:13px 16px;margin:22px 0 0;font-size:15px;color:var(--ink)}
-section{padding-top:52px}
-h2{font-family:var(--serif);font-size:27px;font-weight:600;color:var(--ink);
-margin:0 0 4px;line-height:1.2}
-.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.14em;
-text-transform:uppercase;color:var(--muted);margin:0 0 14px}
-p{margin:0 0 16px;max-width:36em}
-.panel{background:var(--card);border:1px solid var(--rule);padding:22px 20px 16px;
-margin:22px 0 20px;overflow-x:auto}
-/* Two renderings of every chart, one media query picks. Below the breakpoint
-   the wide layout would be cropped, not shrunk, and a cropped chart two loses
-   its money column entirely. */
+--ink:#15181e;--text:#30363f;--mute:#59616d;--line:#d8dce2;
+--k:#54225f;--t:#0a67ae;--n:#2b313a;--gain:#067553;--loss:#c22a12;
+--din:Bahnschrift,"DIN Alternate",system-ui,-apple-system,"Segoe UI",sans-serif;
+--sans:-apple-system,BlinkMacSystemFont,"Segoe UI Variable Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+--g:1rem;--h:3rem;--p:2.875rem}
+.op-k{--op:var(--k);--op-wash:#f6f3f8;--op-line:#dbd0e1;--op-soft:#c8b0d1}
+.op-t{--op:var(--t);--op-wash:#f0f6fb;--op-line:#c9dded;--op-soft:#a3cbea}
+.op-n{--op:var(--n);--op-wash:#f5f6f8;--op-line:#d8dce2;--op-soft:#c3c9d2}
+
+/* base */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--text);font:400 1rem/1.55 var(--sans)}
+h1,h2,h3,h4,p,ul,dl,dd,table{margin:0;padding:0}
+ul{list-style:none}
+i{font-style:normal}
+h1,h2,h3,h4{font-family:var(--din);font-weight:600;color:var(--ink);line-height:1.2;text-wrap:balance}
+p,dd,.ds{text-wrap:pretty}
+a{color:var(--op,var(--ink));text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--op,var(--ink));outline-offset:2px}
+.wrap{max-width:calc(72.5rem + 2*var(--g));margin-inline:auto;padding-inline:var(--g)}
+.nb,time{white-space:nowrap}
+.pos{color:var(--gain)}
+.neg{color:var(--loss)}
+.mark{flex:none;width:1em;height:1em}
+.defs{position:absolute}
+.sr,.wide,.net i,.plate-net span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:var(--g);top:-6rem;z-index:40;padding:.75rem 1rem;background:var(--ink);color:#fff}
+.skip:focus{top:.25rem}
+
+/* header: the tab of the current operation is joined to the plate below it */
+.top{position:sticky;top:0;z-index:30;height:var(--h);background:#fff;box-shadow:inset 0 -1px 0 var(--line)}
+.top .wrap{display:flex;height:100%;padding-inline:.25rem}
+.top nav{flex:1;height:100%}
+.brand{display:none;align-self:center;color:var(--mute);white-space:nowrap}
+.brand b{font:600 1.1875rem/1 var(--din);color:var(--ink)}
+.tabs{display:flex;height:100%;align-items:flex-end}
+.tabs li{flex:1 1 auto}
+.tab{display:flex;align-items:center;justify-content:center;gap:.4375rem;height:calc(var(--h) - .25rem);padding:0 .5rem;border-radius:.25rem .25rem 0 0;color:var(--ink);font-size:.9375rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.tab:hover{text-decoration:underline}
+.tab:focus-visible{outline-offset:-3px}
+.tab-k{--tab:var(--k)}
+.tab-t{--tab:var(--t)}
+.tab-v{--tab:var(--n)}
+.tab .mark{color:var(--tab)}
+
+/* overview: one band, split in two */
+main{scroll-margin-top:var(--h)}
+#overview{container-type:inline-size;padding-bottom:2.5rem;scroll-margin-top:var(--h)}
+.hero{padding-block:1.75rem 1.5rem}
+h1{font-size:clamp(2.0625rem,.97rem + 3.3vw,3.5rem);line-height:1.08;letter-spacing:-.008em}
+.lead{max-width:46rem;margin-top:.875rem;font-size:1.0625rem}
+.lead a{color:var(--k);font-weight:600}
+.lead .in-t{color:var(--t)}
+.basis{margin-top:.625rem;color:var(--mute);font-size:.9375rem}
+.basis div{display:flex;gap:.3125rem}
+.basis .more{display:none}
+.basis a{color:inherit;white-space:nowrap}
+.plate{display:flex;align-items:center;gap:.625rem;min-height:var(--p);background:var(--op);color:#fff}
+h3.plate{font-size:1.125rem}
+h3.plate>span,.stick h2>span,.plate-net{text-box:trim-both cap alphabetic}
+.half{--edge:max(var(--g),calc((100vw - 72.5rem)/2));padding:0 var(--g) 1.5rem;background:var(--op-wash)}
+@supports (width:1cqw){.half{--edge:max(var(--g),calc((100cqw - 72.5rem)/2))}}
+.half .plate{margin-inline:calc(-1*var(--g));padding:.5rem var(--g)}
+.say{margin-top:1.125rem;color:var(--ink)}
+.nets{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:baseline;align-content:flex-start;margin-top:1rem}
+.nets p{flex:1 1 10rem}
+.nets p+p{flex:0 1 auto}
+.nets b{display:block;font:600 2.875rem/1.05 var(--din);letter-spacing:-.01em;white-space:nowrap}
+.nets span{display:block;color:var(--mute)}
+.nets p+p b{margin-bottom:.25rem;font-size:1.625rem}
+.score{margin-top:1rem}
+.score p{display:flex;justify-content:space-between;margin-top:.375rem}
+.score b{color:var(--ink);font-weight:600}
+.split{display:flex;gap:2px;height:.625rem}
+.split i{display:block;min-width:3px}
+.split .won{background:var(--op);border-radius:.3125rem 0 0 .3125rem}
+.split .lost{background:var(--op-soft);border-radius:0 .3125rem .3125rem 0}
+.split i:only-child{border-radius:.3125rem}
+.lines{margin-top:.75rem}
+.lines div{display:flex;gap:1rem;padding:.4375rem 0;border-top:1px solid var(--op-line)}
+.lines dt{flex:0 0 6rem;color:var(--mute)}
+.lines dd{color:var(--ink)}
+.go{border-top:1px solid var(--op-line)}
+.go a{display:inline-block;margin-top:.75rem;padding:.5rem 0;font-weight:600}
+
+/* sections: the same plate, full width, stays under the header */
+.op{padding-bottom:3.5rem;background:var(--op-wash);scroll-margin-top:var(--h)}
+.stick{position:sticky;top:var(--h);z-index:20;height:var(--p)}
+.stick .wrap{display:flex;flex:1;align-items:center;justify-content:space-between;gap:1rem;min-width:0}
+.stick h2{display:flex;align-items:center;gap:.625rem;color:#fff;font-size:1.125rem;line-height:1.15}
+.plate-net{font:600 1.0625rem/1.2 var(--din);white-space:nowrap}
+.sub ul{display:grid;grid-template-columns:1fr 1fr;column-gap:1rem;padding-top:.5rem}
+.sub a{display:flex;align-items:center;min-height:2.75rem;border-bottom:1px solid var(--op-line);font-size:.9375rem;font-weight:600;text-decoration:none}
+.sub a:hover{text-decoration:underline}
+.intro{display:grid;gap:1.25rem;padding-top:1.5rem}
+.intro h3,.proof h3{font-size:1.1875rem}
+.intro p,.proof p{margin-top:.25rem}
+.block{padding-top:3rem;scroll-margin-top:calc(var(--h) + var(--p) - 1rem)}
+summary,main a{scroll-margin-block:calc(var(--h) + var(--p) + 3.75rem) 1rem}
+.block-head h3{font-size:1.5rem}
+.block-head p{max-width:42rem;margin-top:.375rem}
+.bars{display:none}
+
+/* ledger: one row component for strategies, kinds of market, retired ideas and trend systems */
+.ledger{--c1:3.5rem;--c2:2.75rem;--cb:5.5rem;--cn:6.75rem;--chev:.75rem;--gap:1rem;margin-top:1.125rem}
+.rows>li{margin-inline:calc(-1*var(--g));border-top:1px solid var(--op-line)}
+.rows:last-child{border-bottom:1px solid var(--op-line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto var(--chev);grid-template-areas:"nm net chev" "ds ds ds" "vn vn vn" "st st st" "ct ct ct";column-gap:.75rem;row-gap:.3125rem;align-items:baseline}
+.row-m{grid-template-areas:"nm net chev" "ds ds ds" "ct ct ct"}
+.row-m .ds{color:var(--mute);font-size:.9375rem}
+.row-x{grid-template-areas:"nm nm chev" "ds ds ds"}
+summary.row,.flat{padding:1rem var(--g)}
+summary.row{list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary.row::before{content:"";grid-area:chev;align-self:start;justify-self:center;width:.5rem;height:.5rem;margin-top:.4375rem;border:solid var(--op);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+details[open]>summary.row::before{transform:rotate(-135deg) translate(-3px,-3px)}
+summary.row:hover{background:#fff}
+summary.row:focus-visible{outline-offset:-3px}
+details[open]{background:#fff;box-shadow:inset .25rem 0 0 var(--op)}
+.nm{grid-area:nm;font:600 1.125rem/1.3 var(--din);color:var(--ink);overflow-wrap:anywhere}
+.ds{grid-area:ds}
+.ask{display:block;color:var(--ink)}
+.vn,.st{color:var(--mute);font-size:.9375rem}
+.vn{grid-area:vn}
+.st{grid-area:st}
+.st b{color:var(--ink);font-weight:600}
+.st b::before{content:"";display:inline-block;width:.5625rem;height:.5625rem;margin-right:.5rem;border:2px solid var(--mute);border-radius:50%}
+.st.live b::before{border-color:var(--op);background:var(--op)}
+.ct{grid-area:ct;display:flex;flex-wrap:wrap;column-gap:1.125rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.net{grid-area:net;font:600 1.1875rem/1.3 var(--din);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.net small{display:block;color:var(--mute);font:400 .9375rem/1.4 var(--sans);font-variant-numeric:tabular-nums}
+.row>.strip,.row>.axis,.row>.bar,.bar-key,.cols{display:none}
+.total{padding:.875rem 0;border-top:1px solid var(--op);border-bottom:3px double var(--op)}
+.total .ds{color:var(--mute);font-size:.9375rem}
+.row-s.total{grid-template-areas:"nm net chev" "ds ds ds" "ct ct ct"}
+.detail{padding:0 var(--g) 1.25rem}
+.row-x>.ds{color:var(--ink)}
+.row-x+.detail p{max-width:44rem}
+
+/* time axis */
+.axis,.strip{position:relative;display:block}
+.axis{height:1.375rem}
+.axis span{position:absolute;bottom:0;color:var(--mute);font-size:.875rem;line-height:1.3}
+.strip{height:1.125rem;background:var(--ticks)}
+.strip::before{content:"";position:absolute;inset:auto 0 50%;height:1px;background:var(--op-line)}
+.strip i{position:absolute;top:.3125rem;height:.5rem;min-width:.25rem;border-radius:.125rem}
+.strip .on,.when .on{background:var(--op)}
+.strip .wait,.when .wait{background:var(--op-soft)}
+.when{margin-bottom:.75rem}
+.when p{margin-top:.25rem;color:var(--mute);font-size:.9375rem}
+.when p i{display:inline-block;width:1rem;height:.5rem;margin-right:.375rem;border-radius:.125rem}
+.when p .wait{margin-left:.75rem}
+
+/* the full entry of one strategy or system */
+.facts div{padding:.5rem 0;border-top:1px solid var(--op-line)}
+.facts dt{color:var(--mute);font-size:.9375rem}
+.facts dd{color:var(--ink)}
+
+/* tables */
+table{width:100%;border-collapse:separate;border-spacing:0;color:var(--ink);font-variant-numeric:tabular-nums}
+th,td{padding:0}
+th{font-weight:400;text-align:left}
+thead th{padding-bottom:.375rem;border-bottom:1px solid var(--op);color:var(--mute);font-size:.875rem;line-height:1.3;vertical-align:bottom}
+tbody th,tbody td{padding-block:.4375rem;border-bottom:1px solid var(--op-line);vertical-align:baseline}
+tbody tr:last-child>*{border-bottom:0}
+.m{white-space:nowrap}
+.opened{color:var(--mute)}
+.items td,.items thead th+th{padding-left:.75rem;text-align:right}
+.items th:first-child{width:100%}
+.trades{font-size:.875rem}
+.trades caption{padding:1.25rem 0 .5rem;color:var(--ink);font:600 1.0625rem/1.3 var(--din);text-align:left}
+.trades th+th,.trades td{padding-left:.375rem}
+.trades .m{text-align:right}
+.trades thead .m{white-space:normal}
+.trades tbody>tr>*{white-space:nowrap}
+
+/* forecast scores */
+.scores{margin-top:1.125rem;border-bottom:1px solid var(--op-line)}
+.scores thead th{border-bottom:2px solid var(--op)}
+.scores thead .v{color:var(--ink)}
+.scores th b{display:block;font:600 1.125rem/1.3 var(--din)}
+.scores th b+span{color:var(--text)}
+.scale{display:flex;justify-content:space-between;gap:.75rem;white-space:nowrap}
+.dot{display:inline-block;width:.75rem;height:.75rem;border-radius:50%;background:var(--op)}
+.tick{display:inline-block;width:.1875rem;height:1.125rem;background:var(--ink)}
+thead .dot{margin-right:.4375rem;vertical-align:-.0625rem}
+thead .tick{height:.875rem;margin-right:.4375rem;vertical-align:-.125rem}
+.pair{position:relative;display:block;height:1.4375rem;margin-inline:.375rem}
+.pair::before{content:"";position:absolute;inset:50% -.375rem auto;height:1px;background:var(--op-soft)}
+.pair .gap{position:absolute;top:calc(50% - 1px);height:3px;background:var(--op-soft)}
+.pair .dot{position:absolute;top:calc(50% - .375rem);margin-left:-.375rem}
+.pair .tick{position:absolute;top:calc(50% - .5625rem);margin-left:-.09375rem}
+
+/* verify and footer */
+.opening{max-width:44rem;padding-top:1.5rem;color:var(--ink);font-size:1.1875rem;line-height:1.45}
+.proof{display:grid;gap:1.25rem;margin-top:1.5rem}
+.proof div{padding-top:1.125rem;border-top:1px solid var(--op-line)}
+footer{padding-block:2rem 2.5rem;background:var(--n);color:#dfe3e9;font-size:.9375rem}
+footer p{max-width:52rem}
+footer p+p{margin-top:.75rem}
+footer strong{color:#fff;font-weight:600}
+footer a{color:#fff}
+
+/* phones: the two tabs carry the two nets, and the band under them has room for its whole name */
+.tab-net{display:none}
+@media (max-width:39.99rem){
+:root{--h:3.75rem}
+.tab-k,.tab-t{display:grid;grid-template-columns:auto auto;align-content:center;gap:.125rem .4375rem;line-height:1.2}
+.tab-net{display:block;grid-column:1/-1;font:600 1rem/1.15 var(--din);font-variant-numeric:tabular-nums;text-align:center}
+.stick .plate-net{display:none}
+}
+@media (max-width:24rem){
+.stick h2{font-size:1.0625rem}
+}
+/* large text on a small screen: nothing stays fixed, the tabs take two lines, and table rows wrap */
+@media (max-width:19.99rem){
+.top{position:static;height:auto}
+.tabs{flex-wrap:wrap}
+.tabs li{flex-basis:45%}
+.stick{position:static;height:auto;padding-block:.5rem}
+.lines div,.basis div{display:block}
+.nets p:first-child b{font-size:min(2.875rem,13.5vw)}
+.items,.items tbody,.items caption,.trades,.trades tbody,.trades caption{display:block}
+.items thead,.trades thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.items tbody tr,.trades tbody tr{display:flex;flex-wrap:wrap;column-gap:.75rem;padding:.4375rem 0;border-bottom:1px solid var(--op-line)}
+.items tbody tr:last-child,.trades tbody tr:last-child{border-bottom:0}
+.items tbody tr>*,.trades tbody tr>*{padding:0;border:0}
+.items tbody th{flex:0 0 100%}
+.items td:nth-child(2)::after{content:" settled"}
+.items td:nth-child(3)::after{content:" won"}
+.items td:nth-child(4)::after{content:" lost"}
+}
+
+@media (max-width:47.99rem){
+.scores,.scores thead,.scores tbody{display:block}
+.scores thead tr{display:flex;flex-wrap:wrap;gap:.625rem 1.25rem;padding-bottom:.375rem;border-bottom:2px solid var(--op)}
+.scores thead th{padding:0;border:0;font-size:.9375rem}
+.scores thead th:first-child,.scores thead .c{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.scores thead .dots{order:1;flex:0 0 100%;font-size:.875rem}
+.scores tbody tr{display:grid;grid-template-columns:1fr 1fr auto;gap:.5rem .75rem;padding:1rem 0;border-top:1px solid var(--op-line)}
+.scores tbody tr:first-child{border-top:0}
+.scores tbody tr>*{padding:0;border:0}
+.scores tbody th,.scores tbody .dots{grid-column:1/-1}
+.scores tbody td>i:not([class]){display:block;color:var(--mute);font-size:.875rem}
+}
+@media (max-width:15.99rem){
+.scores tbody tr{display:block}
+.scores tbody tr>*{display:block;margin-top:.375rem}
+.scale,.nb,time{white-space:normal}
+}
+
+@media (min-width:40rem){
+:root{--g:1.5rem;--h:3.25rem;--p:3rem}
+.top .wrap{gap:1.5rem;padding-inline:var(--g)}
+.brand{display:block}
+.tabs{justify-content:flex-end;gap:.25rem}
+.tabs li{flex:none}
+.tab{padding-inline:.875rem}
+.hero{padding-block:2.5rem 2rem}
+.lead{font-size:1.1875rem}
+.basis{display:grid;grid-template-columns:1fr 1fr;column-gap:3rem;margin-top:1.25rem}
+.basis div,.basis .more{display:flex;gap:1rem;padding:.4375rem 0;border-top:1px solid var(--line)}
+.basis dt{flex:0 0 5.5rem}
+.basis dd{color:var(--ink)}
+.duo{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(9,auto)}
+.half{display:grid;grid-row:span 9;grid-template-rows:subgrid;align-content:start;grid-template-columns:minmax(0,1fr);padding:0 1.5rem 1.75rem}
+.half .lines{display:grid;grid-row:span 4;grid-template-rows:subgrid}
+.half:first-child{padding-left:var(--edge)}
+.half:last-child{padding-right:var(--edge)}
+.half .plate{min-height:3.5rem;margin-inline:-1.5rem;padding:.5rem 1.5rem}
+.half:first-child .plate{margin-left:calc(-1*var(--edge));padding-left:var(--edge)}
+.half:last-child .plate{margin-right:calc(-1*var(--edge));padding-right:var(--edge)}
+.stick h2{font-size:1.25rem;white-space:nowrap}
+.sub ul{display:flex;gap:1.75rem;padding-top:.5rem}
+.sub a{border:0;text-decoration:underline}
+.intro{gap:1rem}
+.intro div,.block-head,.proof div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:2rem;align-items:baseline}
+.intro p,.block-head p,.proof p{grid-column:2/-1;margin-top:0}
+.proof p{max-width:44rem}
+.proof a{white-space:nowrap}
+.ledger{margin-top:.625rem}
+.rows>li{position:relative;margin-inline:-1rem;border-top:0}
+.rows>li+li::before{content:"";position:absolute;inset:0 1rem auto;z-index:1;border-top:1px solid var(--op-line)}
+summary.row,.flat{padding:1rem}
+.row{column-gap:var(--gap);row-gap:.125rem}
+.cols,.total{row-gap:0}
+.cols{position:sticky;top:calc(var(--h) + var(--p));z-index:10;display:grid;align-items:end;padding-block:.75rem .5rem;border-bottom:2px solid var(--op);background:var(--op-wash);box-shadow:-1rem 0 0 var(--op-wash),1rem 0 0 var(--op-wash)}
+.cols>*,.cols>.ds,.cols .ct>*{color:var(--mute);font:400 .875rem/1.3 var(--sans)}
+.row-s,.row-s.total{grid-template-columns:var(--chev) minmax(0,1fr) var(--c1) var(--c2) var(--c2) var(--cn);grid-template-areas:"chev nm c1 c2 c3 net" "chev ds c1 c2 c3 net" "chev vn c1 c2 c3 net" "chev st c1 c2 c3 net"}
+.row-m{grid-template-columns:var(--chev) minmax(0,1fr) var(--c1) var(--c2) var(--c2) var(--cb) var(--cn);grid-template-areas:"chev nm c1 c2 c3 bar net" "chev ds c1 c2 c3 bar net"}
+.row-x{grid-template-columns:var(--chev) minmax(0,1fr) minmax(0,1.4fr);grid-template-areas:"chev nm ds"}
+summary.row::before{transform:rotate(-45deg)}
+details[open]>summary.row::before{transform:rotate(45deg)}
+.ct{display:contents}
+.ct i{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ct>span{color:var(--ink);text-align:right}
+.ct>span:nth-child(1){grid-area:c1}
+.ct>span:nth-child(2){grid-area:c2}
+.ct>span:nth-child(3){grid-area:c3}
+.cols .st{display:none}
+.total{font-variant-numeric:tabular-nums}
+.total .ct>span{font-weight:600}
+.row>.bar,.bar{display:block;position:relative;align-self:start;height:.625rem}
+.row>.bar{margin-top:.5rem}
+.row>.bar,.bar-key{grid-area:bar}
+.bar::before{content:"";position:absolute;left:50%;top:-.375rem;bottom:-.375rem;width:1px;background:var(--mute)}
+.bar i{position:absolute;top:0;bottom:0;min-width:2px}
+.bar .up{left:calc(50% + 1px);border-radius:0 .25rem .25rem 0;background:var(--gain)}
+.bar .down{right:50%;border-radius:.25rem 0 0 .25rem;background:var(--loss)}
+.bar-key{display:grid;grid-template-columns:1fr 1fr;column-gap:.75rem}
+.bar-key span:first-child{text-align:right}
+.detail{padding:.25rem 1rem 1.5rem calc(1rem + var(--chev) + var(--gap))}
+.row-m+.detail{padding-top:0;padding-left:1rem}
+details[open]>.row-m{padding-bottom:.75rem}
+.facts{display:grid;grid-template-columns:1fr 1.6fr;gap:1rem var(--gap);padding-top:1rem;border-top:1px solid var(--op-line)}
+.facts div{padding:0;border:0}
+.facts div:only-child{grid-column:1/-1}
+.items{table-layout:fixed}
+.items th:first-child{width:auto}
+.items tbody th{overflow-wrap:anywhere}
+.items .w-n{width:calc(var(--c1) + var(--gap))}
+.items .w-c{width:calc(var(--c2) + var(--gap))}
+.items .w-m{width:calc(var(--cb) + var(--cn) + 2*var(--gap))}
+.parts .w-m{width:calc(var(--cn) + var(--gap))}
+.items thead th{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.items tbody th{padding-left:calc(var(--chev) + var(--gap))}
+.items tbody tr:first-child>*{border-top:1px solid var(--op-line)}
+.trades{table-layout:fixed;font-size:1rem}
+.trades thead th:nth-child(1){width:25%}
+.trades thead th:nth-child(2),.trades thead th:nth-child(3){width:14%}
+.trades thead th:nth-child(4){width:21%}
+.trades th+th,.trades td{padding-left:1rem}
+.trades caption{padding-top:1.5rem}
+}
+
+@media (min-width:48rem){
+.ledger{--cb:11rem;--gap:1.25rem}
+.scores{table-layout:fixed}
+.scores thead th:nth-child(n+3){width:7rem;text-align:right}
+.scores thead .c{width:6.75rem}
+.scores thead .v,.scores thead .dots{white-space:nowrap}
+.scores td,.scores thead th+th{padding-left:var(--gap,1.25rem)}
+.scores td{text-align:right}
+.scores tbody>tr>*{padding-block:.875rem}
+.scores tbody .dots{vertical-align:top}
+.scores td>i:not([class]){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
+
+@media (min-width:65rem){
+:root{--g:2.5rem;--h:3.5rem;--p:3.125rem}
+.wide{position:static;width:auto;height:auto;overflow:visible;clip-path:none}
 .narrow{display:none}
-.wide .chart{min-width:560px}
-.chart{display:block;width:100%;height:auto}
-.chart .ax{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;fill:#8d887c}
-.chart .tick{font-family:var(--mono);font-size:12px;fill:#3a3833}
-.chart .name{font-family:var(--sans);font-size:13px;font-weight:600;fill:#26251f}
-.chart .sub{font-family:var(--sans);font-size:11.5px;fill:#6f6c64}
-.chart .val{font-family:var(--mono);font-size:12.5px;font-weight:600}
-.chart .callout{font-family:var(--mono);font-size:14px;font-weight:700}
-.legend{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--muted);
-margin:6px 2px 4px}
-.legend span{display:flex;align-items:center;gap:7px}
-.sw{width:11px;height:11px;border-radius:2px;display:inline-block}
-/* The date the bars were last measured. Quiet, monospaced and directly under
-   the chart, because it qualifies the numbers rather than commenting on them. */
-.asof{font-family:var(--mono);font-size:12px;color:var(--muted);margin:-4px 0 18px}
-.note{background:var(--wash);border-left:3px solid var(--slate);padding:16px 18px;
-margin:24px 0;font-size:15.5px}
-.note strong{color:var(--ink)}
-.kill{border-top:1px solid var(--rule);padding:16px 0 4px}
-.kill h3{font-size:17px;font-weight:650;color:var(--ink);margin:0 0 5px;
-font-family:var(--sans)}
-.kill p{font-size:15.5px;color:var(--body);margin:0;max-width:40em}
-.steps{counter-reset:s;list-style:none;padding:0;margin:18px 0 0}
-.steps li{counter-increment:s;position:relative;padding:0 0 18px 42px;
-max-width:38em;font-size:16px}
-.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;
-height:26px;border-radius:50%;background:var(--ink);color:var(--paper);
-font-family:var(--mono);font-size:12.5px;display:flex;align-items:center;
-justify-content:center}
-code{font-family:var(--mono);font-size:.88em;background:var(--wash);
-padding:1.5px 5px;border-radius:3px;word-break:break-word}
-footer{margin-top:64px;border-top:1px solid var(--rule);padding-top:24px;
-font-size:13.5px;color:var(--muted)}
-footer p{max-width:44em;margin:0 0 12px}
-footer .fine{font-size:12.5px;line-height:1.6}
-@media (max-width:720px){
-body{font-size:16px}
-.wrap{padding:0 18px 72px}
-header{padding-top:38px}
-.dek{font-size:18px}
-.stats{grid-template-columns:repeat(2,1fr)}
-.stat{padding:15px 13px}
-.stat .v{font-size:23px}
-.stat .s{font-size:12.5px}
-.panel{padding:14px 12px 10px}
-section{padding-top:40px}
-.wide{display:none}
-.narrow{display:block}
+.tab{padding-inline:1.125rem;font-size:1rem}
+.hero{display:grid;grid-template-columns:1fr 1fr;column-gap:5rem;padding-block:3rem 2.5rem}
+h1,.stale{grid-column:1/-1}
+.basis{display:block;margin-top:1.25rem}
+.lead{font-size:1.25rem;line-height:1.5}
+.half{padding-inline:2.5rem}
+.half .plate{margin-inline:-2.5rem;padding-inline:2.5rem}
+h3.plate,.stick h2{font-size:1.375rem}
+.say{font-size:1.0625rem}
+.nets b{font-size:3.375rem}
+.nets p+p b{margin-bottom:.3125rem;font-size:1.875rem}
+.plate-net{font-size:1.1875rem}
+.sub{position:sticky;top:var(--h);z-index:21;height:var(--p);margin-top:calc(-1*var(--p));pointer-events:none}
+.sub ul{align-items:center;gap:1.5rem;height:100%;padding-top:0}
+.sub ul::before{content:"";flex:0 0 calc((100% - 5rem)/3 + 1rem)}
+.sub a{min-height:0;padding:.5rem 0 .125rem;border-bottom:2px solid transparent;color:#fff;font-weight:400;text-decoration:none;pointer-events:auto}
+.sub a:hover{border-bottom-color:#fff;text-decoration:none}
+.sub a:focus-visible{outline-color:#fff}
+.intro{grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem;padding-top:2.25rem}
+.intro div{display:block}
+.intro p{margin-top:.25rem}
+.block-head,.proof div{column-gap:2.5rem}
+.block{padding-top:4rem}
+.op{padding-bottom:5rem}
+.ledger{--c1:4rem;--c2:3.25rem;--cb:18rem;--cn:7rem;--name:calc((100% - 5rem)/3 + 2.5rem - var(--chev) - 2*var(--gap))}
+.row-s,.row-s.total{grid-template-columns:var(--chev) var(--name) minmax(0,1fr) var(--c1) var(--c2) var(--c2) var(--cn);grid-template-areas:"chev nm st c1 c2 c3 net" "chev ds st c1 c2 c3 net" "chev vn st c1 c2 c3 net"}
+.row-x{grid-template-columns:var(--chev) var(--name) minmax(0,1fr)}
+.row-x+.detail{padding-left:calc((100% - 5rem - 2rem)/3 + 3.5rem)}
+.cols .st,.st b{display:block}
+.detail{--name:calc((100% - 3rem)/3 - .75rem)}
+.pairup{display:grid;grid-template-columns:var(--name) minmax(0,1fr);column-gap:var(--gap);align-items:start;padding-top:1rem;border-top:1px solid var(--op-line)}
+.facts{display:block;padding:0;border:0}
+.facts div+div{margin-top:1rem}
+.facts dd{max-width:19rem}
+.trades caption{padding-top:0}
+.scores thead th:first-child{width:32.75%}
+.scores thead th:nth-child(n+3){width:8.75rem}
+.scores thead .c{width:10rem}
+.opening{padding-top:2.25rem;font-size:1.375rem}
+}
+
+@media (min-width:76rem){
+.stick h2{font-size:1.625rem}
+.bars{display:inline}
+.when{display:none}
+.row-s,.row-s.total{grid-template-columns:var(--chev) var(--name) 10.75rem minmax(0,1fr) var(--c1) var(--c2) var(--c2) var(--cn);grid-template-areas:"chev nm st strip c1 c2 c3 net" "chev ds st strip c1 c2 c3 net" "chev vn st strip c1 c2 c3 net"}
+.row>.strip,.row>.axis{display:block;grid-area:strip}
+.row>.strip{align-self:start;margin-top:.1875rem}
+.row>.axis{height:1.125rem}
+.plate-net span{position:static;width:auto;height:auto;margin-right:.5rem;overflow:visible;clip-path:none;font:400 .9375rem/1 var(--sans)}
+}
+
+/* on a tall monitor the last section still reaches the header when its link is used */
+@media (min-height:56rem) and (max-height:100rem){
+#verify{min-height:calc(100svh - var(--h) - 17rem)}
+}
+
+/* the header follows the reader: a tab is lit while its section is under it */
+@keyframes lit{from,to{background:var(--tab);color:#fff}}
+@keyframes lit-mark{from,to{color:#fff}}
+@keyframes lit-line{from,to{box-shadow:inset 0 -.1875rem 0 var(--ink)}}
+@keyframes lit-part{from,to{border-bottom-color:#fff}}
+@supports (animation-timeline:view()){
+body{timeline-scope:--overview,--kalshi,--trend,--verify,--part-1,--part-2,--part-3,--part-4}
+#overview,.op{view-timeline-axis:block;view-timeline-inset:calc(var(--h) + .5rem) calc(100% - var(--h) - .5rem - 1px)}
+.block{view-timeline-axis:block;view-timeline-inset:calc(var(--h) + var(--p) + 4rem) calc(100% - var(--h) - var(--p) - 4rem - 1px)}
+#overview{view-timeline-name:--overview}
+#kalshi{view-timeline-name:--kalshi}
+#trend{view-timeline-name:--trend}
+#verify{view-timeline-name:--verify}
+#strategies{view-timeline-name:--part-1}
+#markets{view-timeline-name:--part-2}
+#forecasts{view-timeline-name:--part-3}
+#tested{view-timeline-name:--part-4}
+.tab{animation:lit linear;animation-range:cover}
+.tab .mark,.tab-net{animation:lit-mark linear;animation-range:cover}
+.tab-o{animation-name:lit-line;animation-timeline:--overview}
+.tab-k,.tab-k .mark,.tab-k .tab-net{animation-timeline:--kalshi}
+.tab-t,.tab-t .mark,.tab-t .tab-net{animation-timeline:--trend}
+.tab-v{animation-timeline:--verify}
+}
+@supports (animation-timeline:view()){
+@media (min-width:65rem){
+.sub a{animation:lit-part linear;animation-range:cover}
+.sub .sub-1{animation-timeline:--part-1}
+.sub .sub-2{animation-timeline:--part-2}
+.sub .sub-3{animation-timeline:--part-3}
+.sub .sub-4{animation-timeline:--part-4}
+}
+}
+@media (prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+summary.row:is(:hover,:focus)::before{transition:transform .16s ease-out}
+}
+/* a phone held sideways, or a window zoomed far in: only the tabs stay */
+@media (max-height:30rem){
+.stick,.sub,.cols{position:static}
+}
+@media print{
+.top,.stick,.sub,.cols{position:static}
+.top{box-shadow:none}
+.top nav,.sub,.go{display:none}
+.duo,.half,.half .lines{display:block}
+.plate,.split i,.strip,.strip::before,.strip i,.when i,.bar::before,.bar i,.pair::before,.pair i,.dot,.tick,.st b::before{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+details::details-content{content-visibility:visible;block-size:auto}
+summary,.flat,tr,.half,.intro div,.proof div,footer{break-inside:avoid}
+caption,.block-head,.cols{break-after:avoid}
+.cols{box-shadow:none}
+.items thead th{position:static;width:auto;height:auto;overflow:visible;clip-path:none}
+.items thead th:first-child{padding-left:calc(var(--chev) + var(--gap))}
+.parts thead th:first-child{padding-left:0}
+.items tbody tr:first-child{break-before:avoid}
+footer{background:none;color:var(--text)}
+footer strong,footer a{color:var(--ink)}
+}
+/* notes that a figure is old or missing */
+.stale,.missing{max-width:46rem;margin-top:1.125rem;padding:.75rem 1rem;border-left:.25rem solid var(--loss);background:#fdf3f0;color:var(--ink)}
+.op .missing{margin-top:2rem}
+
+/* what one strategy traded: the same columns as the row above it */
+.parts{margin-top:1rem}
+.items tbody th{overflow-wrap:anywhere}
+.parts caption{padding:.5rem 0;color:var(--ink);font:600 1.0625rem/1.3 var(--din);text-align:left}
+@media (min-width:40rem){
+.parts{margin-top:.75rem}
+.parts tbody th{padding-left:0}
+}
+@media (min-width:65rem){
+.parts{margin-top:0}
+.parts caption{padding-top:0}
+}
+/* above the total: what the rows add up to, and what settled after they stop */
+.part-sum{border-bottom:0}
+.part-sum+.part-sum{border-top-color:var(--op-line)}
+.part-sum .ct>span{font-weight:400}
+/* a contrast theme paints every background in one color, so the marks that carry a figure take the text color */
+@media (forced-colors:active){
+.split i,.strip::before,.strip i,.when i,.bar::before,.bar i,.pair::before,.pair i,.dot,.tick,.st.live b::before{forced-color-adjust:none}
+.split .won,.strip::before,.strip .on,.when .on,.bar::before,.bar .up,.bar .down,.pair::before,.dot,.tick,.st.live b::before{background:CanvasText}
+.split .lost,.strip .wait,.when .wait,.pair .gap{background:GrayText}
+.st.live b::before{border-color:CanvasText}
 }
 </style>
 </head>
 <body>
-<div class="rule-top"></div><div class="wrap">
-<header>
-<p class="eyebrow">Verified record / updated daily</p>
-<h1>What my trading system actually did.</h1>
-<p class="dek">I am Kidus. I built and run a systematic trading operation on Kalshi and three trend-following systems in crypto and US stocks, and this page is their complete record, rebuilt every day and committed whenever the record moves. It reports every market series with a settled verdict, and the forecasts that lost. The losing numbers are here for the same reason the winning ones are.</p>
-<p class="stamp">Published December 25, 2026 (2026-12-25)</p>
-<div class="stats">
-<div class="stat"><p class="k">System result, 30 days</p><p class="v pos">+$53.38</p><p class="s">realized and settled, after fees</p></div>
-<div class="stat"><p class="k">Settled record</p><p class="v">666W / 156L</p><p class="s">81% across 181 market series</p></div>
-<div class="stat"><p class="k">Engines still running</p><p class="v neg">-$96.13</p><p class="s">settled, all time, after fees</p></div>
-<div class="stat"><p class="k">Experiments I shut off</p><p class="v neg">-$25.38</p><p class="s">what the failures cost, total -$121.51</p></div>
+<a class="skip" href="#main">Skip to the record</a>
+<svg class="defs" aria-hidden="true" focusable="false" width="0" height="0">
+<symbol id="mark-k" viewBox="0 0 16 16"><path d="M1 1h14v14H1z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M1 1h7v14H1z" fill="currentColor"/></symbol>
+<symbol id="mark-t" viewBox="0 0 16 16"><path d="M1 1h14v14H1z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M1 15 15 1v14z" fill="currentColor"/></symbol>
+</svg>
+<header class="top">
+<div class="wrap">
+<p class="brand"><b>Kidus</b> trading record</p>
+<nav aria-label="Sections">
+<ul class="tabs">
+<li><a class="tab tab-o" href="#overview"><span>Overview</span> </a></li>
+<li><a class="tab tab-k" href="#kalshi"><svg class="mark" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#mark-k"/></svg><span>Kalshi<span class="wide"> prediction markets</span></span> <b class="tab-net neg">-$84.69</b></a></li>
+<li><a class="tab tab-t" href="#trend"><svg class="mark" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#mark-t"/></svg><span>Trend<span class="wide"> following</span></span> <b class="tab-net neg">-$121.87</b></a></li>
+<li><a class="tab tab-v" href="#verify"><span>Verify<span class="wide"> this page</span></span> </a></li>
+</ul>
+</nav>
 </div>
 </header>
-<section>
-<p class="kicker">Trend following</p>
-<h2>Three trend systems, real money</h2>
-<p>Beside the Kalshi operation I run three trend-following systems with real money, in crypto and in US stocks. Each one holds its market only while the trend is up and steps aside into cash when the trend breaks. That shape loses small and often and earns on the long runs, so short stretches of this record will look worse than the long ones. These are live results since each system started, after fees and net of deposits. Backtests are not shown here: this page only reports money that actually moved.</p>
-<div class="stats">
-<div class="stat"><p class="k">Crypto trend, spot</p><p class="v neg">-$3.48</p><p class="s">-0.3% since August 20, 2026; 3W / 3L closed; in cash</p></div>
-<div class="stat"><p class="k">Crypto trend, 2x futures</p><p class="v neg">-$15.88</p><p class="s">-1.6% since October 11, 2026; 0W / 1L closed; in cash</p></div>
-<div class="stat"><p class="k">Nasdaq trend, 2x fund</p><p class="v neg">-$103.46</p><p class="s">-20.7% since October 11, 2026; 2W / 1L closed; holding SGOV</p></div>
-<div class="stat"><p class="k">All three</p><p class="v neg">-$122.82</p><p class="s">sum of each system since its own start</p></div>
+<main id="main">
+<section id="overview" aria-labelledby="page-title">
+<div class="wrap hero">
+<h1 id="page-title">What my trading systems actually did.</h1>
+<p class="lead">I am Kidus. I run two separate operations with real money: <a class="in-k" href="#kalshi">prediction markets on Kalshi</a>, and <a class="in-t" href="#trend">trend following in crypto and US stocks</a>. This page is the record of both, with the losses shown as plainly as the wins.</p>
+<dl class="basis">
+<div><dt>Published</dt><dd><time datetime="2026-12-25">December 25, 2026</time></dd></div>
+<div class="more"><dt>Covers</dt><dd>Results since <time datetime="2026-06-20">June 20, 2026</time></dd></div>
+<div class="more"><dt>Basis</dt><dd>Real money, in US dollars, after fees</dd></div>
+<div class="more"><dt>Audit</dt><dd>None by a third party. <a href="#verify">Check it yourself</a></dd></div>
+</dl>
 </div>
-<h3>Crypto trend, spot</h3>
-<p class="stamp">BTC and ETH, long or cash, no leverage. Venue: a US spot crypto exchange.</p>
-<table class="trades"><thead><tr><th>Date</th><th>Asset</th><th>Side</th><th>Price</th><th>Result after fees</th></tr></thead><tbody>
-<tr><td>2026-10-14</td><td>BTC</td><td>sell</td><td>$81,710.13</td><td class="neg">-$11.04</td></tr>
-<tr><td>2026-10-09</td><td>BTC</td><td>buy</td><td>$82,596.67</td><td class="">opened</td></tr>
-<tr><td>2026-10-07</td><td>ETH</td><td>sell</td><td>$2,557.51</td><td class="neg">-$7.32</td></tr>
-<tr><td>2026-10-03</td><td>ETH</td><td>buy</td><td>$2,696.65</td><td class="">opened</td></tr>
-<tr><td>2026-10-03</td><td>BTC</td><td>buy</td><td>$85,052.55</td><td class="">opened</td></tr>
-<tr><td>2026-10-01</td><td>ETH</td><td>sell</td><td>$2,703.06</td><td class="pos">+$9.41</td></tr>
-<tr><td>2026-10-01</td><td>BTC</td><td>sell</td><td>$84,787.66</td><td class="neg">-$1.25</td></tr>
-<tr><td>2026-09-21</td><td>BTC</td><td>buy</td><td>$85,553.97</td><td class="">opened</td></tr>
-<tr><td>2026-09-12</td><td>ETH</td><td>buy</td><td>$2,530.10</td><td class="">opened</td></tr>
-<tr><td>2026-09-10</td><td>BTC</td><td>sell</td><td>$76,806.57</td><td class="pos">+$2.16</td></tr>
-<tr><td>2026-09-05</td><td>ETH</td><td>sell</td><td>$2,479.45</td><td class="pos">+$6.10</td></tr>
-<tr><td>2026-08-20</td><td>ETH</td><td>buy</td><td>$2,370.89</td><td class="">opened</td></tr>
+<h2 class="sr">The two operations at a glance</h2>
+<div class="duo">
+<article class="half op-k" aria-labelledby="over-kalshi">
+<h3 class="plate" id="over-kalshi"><svg class="mark" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#mark-k"/></svg><span>Prediction markets on Kalshi</span></h3>
+<p class="say"><span class="nb">Yes-or-no</span> contracts on real events, such as who wins an election or where the price of gold finishes the day. Many separate positions, each on one question.</p>
+<div class="nets"><p><b class="neg">-$84.69</b> <span>net after fees since <time datetime="2026-06-20">June 20, 2026</time></span></p><p><b class="pos">+$54.91</b> <span>in the last 30 days</span></p></div>
+<div class="score">
+<div class="split" aria-hidden="true"><i class="won" style="width:79.11%"></i><i class="lost" style="width:20.89%"></i></div>
+<p><span><b>784</b> won</span> <span><b>207</b> lost</span></p>
+</div>
+<dl class="lines"><div><dt>Settled</dt><dd>991 positions</dd></div><div><dt>Open now</dt><dd>No positions</dd></div><div><dt>Running</dt><dd>2 of 5 strategies</dd></div><div><dt>Main loss</dt><dd><span class="neg">-$74.13</span> from Daily commodity prices through <time datetime="2026-11-30">Nov 30, 2026</time>, when the net was -$134.67</dd></div></dl>
+<p class="go"><a href="#kalshi">See the Kalshi record</a></p>
+</article>
+<article class="half op-t" aria-labelledby="over-trend">
+<h3 class="plate" id="over-trend"><svg class="mark" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#mark-t"/></svg><span>Trend following in crypto and US stocks</span></h3>
+<p class="say">Three systems that hold bitcoin, ether or a 2x <span class="nb">Nasdaq-100</span> fund while the price is trending up, and move to cash when the trend breaks.</p>
+<div class="nets"><p><b class="neg">-$121.87</b> <span>net after fees since <time datetime="2026-08-20">August 20, 2026</time></span></p></div>
+<div class="score">
+<div class="split" aria-hidden="true"><i class="won" style="width:44.44%"></i><i class="lost" style="width:55.56%"></i></div>
+<p><span><b>4</b> won</span> <span><b>5</b> lost</span></p>
+</div>
+<dl class="lines"><div><dt>Closed</dt><dd>9 trades</dd></div><div><dt>Holds now</dt><dd><span class="nb">T-bills</span> in one system, cash in two</dd></div><div><dt>Running</dt><dd>3 of 3 systems</dd></div><div><dt>Main loss</dt><dd><span class="neg">-$103.52</span> from Nasdaq trend, 2x fund</dd></div></dl>
+<p class="go"><a href="#trend">See the trend record</a></p>
+</article>
+</div>
+</section>
+<section id="kalshi" class="op op-k" aria-labelledby="kalshi-title">
+<div class="plate stick"><div class="wrap">
+<h2 id="kalshi-title"><svg class="mark" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#mark-k"/></svg><span>Prediction markets on Kalshi</span></h2>
+<p class="plate-net"><span>Net after fees</span> -$84.69</p>
+</div></div>
+<nav class="sub" aria-label="Parts of this section"><ul class="wrap"><li><a class="sub-1" href="#strategies">Strategies</a></li><li><a class="sub-2" href="#markets">Results by market</a></li><li><a class="sub-3" href="#forecasts">Forecast accuracy</a></li><li><a class="sub-4" href="#tested">Tested and shut off</a></li></ul></nav>
+<div class="wrap">
+<div class="intro">
+<div><h3>What Kalshi is</h3><p>A US exchange for <span class="nb">yes-or-no</span> contracts on real events, regulated by the CFTC, the federal agency that oversees futures markets. You can buy either side of a question, yes or no. The side that turns out right pays $1 and the other pays nothing. A yes price of 50 cents therefore means the market sees an even chance.</p></div>
+<div><h3>What I do there</h3><p>I take many separate positions, each on one question. Most of them win, but each win is small and one loss can wipe out many of them. So judge the record by the net after fees, not by the number of wins.</p></div>
+<div><h3>What is left out</h3><p>Single positions are not listed, because a full list would show how the strategies trade. For the same reason the results by strategy and by kind of market are updated once a month. Four World Cup markets are in no total here: a software fault kept buying them. They made $129.99, and no strategy earned that. A smaller fault in June 2026 touched three markets. Those are counted, and together they made $1.03.</p></div>
+</div>
+<div class="block" id="strategies">
+<div class="block-head">
+<h3>Strategies</h3>
+<p>Five strategies and a group of smaller experiments have traded with real money, and two are running today. <span class="bars" aria-hidden="true">Solid bars run from the first to the last month each one traded; the pale end is positions waiting for their result. </span>The rows run through <time datetime="2026-11-30">November 30, 2026</time>. I update them once a month, because a daily split would show single positions. Open a row to see what it traded and where its results come from.</p>
+</div>
+<div class="ledger" style="--ticks:linear-gradient(var(--op-soft),var(--op-soft)) 14.5% 0/1px 100% no-repeat,linear-gradient(var(--op-soft),var(--op-soft)) 44.4% 0/1px 100% no-repeat,linear-gradient(var(--op-soft),var(--op-soft)) 73.9% 0/1px 100% no-repeat">
+<p class="row row-s cols" aria-hidden="true"><span class="nm">Strategy</span><span class="st">Status</span><span class="axis"><span style="left:14.5%">Jul</span><span style="left:44.4%">Sep</span><span style="left:73.9%">Nov</span></span><span class="ct"><span>Settled</span><span>Won</span><span>Lost</span></span><span class="net">Net after fees</span></p>
+<ul class="rows">
+<li><details id="strategy-commodities">
+<summary class="row row-s">
+<h4 class="nm">Daily commodity prices</h4>
+<span class="ds"><span class="ask">Will gold finish the day above a set price?</span> The same question for silver, copper, natural gas and crude oil.</span>
+<span class="vn">On Kalshi since <time datetime="2026-10">Oct 2026</time></span>
+<span class="st live"><b>Running</b> <span></span></span>
+<span class="strip" aria-hidden="true"><i class="on" style="left:58.9%;width:41.1%"></i></span>
+<span class="ct"><span>69 <i>settled</i></span> <span>63 <i>won</i></span> <span>6 <i>lost</i></span></span>
+<span class="net neg"><i>net after fees </i>-$74.13</span>
+</summary>
+<div class="detail">
+<div class="when" aria-hidden="true"><span class="axis"><span style="left:14.5%">Jul</span><span style="left:44.4%">Sep</span><span style="left:73.9%">Nov</span></span><span class="strip" aria-hidden="true"><i class="on" style="left:58.9%;width:41.1%"></i></span><p><span><i class="on"></i>trading</span></p></div>
+<div class="pairup">
+<dl class="facts"><div><dt>Where the result comes from</dt><dd>ICE, a futures exchange, and Pyth, a price service</dd></div></dl>
+<table class="items parts"><caption>What it traded</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Crude oil</th><td>30</td><td>26</td><td>4</td><td class="m neg">-$182.93</td></tr>
+<tr><th scope="row">Gold</th><td>15</td><td>14</td><td>1</td><td class="m neg">-$32.76</td></tr>
+<tr><th scope="row">Natural gas</th><td>9</td><td>9</td><td>0</td><td class="m pos">+$17.81</td></tr>
+<tr><th scope="row">Silver</th><td>9</td><td>8</td><td>1</td><td class="m pos">+$41.79</td></tr>
+<tr><th scope="row">Copper</th><td>6</td><td>6</td><td>0</td><td class="m pos">+$81.96</td></tr>
 </tbody></table>
-<p class="stamp">1 older trade is in record.json.</p>
-<h3>Crypto trend, 2x futures</h3>
-<p class="stamp">BTC and ETH perpetual futures at about 2x, long or cash. Venue: Coinbase Financial Markets.</p>
-<table class="trades"><thead><tr><th>Date</th><th>Asset</th><th>Side</th><th>Price</th><th>Result after fees</th></tr></thead><tbody>
-<tr><td>2026-10-14</td><td>BTC</td><td>sell</td><td>$81,620.00</td><td class="neg">-$14.97</td></tr>
-<tr><td>2026-10-10</td><td>BTC</td><td>buy</td><td>$82,930.00</td><td class="">opened</td></tr>
+</div>
+</div>
+</details></li>
+<li><details id="strategy-events">
+<summary class="row row-s">
+<h4 class="nm">Everyday events</h4>
+<span class="ds"><span class="ask">Will the average US gas price be above a set level today?</span> And many other kinds of question: airport passenger counts, economic reports, approval ratings, films and TV, and some elections. It no longer trades weather or sports.</span>
+<span class="vn">On Kalshi since <time datetime="2026-10">Oct 2026</time></span>
+<span class="st live"><b>Running</b> <span></span></span>
+<span class="strip" aria-hidden="true"><i class="on" style="left:58.9%;width:41.1%"></i></span>
+<span class="ct"><span>255 <i>settled</i></span> <span>227 <i>won</i></span> <span>28 <i>lost</i></span></span>
+<span class="net pos"><i>net after fees </i>+$8.21</span>
+</summary>
+<div class="detail">
+<div class="when" aria-hidden="true"><span class="axis"><span style="left:14.5%">Jul</span><span style="left:44.4%">Sep</span><span style="left:73.9%">Nov</span></span><span class="strip" aria-hidden="true"><i class="on" style="left:58.9%;width:41.1%"></i></span><p><span><i class="on"></i>trading</span></p></div>
+<div class="pairup">
+<dl class="facts"><div><dt>Where the result comes from</dt><dd>Outside sources such as AAA, the Transportation Security Administration and the US Department of Labor</dd></div></dl>
+<table class="items parts"><caption>What it traded</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Weather and earthquakes</th><td>87</td><td>70</td><td>17</td><td class="m neg">-$10.19</td></tr>
+<tr><th scope="row">Economy, fuel and travel</th><td>61</td><td>57</td><td>4</td><td class="m pos">+$8.59</td></tr>
+<tr><th scope="row">Sports</th><td>32</td><td>29</td><td>3</td><td class="m neg">-$2.94</td></tr>
+<tr><th scope="row">Elections</th><td>31</td><td>30</td><td>1</td><td class="m pos">+$0.44</td></tr>
+<tr><th scope="row">Politics and world events</th><td>22</td><td>20</td><td>2</td><td class="m pos">+$5.98</td></tr>
+<tr><th scope="row">Entertainment</th><td>12</td><td>11</td><td>1</td><td class="m pos">+$2.55</td></tr>
+<tr><th scope="row">Technology</th><td>10</td><td>10</td><td>0</td><td class="m pos">+$3.78</td></tr>
 </tbody></table>
-<h3>Nasdaq trend, 2x fund</h3>
-<p class="stamp">a 2x Nasdaq-100 fund while its trend is up, otherwise T-bills. Venue: Alpaca.</p>
-<p>Open now: SGOV, unrealized -$0.74 (-0.2%).</p>
-<table class="trades"><thead><tr><th>Date</th><th>Asset</th><th>Side</th><th>Price</th><th>Result after fees</th></tr></thead><tbody>
-<tr><td>2026-11-16</td><td>SGOV</td><td>buy</td><td>$100.56</td><td class="">opened</td></tr>
-<tr><td>2026-11-13</td><td>QLD</td><td>sell</td><td>$79.59</td><td class="pos">+$0.66</td></tr>
-<tr><td>2026-11-12</td><td>QLD</td><td>buy</td><td>$79.45</td><td class="">opened</td></tr>
-<tr><td>2026-11-12</td><td>SGOV</td><td>sell</td><td>$100.52</td><td class="pos">+$0.11</td></tr>
-<tr><td>2026-11-06</td><td>SGOV</td><td>buy</td><td>$100.49</td><td class="">opened</td></tr>
-<tr><td>2026-11-06</td><td>QLD</td><td>sell</td><td>$74.61</td><td class="neg">-$106.04</td></tr>
-<tr><td>2026-10-14</td><td>QLD</td><td>buy</td><td>$94.95</td><td class="">opened</td></tr>
+</div>
+</div>
+</details></li>
+<li><details id="strategy-elections">
+<summary class="row row-s">
+<h4 class="nm">2026 midterm elections</h4>
+<span class="ds"><span class="ask">Will a given party win a given House seat?</span> House, Senate and governor races, one position in each.</span>
+<span class="vn">On Kalshi since <time datetime="2026-10">Oct 2026</time></span>
+<span class="st"><b>Finished</b> <span><time datetime="2026-12">Dec 2026</time></span></span>
+<span class="strip" aria-hidden="true"><i class="wait" style="left:58.9%;width:41.1%"></i><i class="on" style="left:58.9%;width:15.0%"></i></span>
+<span class="ct"><span>115 <i>settled</i></span> <span>102 <i>won</i></span> <span>13 <i>lost</i></span></span>
+<span class="net pos"><i>net after fees </i>+$0.99</span>
+</summary>
+<div class="detail">
+<div class="when" aria-hidden="true"><span class="axis"><span style="left:14.5%">Jul</span><span style="left:44.4%">Sep</span><span style="left:73.9%">Nov</span></span><span class="strip" aria-hidden="true"><i class="wait" style="left:58.9%;width:41.1%"></i><i class="on" style="left:58.9%;width:15.0%"></i></span><p><span><i class="on"></i>trading</span> <span><i class="wait"></i>waiting for results</span></p></div>
+<div class="pairup">
+<dl class="facts"><div><dt>Where the result comes from</dt><dd>Official government records</dd></div></dl>
+<table class="items parts"><caption>What it traded</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">US House</th><td>91</td><td>80</td><td>11</td><td class="m neg">-$3.01</td></tr>
+<tr><th scope="row">Governor</th><td>15</td><td>15</td><td>0</td><td class="m pos">+$14.18</td></tr>
+<tr><th scope="row">US Senate</th><td>9</td><td>7</td><td>2</td><td class="m neg">-$10.18</td></tr>
 </tbody></table>
-<p class="stamp">Trend figures as of December 25, 2026.</p>
+</div>
+</div>
+</details></li>
+<li><details id="strategy-crypto">
+<summary class="row row-s">
+<h4 class="nm">Daily crypto prices</h4>
+<span class="ds"><span class="ask">Will bitcoin finish the day above a set price?</span> Or between two set prices? The same questions for ether, solana and four other coins.</span>
+<span class="vn">On Kalshi since <time datetime="2026-10">Oct 2026</time></span>
+<span class="st"><b>Stopped</b> <span><time datetime="2026-11">Nov 2026</time></span></span>
+<span class="strip" aria-hidden="true"><i class="on" style="left:58.9%;width:29.5%"></i></span>
+<span class="ct"><span>145 <i>settled</i></span> <span>126 <i>won</i></span> <span>19 <i>lost</i></span></span>
+<span class="net neg"><i>net after fees </i>-$5.06</span>
+</summary>
+<div class="detail">
+<div class="when" aria-hidden="true"><span class="axis"><span style="left:14.5%">Jul</span><span style="left:44.4%">Sep</span><span style="left:73.9%">Nov</span></span><span class="strip" aria-hidden="true"><i class="on" style="left:58.9%;width:29.5%"></i></span><p><span><i class="on"></i>trading</span></p></div>
+<div class="pairup">
+<dl class="facts"><div><dt>Where the result comes from</dt><dd>CF Benchmarks, which publishes crypto price indexes</dd></div></dl>
+<table class="items parts"><caption>What it traded</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Bitcoin</th><td>53</td><td>44</td><td>9</td><td class="m neg">-$24.45</td></tr>
+<tr><th scope="row">Solana</th><td>22</td><td>19</td><td>3</td><td class="m pos">+$2.19</td></tr>
+<tr><th scope="row">XRP</th><td>20</td><td>18</td><td>2</td><td class="m pos">+$5.11</td></tr>
+<tr><th scope="row">Hyperliquid</th><td>16</td><td>15</td><td>1</td><td class="m pos">+$0.85</td></tr>
+<tr><th scope="row">Ether</th><td>14</td><td>14</td><td>0</td><td class="m pos">+$11.24</td></tr>
+<tr><th scope="row">BNB</th><td>10</td><td>8</td><td>2</td><td class="m neg">-$0.74</td></tr>
+<tr><th scope="row">Dogecoin</th><td>10</td><td>8</td><td>2</td><td class="m pos">+$0.74</td></tr>
+</tbody></table>
+</div>
+</div>
+</details></li>
+<li><details id="strategy-sports">
+<summary class="row row-s">
+<h4 class="nm">Sports results</h4>
+<span class="ds"><span class="ask">Will a given player win the match?</span> Who wins, and by what score, mostly in tennis, baseball, soccer, basketball and UFC.</span>
+<span class="vn">On Kalshi since <time datetime="2026-07">Jul 2026</time></span>
+<span class="st"><b>Idle</b><i class="narrow">,</i> <span>no trades since <time datetime="2026-11">Nov 2026</time></span></span>
+<span class="strip" aria-hidden="true"><i class="on" style="left:14.5%;width:73.9%"></i></span>
+<span class="ct"><span>224 <i>settled</i></span> <span>165 <i>won</i></span> <span>59 <i>lost</i></span></span>
+<span class="net neg"><i>net after fees </i>-$19.28</span>
+</summary>
+<div class="detail">
+<div class="when" aria-hidden="true"><span class="axis"><span style="left:14.5%">Jul</span><span style="left:44.4%">Sep</span><span style="left:73.9%">Nov</span></span><span class="strip" aria-hidden="true"><i class="on" style="left:14.5%;width:73.9%"></i></span><p><span><i class="on"></i>trading</span></p></div>
+<div class="pairup">
+<dl class="facts"><div><dt>Where the result comes from</dt><dd>The official result of each match</dd></div></dl>
+<table class="items parts"><caption>What it traded</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Tennis</th><td>70</td><td>52</td><td>18</td><td class="m pos">+$4.76</td></tr>
+<tr><th scope="row">Basketball</th><td>50</td><td>35</td><td>15</td><td class="m neg">-$11.31</td></tr>
+<tr><th scope="row">Baseball</th><td>42</td><td>27</td><td>15</td><td class="m neg">-$18.29</td></tr>
+<tr><th scope="row">Soccer</th><td>35</td><td>27</td><td>8</td><td class="m pos">+$1.98</td></tr>
+<tr><th scope="row">UFC and boxing</th><td>23</td><td>21</td><td>2</td><td class="m pos">+$9.39</td></tr>
+<tr><th scope="row">Other sports</th><td>4</td><td>3</td><td>1</td><td class="m neg">-$5.81</td></tr>
+</tbody></table>
+</div>
+</div>
+</details></li>
+<li><details id="strategy-experiments">
+<summary class="row row-s">
+<h4 class="nm">Smaller experiments</h4>
+<span class="ds"><span class="ask">Will a World Cup match have more than a set number of goals?</span> Short tests: my first programs, World Cup goals, hourly temperatures, tennis and live games.</span>
+<span class="vn">On Kalshi since <time datetime="2026-06">Jun 2026</time></span>
+<span class="st"><b>Idle</b><i class="narrow">,</i> <span>no trades since <time datetime="2026-10">Oct 2026</time></span></span>
+<span class="strip" aria-hidden="true"><i class="on" style="left:0.0%;width:73.9%"></i></span>
+<span class="ct"><span>115 <i>settled</i></span> <span>38 <i>won</i></span> <span>77 <i>lost</i></span></span>
+<span class="net neg"><i>net after fees </i>-$45.40</span>
+</summary>
+<div class="detail">
+<div class="when" aria-hidden="true"><span class="axis"><span style="left:14.5%">Jul</span><span style="left:44.4%">Sep</span><span style="left:73.9%">Nov</span></span><span class="strip" aria-hidden="true"><i class="on" style="left:0.0%;width:73.9%"></i></span><p><span><i class="on"></i>trading</span></p></div>
+<div class="pairup">
+<dl class="facts"><div><dt>Where the result comes from</dt><dd>Mostly official sports results, and weather data for the temperatures</dd></div></dl>
+<table class="items parts"><caption>What it traded</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">First programs, June 2026</th><td>55</td><td>23</td><td>32</td><td class="m neg">-$10.77</td></tr>
+<tr><th scope="row">Tennis and live games</th><td>25</td><td>10</td><td>15</td><td class="m neg">-$2.97</td></tr>
+<tr><th scope="row">Hourly temperatures</th><td>19</td><td>0</td><td>19</td><td class="m neg">-$15.39</td></tr>
+<tr><th scope="row">World Cup goals</th><td>16</td><td>5</td><td>11</td><td class="m neg">-$16.27</td></tr>
+</tbody></table>
+</div>
+</div>
+</details></li>
+</ul>
+<p class="row row-s total part-sum"><span class="nm">Through <time datetime="2026-11-30">Nov 30, 2026</time></span> 
+<span class="ct"><span>923 <i>settled</i></span> <span>721 <i>won</i></span> <span>202 <i>lost</i></span></span>
+<span class="net neg"><i>net after fees </i>-$134.67</span></p>
+<p class="row row-s total part-sum"><span class="nm">Since then</span> <span class="ds">All strategies together</span>
+<span class="ct"><span>68 <i>settled</i></span> <span>63 <i>won</i></span> <span>5 <i>lost</i></span></span>
+<span class="net pos"><i>net after fees </i>+$49.98</span></p>
+<p class="row row-s total"><span class="nm">Total to date</span> 
+<span class="ct"><span>991 <i>settled</i></span> <span>784 <i>won</i></span> <span>207 <i>lost</i></span></span>
+<span class="net neg"><i>net after fees </i>-$84.69</span></p></div>
+</div>
+<div class="block" id="markets">
+<div class="block-head">
+<h3>Results by kind of market</h3>
+<p>The 923 positions that settled through <time datetime="2026-11-30">November 30, 2026</time>, sorted by what the question was about instead of by strategy. Open a group to see what is in it.</p>
+</div>
+<div class="ledger">
+<p class="row row-m cols" aria-hidden="true"><span class="nm">Kind of market</span><span class="ct"><span>Settled</span><span>Won</span><span>Lost</span></span><span class="bar-key"><span>Lost money</span><span>Made money</span></span><span class="net">Net after fees</span></p>
+<ul class="rows">
+<li><details id="kind-sports">
+<summary class="row row-m">
+<h4 class="nm">Sports</h4>
+<span class="ds">Tennis, soccer, baseball and 4 more</span>
+<span class="ct"><span>346 <i>settled</i></span> <span>231 <i>won</i></span> <span>115 <i>lost</i></span></span>
+<span class="bar" aria-hidden="true"><i class="down" style="width:26.28%"></i></span>
+<span class="net neg"><i>net after fees </i>-$38.97</span>
+</summary>
+<div class="detail">
+<table class="items"><caption class="sr">Sports, split up</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Tennis</th><td>91</td><td>59</td><td>32</td><td class="m pos">+$3.86</td></tr>
+<tr><th scope="row">Soccer</th><td>82</td><td>51</td><td>31</td><td class="m neg">-$0.50</td></tr>
+<tr><th scope="row">Baseball</th><td>75</td><td>44</td><td>31</td><td class="m neg">-$30.90</td></tr>
+<tr><th scope="row">Basketball</th><td>50</td><td>35</td><td>15</td><td class="m neg">-$11.31</td></tr>
+<tr><th scope="row">UFC and boxing</th><td>25</td><td>22</td><td>3</td><td class="m pos">+$8.91</td></tr>
+<tr><th scope="row">American football</th><td>15</td><td>14</td><td>1</td><td class="m pos">+$0.33</td></tr>
+<tr><th scope="row">Other sports</th><td>8</td><td>6</td><td>2</td><td class="m neg">-$9.36</td></tr>
+</tbody></table>
+</div>
+</details></li>
+<li><details id="kind-elections">
+<summary class="row row-m">
+<h4 class="nm">Elections</h4>
+<span class="ds">US House, governor, US Senate</span>
+<span class="ct"><span>148 <i>settled</i></span> <span>132 <i>won</i></span> <span>16 <i>lost</i></span></span>
+<span class="bar" aria-hidden="true"><i class="up" style="width:0.94%"></i></span>
+<span class="net pos"><i>net after fees </i>+$1.39</span>
+</summary>
+<div class="detail">
+<table class="items"><caption class="sr">Elections, split up</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">US House</th><td>121</td><td>109</td><td>12</td><td class="m neg">-$2.71</td></tr>
+<tr><th scope="row">Governor</th><td>18</td><td>16</td><td>2</td><td class="m pos">+$14.28</td></tr>
+<tr><th scope="row">US Senate</th><td>9</td><td>7</td><td>2</td><td class="m neg">-$10.18</td></tr>
+</tbody></table>
+</div>
+</details></li>
+<li><details id="kind-crypto-prices">
+<summary class="row row-m">
+<h4 class="nm">Crypto prices</h4>
+<span class="ds">Bitcoin, solana, XRP and 4 more</span>
+<span class="ct"><span>145 <i>settled</i></span> <span>126 <i>won</i></span> <span>19 <i>lost</i></span></span>
+<span class="bar" aria-hidden="true"><i class="down" style="width:3.41%"></i></span>
+<span class="net neg"><i>net after fees </i>-$5.06</span>
+</summary>
+<div class="detail">
+<table class="items"><caption class="sr">Crypto prices, split up</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Bitcoin</th><td>53</td><td>44</td><td>9</td><td class="m neg">-$24.45</td></tr>
+<tr><th scope="row">Solana</th><td>22</td><td>19</td><td>3</td><td class="m pos">+$2.19</td></tr>
+<tr><th scope="row">XRP</th><td>20</td><td>18</td><td>2</td><td class="m pos">+$5.11</td></tr>
+<tr><th scope="row">Hyperliquid</th><td>16</td><td>15</td><td>1</td><td class="m pos">+$0.85</td></tr>
+<tr><th scope="row">Ether</th><td>14</td><td>14</td><td>0</td><td class="m pos">+$11.24</td></tr>
+<tr><th scope="row">BNB</th><td>10</td><td>8</td><td>2</td><td class="m neg">-$0.74</td></tr>
+<tr><th scope="row">Dogecoin</th><td>10</td><td>8</td><td>2</td><td class="m pos">+$0.74</td></tr>
+</tbody></table>
+</div>
+</details></li>
+<li><details id="kind-weather-and-earthquakes">
+<summary class="row row-m">
+<h4 class="nm">Weather and earthquakes</h4>
+<span class="ds">Daily high temperature, daily low temperature, hourly temperature, rain, earthquakes and other</span>
+<span class="ct"><span>106 <i>settled</i></span> <span>70 <i>won</i></span> <span>36 <i>lost</i></span></span>
+<span class="bar" aria-hidden="true"><i class="down" style="width:17.25%"></i></span>
+<span class="net neg"><i>net after fees </i>-$25.58</span>
+</summary>
+<div class="detail">
+<table class="items"><caption class="sr">Weather and earthquakes, split up</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Daily high temperature</th><td>53</td><td>40</td><td>13</td><td class="m neg">-$8.10</td></tr>
+<tr><th scope="row">Daily low temperature</th><td>20</td><td>20</td><td>0</td><td class="m pos">+$11.14</td></tr>
+<tr><th scope="row">Hourly temperature</th><td>19</td><td>0</td><td>19</td><td class="m neg">-$15.39</td></tr>
+<tr><th scope="row">Rain, earthquakes and other</th><td>14</td><td>10</td><td>4</td><td class="m neg">-$13.23</td></tr>
+</tbody></table>
+</div>
+</details></li>
+<li><details id="kind-commodity-prices">
+<summary class="row row-m">
+<h4 class="nm">Commodity prices</h4>
+<span class="ds">Crude oil, gold, natural gas and 2 more</span>
+<span class="ct"><span>69 <i>settled</i></span> <span>63 <i>won</i></span> <span>6 <i>lost</i></span></span>
+<span class="bar" aria-hidden="true"><i class="down" style="width:50.00%"></i></span>
+<span class="net neg"><i>net after fees </i>-$74.13</span>
+</summary>
+<div class="detail">
+<table class="items"><caption class="sr">Commodity prices, split up</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Crude oil</th><td>30</td><td>26</td><td>4</td><td class="m neg">-$182.93</td></tr>
+<tr><th scope="row">Gold</th><td>15</td><td>14</td><td>1</td><td class="m neg">-$32.76</td></tr>
+<tr><th scope="row">Natural gas</th><td>9</td><td>9</td><td>0</td><td class="m pos">+$17.81</td></tr>
+<tr><th scope="row">Silver</th><td>9</td><td>8</td><td>1</td><td class="m pos">+$41.79</td></tr>
+<tr><th scope="row">Copper</th><td>6</td><td>6</td><td>0</td><td class="m pos">+$81.96</td></tr>
+</tbody></table>
+</div>
+</details></li>
+<li><details id="kind-economy-fuel-and-travel">
+<summary class="row row-m">
+<h4 class="nm">Economy, fuel and travel</h4>
+<span class="ds">Gasoline and diesel prices, economic reports, airport passenger counts</span>
+<span class="ct"><span>61 <i>settled</i></span> <span>57 <i>won</i></span> <span>4 <i>lost</i></span></span>
+<span class="bar" aria-hidden="true"><i class="up" style="width:5.79%"></i></span>
+<span class="net pos"><i>net after fees </i>+$8.59</span>
+</summary>
+<div class="detail">
+<table class="items"><caption class="sr">Economy, fuel and travel, split up</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Gasoline and diesel prices</th><td>35</td><td>32</td><td>3</td><td class="m neg">-$0.73</td></tr>
+<tr><th scope="row">Economic reports</th><td>15</td><td>14</td><td>1</td><td class="m pos">+$3.42</td></tr>
+<tr><th scope="row">Airport passenger counts</th><td>11</td><td>11</td><td>0</td><td class="m pos">+$5.90</td></tr>
+</tbody></table>
+</div>
+</details></li>
+<li><details id="kind-politics-and-world-events">
+<summary class="row row-m">
+<h4 class="nm">Politics and world events</h4>
+<span class="ds">Approval ratings, other questions</span>
+<span class="ct"><span>22 <i>settled</i></span> <span>20 <i>won</i></span> <span>2 <i>lost</i></span></span>
+<span class="bar" aria-hidden="true"><i class="up" style="width:4.03%"></i></span>
+<span class="net pos"><i>net after fees </i>+$5.98</span>
+</summary>
+<div class="detail">
+<table class="items"><caption class="sr">Politics and world events, split up</caption>
+<colgroup><col><col class="w-n"><col class="w-c"><col class="w-c"><col class="w-m"></colgroup>
+<thead><tr><th scope="col">Kind</th><th scope="col">Settled</th><th scope="col">Won</th><th scope="col">Lost</th><th scope="col">Net<span class="wide"> after fees</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Approval ratings</th><td>16</td><td>15</td><td>1</td><td class="m pos">+$8.71</td></tr>
+<tr><th scope="row">Other questions</th><td>6</td><td>5</td><td>1</td><td class="m neg">-$2.73</td></tr>
+</tbody></table>
+</div>
+</details></li>
+<li><div class="row flat row-m" id="kind-entertainment">
+<h4 class="nm">Entertainment</h4>
+<span class="ds">Film, TV and art</span>
+<span class="ct"><span>12 <i>settled</i></span> <span>11 <i>won</i></span> <span>1 <i>lost</i></span></span>
+<span class="bar" aria-hidden="true"><i class="up" style="width:1.72%"></i></span>
+<span class="net pos"><i>net after fees </i>+$2.55</span>
+</div></li>
+<li><div class="row flat row-m" id="kind-technology">
+<h4 class="nm">Technology</h4>
+<span class="ds">AI and space</span>
+<span class="ct"><span>10 <i>settled</i></span> <span>10 <i>won</i></span> <span>0 <i>lost</i></span></span>
+<span class="bar" aria-hidden="true"><i class="up" style="width:2.55%"></i></span>
+<span class="net pos"><i>net after fees </i>+$3.78</span>
+</div></li>
+<li><div class="row flat row-m" id="kind-other">
+<h4 class="nm">Other</h4>
+<span class="ds">Early questions, June 2026</span>
+<span class="ct"><span>4 <i>settled</i></span> <span>1 <i>won</i></span> <span>3 <i>lost</i></span></span>
+<span class="bar" aria-hidden="true"><i class="down" style="width:8.92%"></i></span>
+<span class="net neg"><i>net after fees </i>-$13.22</span>
+</div></li>
+</ul>
+<p class="row row-m total part-sum"><span class="nm">Through <time datetime="2026-11-30">Nov 30, 2026</time></span> 
+<span class="ct"><span>923 <i>settled</i></span> <span>721 <i>won</i></span> <span>202 <i>lost</i></span></span>
+<span class="net neg"><i>net after fees </i>-$134.67</span></p>
+<p class="row row-m total part-sum"><span class="nm">Since then</span> <span class="ds">All strategies together</span>
+<span class="ct"><span>68 <i>settled</i></span> <span>63 <i>won</i></span> <span>5 <i>lost</i></span></span>
+<span class="net pos"><i>net after fees </i>+$49.98</span></p>
+<p class="row row-m total"><span class="nm">Total to date</span> 
+<span class="ct"><span>991 <i>settled</i></span> <span>784 <i>won</i></span> <span>207 <i>lost</i></span></span>
+<span class="net neg"><i>net after fees </i>-$84.69</span></p></div>
+</div>
+<div class="block" id="forecasts">
+<div class="block-head">
+<h3>Forecast accuracy</h3>
+<p>Can I forecast better than the market price? Anyone can read the price, so a forecast only helps me if it beats the price. The score is the average squared gap between a forecast and the result, called the Brier score: 0 is perfect, so lower is better, and always answering 50% scores 0.25. Compare each score with the market score beside it, not with the other rows. So far the answer is no: the market price is the better forecast in all three rows.</p>
+</div>
+<table role="table" class="scores"><caption class="sr">Brier score of each forecaster and of the market price</caption>
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Forecaster</th><th role="columnheader" scope="col" class="dots"><span class="sr">Both scores on one scale</span><span class="scale" aria-hidden="true"><span>0, perfect</span><span>0.25, always 50%</span></span></th><th role="columnheader" scope="col" class="v"><i class="dot" aria-hidden="true"></i>My score</th><th role="columnheader" scope="col" class="v"><i class="tick" aria-hidden="true"></i>Market score</th><th role="columnheader" scope="col" class="c">Closer to the result</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row"><b>Trained pricing model</b> <span>Learned from past markets, then scored on 852,937 it had never seen.</span></th><td role="cell" class="dots"><span class="pair" aria-hidden="true"><i class="gap" style="left:17.12%;width:1.43%"></i><i class="tick" style="left:17.12%"></i><i class="dot" style="left:18.55%"></i></span></td><td role="cell" class="v"><i>My score </i>0.0464</td><td role="cell" class="v"><i>Market score </i>0.0428</td><td role="cell" class="c"><i>Closer to the result </i>Market price</td></tr>
+<tr role="row"><th role="rowheader" scope="row"><b>Practice model</b> <span>Picks trades and places none of them. 7,528 forecasts scored.</span></th><td role="cell" class="dots"><span class="pair" aria-hidden="true"><i class="gap" style="left:67.88%;width:29.36%"></i><i class="tick" style="left:67.88%"></i><i class="dot" style="left:97.24%"></i></span></td><td role="cell" class="v"><i>My score </i>0.2431</td><td role="cell" class="v"><i>Market score </i>0.1697</td><td role="cell" class="c"><i>Closer to the result </i>Market price</td></tr>
+<tr role="row"><th role="rowheader" scope="row"><b>Language model</b> <span>The kind of AI behind chatbots. 8,037 forecasts scored.</span></th><td role="cell" class="dots"><span class="pair" aria-hidden="true"><i class="gap" style="left:28.21%;width:34.22%"></i><i class="tick" style="left:28.21%"></i><i class="dot" style="left:62.42%"></i></span></td><td role="cell" class="v"><i>My score </i>0.1561</td><td role="cell" class="v"><i>Market score </i>0.0705</td><td role="cell" class="c"><i>Closer to the result </i>Market price</td></tr>
+</tbody></table>
+</div>
+<div class="block" id="tested">
+<div class="block-head">
+<h3>Tested and shut off</h3>
+<p>Most of what I test does not work. These are examples, not the full list. None of them trades real money in the form described here, and I show them because a record that only shows survivors is not a record.</p>
+</div>
+<div class="ledger">
+<p class="row row-x cols" aria-hidden="true"><span class="nm">Strategy tested</span><span class="ds">What happened</span></p>
+<ul class="rows">
+<li><details id="retired-world-cup-goals">
+<summary class="row row-x">
+<h4 class="nm">World Cup goals</h4>
+<span class="ds">Won 5 of 16 markets and lost $16.27</span>
+</summary>
+<div class="detail">
+<p>It estimated how many goals a match would have, and the 2026 World Cup was its only tournament. The formula made high scores look rarer than they are, so it sided with low scores, and it kept buying that side while one match ran to 10 goals, a result it had put at 1 in 1,326. Retired July 19, 2026.</p>
+</div>
+</details></li>
+<li><details id="retired-hourly-temperatures">
+<summary class="row row-x">
+<h4 class="nm">Hourly temperatures</h4>
+<span class="ds">Worked on past data, then lost all 19 markets with real money</span>
+</summary>
+<div class="detail">
+<p>On past data there were two ways to earn here. One was to buy the side the temperature reading had already decided, but prices move before the free weather data reaches me. The other was to post my own offers and wait. It ran with real money in July 2026, and the offers that were taken were the ones about to lose: all 19, for $15.39. It still runs without money, to measure the delay.</p>
+</div>
+</details></li>
+<li><details id="retired-sports-favorites">
+<summary class="row row-x">
+<h4 class="nm">Sports favorites</h4>
+<span class="ds">Won 133 of 188 markets and still lost $25.77</span>
+</summary>
+<div class="detail">
+<p>It looked profitable until every position was counted. Shut off July 19, 2026. A version that trades far less often started later that month, and the Sports results line includes both.</p>
+</div>
+</details></li>
+<li><details id="retired-political-events">
+<summary class="row row-x">
+<h4 class="nm">Political events</h4>
+<span class="ds">Lost money with every setting on past data</span>
+</summary>
+<div class="detail">
+<p>Tested on 6,615 settled political markets and 953 price histories. It lost with every setting and in both halves of the data. Removed July 15, 2026. The political questions in the tables above belong to other strategies.</p>
+</div>
+</details></li>
+<li><details id="retired-crypto-in-the-final-seconds">
+<summary class="row row-x">
+<h4 class="nm">Crypto in the final seconds</h4>
+<span class="ds">By then there was nothing left to earn</span>
+</summary>
+<div class="detail">
+<p>The plan was to buy crypto contracts once the outcome looked decided. In all 12,518 observations from the final thirty seconds, for bitcoin and ether, nobody offered the decided side for less than $1.00, the most it can pay. A second test, on the actual trades of the final ten minutes, did find sellers, but buying from them made no reliable profit after fees.</p>
+</div>
+</details></li>
+<li><details id="retired-daily-temperatures-once-decided">
+<summary class="row row-x">
+<h4 class="nm">Daily temperatures, once decided</h4>
+<span class="ds">By then there was nothing left to earn</span>
+</summary>
+<div class="detail">
+<p>For 1,676 contracts, over 68 days and 20 cities, the temperature reading had already decided the result, and nobody offered the winning side for less than $1.00. There was nothing to buy.</p>
+</div>
+</details></li>
+<li><details id="retired-language-model-forecasts">
+<summary class="row row-x">
+<h4 class="nm">Language model forecasts</h4>
+<span class="ds">The market price is the better forecast</span>
+</summary>
+<div class="detail">
+<p>I asked a language model, the kind of AI behind chatbots, for the chance of each event and scored its answers on thousands of markets. The market price did better by a wide margin. It is still scored without money, and the table above has the current numbers.</p>
+</div>
+</details></li>
+</ul>
+</div>
+</div>
+</div>
 </section>
-<section>
-<p class="kicker">Chart one</p>
-<h2>Settled results, market by market</h2>
-<p>Each bar is one market series that reached enough settled outcomes for the risk governor to rule on it. Bar length is the number of settled markets, so a verdict from twenty cannot pretend to be a verdict from five. The split inside the bar is wins against losses. The number on the right is the money.</p>
-<div class="panel wide"><svg class="chart" viewBox="0 0 720 798" role="img" aria-label="Settled record by market series" preserveAspectRatio="xMidYMid meet"><text class="ax" x="0" y="12">SERIES</text><text class="ax" x="162" y="12">WINS AND LOSSES</text><text class="ax" x="716" y="12" text-anchor="end">NET</text><line x1="0" y1="18" x2="720" y2="18" stroke="#e6e2d8" stroke-width="1"/><text class="tick" x="0" y="41">KXCOPPERD</text><text class="sub" x="0" y="55">PROMOTED</text><rect x="162" y="38" width="71.6" height="14" rx="2" fill="#b4552d"/><rect x="162" y="38" width="65.6" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="49">11W 1L of 12</text><text class="val" x="716" y="49" text-anchor="end" fill="#2f6f4e">+$84.38</text><text class="tick" x="0" y="83">KXSILVERD</text><text class="sub" x="0" y="97">PROMOTED</text><rect x="162" y="80" width="95.4" height="14" rx="2" fill="#b4552d"/><rect x="162" y="80" width="89.5" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="91">15W 1L of 16</text><text class="val" x="716" y="91" text-anchor="end" fill="#2f6f4e">+$57.75</text><text class="tick" x="0" y="125">KXBTCD</text><text class="sub" x="0" y="139">PROMOTED</text><rect x="162" y="122" width="167.0" height="14" rx="2" fill="#b4552d"/><rect x="162" y="122" width="149.1" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="133">25W 3L of 28</text><text class="val" x="716" y="133" text-anchor="end" fill="#2f6f4e">+$4.97</text><text class="tick" x="0" y="167">KXWNBATOTAL</text><text class="sub" x="0" y="181">PROMOTED</text><rect x="162" y="164" width="101.4" height="14" rx="2" fill="#b4552d"/><rect x="162" y="164" width="89.5" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="175">15W 2L of 17</text><text class="val" x="716" y="175" text-anchor="end" fill="#2f6f4e">+$2.74</text><text class="tick" x="0" y="209">KXATPMATCH</text><text class="sub" x="0" y="223">BENCHED</text><rect x="162" y="206" width="65.6" height="14" rx="2" fill="#b4552d"/><rect x="162" y="206" width="47.7" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="217">8W 3L of 11</text><text class="val" x="716" y="217" text-anchor="end" fill="#2f6f4e">+$0.72</text><text class="tick" x="0" y="251">KXMLBTOTAL</text><text class="sub" x="0" y="265">BENCHED</text><rect x="162" y="248" width="65.6" height="14" rx="2" fill="#b4552d"/><rect x="162" y="248" width="47.7" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="259">8W 3L of 11</text><text class="val" x="716" y="259" text-anchor="end" fill="#b4552d">-$0.49</text><text class="tick" x="0" y="293">KXATPCHALLENGERMATCH</text><text class="sub" x="0" y="307">BENCHED</text><rect x="162" y="290" width="143.2" height="14" rx="2" fill="#b4552d"/><rect x="162" y="290" width="101.4" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="301">17W 7L of 24</text><text class="val" x="716" y="301" text-anchor="end" fill="#b4552d">-$0.62</text><text class="tick" x="0" y="335">KXWTAMATCH</text><text class="sub" x="0" y="349">RESTORED</text><rect x="162" y="332" width="83.5" height="14" rx="2" fill="#b4552d"/><rect x="162" y="332" width="65.6" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="343">11W 3L of 14</text><text class="val" x="716" y="343" text-anchor="end" fill="#b4552d">-$1.95</text><text class="tick" x="0" y="377">KXWTACHALLENGERMATCH</text><text class="sub" x="0" y="391">BENCHED</text><rect x="162" y="374" width="59.6" height="14" rx="2" fill="#b4552d"/><rect x="162" y="374" width="35.8" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="385">6W 4L of 10</text><text class="val" x="716" y="385" text-anchor="end" fill="#b4552d">-$3.11</text><text class="tick" x="0" y="419">KXUFCFIGHT</text><text class="sub" x="0" y="433">BENCHED</text><rect x="162" y="416" width="59.6" height="14" rx="2" fill="#b4552d"/><rect x="162" y="416" width="47.7" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="427">8W 2L of 10</text><text class="val" x="716" y="427" text-anchor="end" fill="#b4552d">-$3.32</text><text class="tick" x="0" y="461">KXUCLGAME</text><text class="sub" x="0" y="475">PROMOTED</text><rect x="162" y="458" width="53.7" height="14" rx="2" fill="#b4552d"/><rect x="162" y="458" width="41.8" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="469">7W 2L of 9</text><text class="val" x="716" y="469" text-anchor="end" fill="#b4552d">-$5.24</text><text class="tick" x="0" y="503">KXTEMPDCH</text><text class="sub" x="0" y="517">BENCHED</text><rect x="162" y="500" width="65.6" height="14" rx="2" fill="#b4552d"/><text class="sub" x="518" y="511">0W 11L of 11</text><text class="val" x="716" y="511" text-anchor="end" fill="#b4552d">-$6.78</text><text class="tick" x="0" y="545">KXHOUSERACE</text><text class="sub" x="0" y="559">BENCHED</text><rect x="162" y="542" width="340.0" height="14" rx="2" fill="#b4552d"/><rect x="162" y="542" width="292.3" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="553">49W 8L of 57</text><text class="val" x="716" y="553" text-anchor="end" fill="#b4552d">-$11.54</text><text class="tick" x="0" y="587">KXWCTOTAL</text><text class="sub" x="0" y="601">BENCHED</text><rect x="162" y="584" width="71.6" height="14" rx="2" fill="#b4552d"/><rect x="162" y="584" width="11.9" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="595">2W 10L of 12</text><text class="val" x="716" y="595" text-anchor="end" fill="#b4552d">-$18.60</text><text class="tick" x="0" y="629">KXBTC</text><text class="sub" x="0" y="643">BENCHED</text><rect x="162" y="626" width="149.1" height="14" rx="2" fill="#b4552d"/><rect x="162" y="626" width="113.3" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="637">19W 6L of 25</text><text class="val" x="716" y="637" text-anchor="end" fill="#b4552d">-$29.42</text><text class="tick" x="0" y="671">KXGOLDD</text><text class="sub" x="0" y="685">BENCHED</text><rect x="162" y="668" width="125.3" height="14" rx="2" fill="#b4552d"/><rect x="162" y="668" width="113.3" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="679">19W 2L of 21</text><text class="val" x="716" y="679" text-anchor="end" fill="#b4552d">-$32.90</text><text class="tick" x="0" y="713">KXWTI</text><text class="sub" x="0" y="727">BENCHED</text><rect x="162" y="710" width="184.9" height="14" rx="2" fill="#b4552d"/><rect x="162" y="710" width="167.0" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="721">28W 3L of 31</text><text class="val" x="716" y="721" text-anchor="end" fill="#b4552d">-$82.71</text><text class="tick" x="0" y="755">KXBRENTD</text><text class="sub" x="0" y="769">BENCHED</text><rect x="162" y="752" width="89.5" height="14" rx="2" fill="#b4552d"/><rect x="162" y="752" width="83.5" height="14" rx="2" fill="#2f6f4e"/><text class="sub" x="518" y="763">14W 1L of 15</text><text class="val" x="716" y="763" text-anchor="end" fill="#b4552d">-$98.20</text></svg></div><div class="panel narrow"><svg class="chart" viewBox="0 0 380 862" role="img" aria-label="Settled record by market series" preserveAspectRatio="xMidYMid meet"><text class="ax" x="0" y="12">SERIES</text><text class="ax" x="376" y="12" text-anchor="end">NET</text><line x1="0" y1="14" x2="380" y2="14" stroke="#e6e2d8" stroke-width="1"/><text class="tick" x="0" y="37">KXCOPPERD</text><text class="val" x="376" y="37" text-anchor="end" fill="#2f6f4e">+$84.38</text><rect x="0" y="46" width="41.3" height="12" rx="2" fill="#b4552d"/><rect x="0" y="46" width="37.8" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="56">11W 1L of 12, promoted</text><text class="tick" x="0" y="83">KXSILVERD</text><text class="val" x="376" y="83" text-anchor="end" fill="#2f6f4e">+$57.75</text><rect x="0" y="92" width="55.0" height="12" rx="2" fill="#b4552d"/><rect x="0" y="92" width="51.6" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="102">15W 1L of 16, promoted</text><text class="tick" x="0" y="129">KXBTCD</text><text class="val" x="376" y="129" text-anchor="end" fill="#2f6f4e">+$4.97</text><rect x="0" y="138" width="96.3" height="12" rx="2" fill="#b4552d"/><rect x="0" y="138" width="86.0" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="148">25W 3L of 28, promoted</text><text class="tick" x="0" y="175">KXWNBATOTAL</text><text class="val" x="376" y="175" text-anchor="end" fill="#2f6f4e">+$2.74</text><rect x="0" y="184" width="58.5" height="12" rx="2" fill="#b4552d"/><rect x="0" y="184" width="51.6" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="194">15W 2L of 17, promoted</text><text class="tick" x="0" y="221">KXATPMATCH</text><text class="val" x="376" y="221" text-anchor="end" fill="#2f6f4e">+$0.72</text><rect x="0" y="230" width="37.8" height="12" rx="2" fill="#b4552d"/><rect x="0" y="230" width="27.5" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="240">8W 3L of 11, benched</text><text class="tick" x="0" y="267">KXMLBTOTAL</text><text class="val" x="376" y="267" text-anchor="end" fill="#b4552d">-$0.49</text><rect x="0" y="276" width="37.8" height="12" rx="2" fill="#b4552d"/><rect x="0" y="276" width="27.5" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="286">8W 3L of 11, benched</text><text class="tick" x="0" y="313">KXATPCHALLENGERMATCH</text><text class="val" x="376" y="313" text-anchor="end" fill="#b4552d">-$0.62</text><rect x="0" y="322" width="82.5" height="12" rx="2" fill="#b4552d"/><rect x="0" y="322" width="58.5" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="332">17W 7L of 24, benched</text><text class="tick" x="0" y="359">KXWTAMATCH</text><text class="val" x="376" y="359" text-anchor="end" fill="#b4552d">-$1.95</text><rect x="0" y="368" width="48.1" height="12" rx="2" fill="#b4552d"/><rect x="0" y="368" width="37.8" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="378">11W 3L of 14, restored</text><text class="tick" x="0" y="405">KXWTACHALLENGERMATCH</text><text class="val" x="376" y="405" text-anchor="end" fill="#b4552d">-$3.11</text><rect x="0" y="414" width="34.4" height="12" rx="2" fill="#b4552d"/><rect x="0" y="414" width="20.6" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="424">6W 4L of 10, benched</text><text class="tick" x="0" y="451">KXUFCFIGHT</text><text class="val" x="376" y="451" text-anchor="end" fill="#b4552d">-$3.32</text><rect x="0" y="460" width="34.4" height="12" rx="2" fill="#b4552d"/><rect x="0" y="460" width="27.5" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="470">8W 2L of 10, benched</text><text class="tick" x="0" y="497">KXUCLGAME</text><text class="val" x="376" y="497" text-anchor="end" fill="#b4552d">-$5.24</text><rect x="0" y="506" width="30.9" height="12" rx="2" fill="#b4552d"/><rect x="0" y="506" width="24.1" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="516">7W 2L of 9, promoted</text><text class="tick" x="0" y="543">KXTEMPDCH</text><text class="val" x="376" y="543" text-anchor="end" fill="#b4552d">-$6.78</text><rect x="0" y="552" width="37.8" height="12" rx="2" fill="#b4552d"/><text class="sub" x="206" y="562">0W 11L of 11, benched</text><text class="tick" x="0" y="589">KXHOUSERACE</text><text class="val" x="376" y="589" text-anchor="end" fill="#b4552d">-$11.54</text><rect x="0" y="598" width="196.0" height="12" rx="2" fill="#b4552d"/><rect x="0" y="598" width="168.5" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="608">49W 8L of 57, benched</text><text class="tick" x="0" y="635">KXWCTOTAL</text><text class="val" x="376" y="635" text-anchor="end" fill="#b4552d">-$18.60</text><rect x="0" y="644" width="41.3" height="12" rx="2" fill="#b4552d"/><rect x="0" y="644" width="6.9" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="654">2W 10L of 12, benched</text><text class="tick" x="0" y="681">KXBTC</text><text class="val" x="376" y="681" text-anchor="end" fill="#b4552d">-$29.42</text><rect x="0" y="690" width="86.0" height="12" rx="2" fill="#b4552d"/><rect x="0" y="690" width="65.3" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="700">19W 6L of 25, benched</text><text class="tick" x="0" y="727">KXGOLDD</text><text class="val" x="376" y="727" text-anchor="end" fill="#b4552d">-$32.90</text><rect x="0" y="736" width="72.2" height="12" rx="2" fill="#b4552d"/><rect x="0" y="736" width="65.3" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="746">19W 2L of 21, benched</text><text class="tick" x="0" y="773">KXWTI</text><text class="val" x="376" y="773" text-anchor="end" fill="#b4552d">-$82.71</text><rect x="0" y="782" width="106.6" height="12" rx="2" fill="#b4552d"/><rect x="0" y="782" width="96.3" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="792">28W 3L of 31, benched</text><text class="tick" x="0" y="819">KXBRENTD</text><text class="val" x="376" y="819" text-anchor="end" fill="#b4552d">-$98.20</text><rect x="0" y="828" width="51.6" height="12" rx="2" fill="#b4552d"/><rect x="0" y="828" width="48.1" height="12" rx="2" fill="#2f6f4e"/><text class="sub" x="206" y="838">14W 1L of 15, benched</text></svg></div>
-<div class="legend"><span><i class="sw" style="background:#2f6f4e"></i>settled wins</span><span><i class="sw" style="background:#b4552d"></i>settled losses</span><span>bar length is sample size</span></div>
-<p>A high win rate and a positive result are not the same claim. Several series here won most of their markets and still lost money, which is what a losing payoff shape looks like from the inside. Most of the benched series are those. A benched bar can also sit slightly in the black: benching is the verdict the risk governor reached when it stopped the series, and it lifts that verdict only on what the series has done since being stopped, never on the lifetime total shown here. A bar that has crept back above zero has not yet earned its way back.</p>
-<p class="asof">Settled counts measured through December 24, 2026.</p>
-<div class="note"><strong>These two numbers disagree, and that is not a mistake.</strong> The series above net -$121.51, each as of its own last measurement. The risk governor only rules on a series once it reaches an evidence threshold, so these bars cover the part of the book that has settled enough history to be ruled on, and markets still building a record are not here yet.</div>
+<section id="trend" class="op op-t" aria-labelledby="trend-title">
+<div class="plate stick"><div class="wrap">
+<h2 id="trend-title"><svg class="mark" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#mark-t"/></svg><span>Trend following in crypto and US stocks</span></h2>
+<p class="plate-net"><span>Net after fees</span> -$121.87</p>
+</div></div>
+<div class="wrap">
+<div class="intro">
+<div><h3>How it works</h3><p>Each system holds its market only while the trend is up, and moves to cash when the trend breaks.</p></div>
+<div><h3>What to expect</h3><p>Trend following usually takes many small losses and counts on a few long runs to pay for them. Whether that works here, only the results below can say. A sharp fall can cost much more than a usual loss.</p></div>
+<div><h3>What is counted</h3><p>Live results since each system started, after fees and with my deposits taken out. Each net is the change in the value of the account, so it can differ a little from the sum of the trades, which leave out interest, the regular payments on the futures and some buying fees. Backtests, which replay a strategy on past prices, are not shown.</p></div>
+</div>
+<div class="block" id="systems">
+<div class="block-head">
+<h3>Systems</h3>
+<p>Three systems with real money, and all three are running today. <span class="bars" aria-hidden="true">Solid bars show when each one was in its market; the pale part is time in cash or <span class="nb">T-bills</span>. </span>Open a row for its trades.</p>
+</div>
+<div class="ledger" style="--ticks:linear-gradient(var(--op-soft),var(--op-soft)) 9.4% 0/1px 100% no-repeat,linear-gradient(var(--op-soft),var(--op-soft)) 33.1% 0/1px 100% no-repeat,linear-gradient(var(--op-soft),var(--op-soft)) 57.5% 0/1px 100% no-repeat,linear-gradient(var(--op-soft),var(--op-soft)) 81.1% 0/1px 100% no-repeat">
+<p class="row row-s cols" aria-hidden="true"><span class="nm">System</span><span class="st">Holds now</span><span class="axis"><span style="left:9.4%">Sep</span><span style="left:33.1%">Oct</span><span style="left:57.5%">Nov</span><span style="left:81.1%">Dec</span></span><span class="ct"><span>Closed</span><span>Won</span><span>Lost</span></span><span class="net">Net after fees</span></p>
+<ul class="rows">
+<li><details id="system-crypto-trend-spot">
+<summary class="row row-s">
+<h4 class="nm">Crypto trend, spot</h4>
+<span class="ds">Bitcoin (BTC) and ether (ETH), the coins themselves, with no borrowed money.</span>
+<span class="vn">On a US spot crypto exchange since <time datetime="2026-08-20">Aug 20, 2026</time></span>
+<span class="st"><b>In cash</b> <span>since <time datetime="2026-10-14">Oct 14, 2026</time></span></span>
+<span class="strip" aria-hidden="true"><i class="wait" style="left:0.0%;width:100.0%"></i><i class="on" style="left:0.0%;width:16.5%"></i><i class="on" style="left:18.1%;width:15.0%"></i><i class="on" style="left:34.6%;width:8.7%"></i></span>
+<span class="ct"><span>6 <i>closed</i></span> <span>3 <i>won</i></span> <span>3 <i>lost</i></span></span>
+<span class="net neg"><i>net after fees </i>-$2.47 <small>-0.19%</small></span>
+</summary>
+<div class="detail">
+<div class="when" aria-hidden="true"><span class="axis"><span style="left:9.4%">Sep</span><span style="left:33.1%">Oct</span><span style="left:57.5%">Nov</span><span style="left:81.1%">Dec</span></span><span class="strip" aria-hidden="true"><i class="wait" style="left:0.0%;width:100.0%"></i><i class="on" style="left:0.0%;width:16.5%"></i><i class="on" style="left:18.1%;width:15.0%"></i><i class="on" style="left:34.6%;width:8.7%"></i></span><p><span><i class="on"></i>in its market</span> <span><i class="wait"></i>in cash or <span class="nb">T-bills</span></span></p></div>
+<div class="pairup">
+<dl class="facts"><div><dt>Holds now</dt><dd>Cash</dd></div><div><dt>About this list</dt><dd>A sell shows the result of the position it closed, after the fee for selling. Dates are US Pacific time.</dd></div></dl>
+<table class="trades"><caption>Trades, newest first</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Asset</th><th scope="col">Side</th><th scope="col" class="m">Price</th><th scope="col" class="m">Result</th></tr></thead>
+<tbody>
+<tr><th scope="row"><time datetime="2026-10-14">Oct 14, 2026</time></th><td>BTC</td><td>Sell</td><td class="m">$81,710.13</td><td class="m neg">-$11.04</td></tr>
+<tr><th scope="row"><time datetime="2026-10-09">Oct 9, 2026</time></th><td>BTC</td><td>Buy</td><td class="m">$82,596.67</td><td class="m opened">added</td></tr>
+<tr><th scope="row"><time datetime="2026-10-07">Oct 7, 2026</time></th><td>ETH</td><td>Sell</td><td class="m">$2,557.51</td><td class="m neg">-$7.32</td></tr>
+<tr><th scope="row"><time datetime="2026-10-03">Oct 3, 2026</time></th><td>ETH</td><td>Buy</td><td class="m">$2,696.65</td><td class="m opened">opened</td></tr>
+<tr><th scope="row"><time datetime="2026-10-03">Oct 3, 2026</time></th><td>BTC</td><td>Buy</td><td class="m">$85,052.55</td><td class="m opened">opened</td></tr>
+<tr><th scope="row"><time datetime="2026-10-01">Oct 1, 2026</time></th><td>ETH</td><td>Sell</td><td class="m">$2,703.06</td><td class="m pos">+$9.41</td></tr>
+<tr><th scope="row"><time datetime="2026-10-01">Oct 1, 2026</time></th><td>BTC</td><td>Sell</td><td class="m">$84,787.66</td><td class="m neg">-$1.25</td></tr>
+<tr><th scope="row"><time datetime="2026-09-21">Sep 21, 2026</time></th><td>BTC</td><td>Buy</td><td class="m">$85,553.97</td><td class="m opened">opened</td></tr>
+<tr><th scope="row"><time datetime="2026-09-12">Sep 12, 2026</time></th><td>ETH</td><td>Buy</td><td class="m">$2,530.10</td><td class="m opened">opened</td></tr>
+<tr><th scope="row"><time datetime="2026-09-10">Sep 10, 2026</time></th><td>BTC</td><td>Sell</td><td class="m">$76,806.57</td><td class="m pos">+$2.16</td></tr>
+<tr><th scope="row"><time datetime="2026-09-05">Sep 5, 2026</time></th><td>ETH</td><td>Sell</td><td class="m">$2,479.45</td><td class="m pos">+$6.10</td></tr>
+<tr><th scope="row"><time datetime="2026-08-20">Aug 20, 2026</time></th><td>ETH</td><td>Buy</td><td class="m">$2,370.89</td><td class="m opened">opened</td></tr>
+<tr><th scope="row"><time datetime="2026-08-20">Aug 20, 2026</time></th><td>BTC</td><td>Buy</td><td class="m">$75,573.14</td><td class="m opened">opened</td></tr>
+</tbody></table>
+</div>
+</div>
+</details></li>
+<li><details id="system-crypto-trend-2x-futures">
+<summary class="row row-s">
+<h4 class="nm">Crypto trend, 2x futures</h4>
+<span class="ds">The same two coins through perpetual futures, contracts that follow a coin's price. A gain or a loss can be up to about twice the coin's move.</span>
+<span class="vn">On Coinbase Financial Markets (a US futures broker) since <time datetime="2026-10-10">Oct 10, 2026</time></span>
+<span class="st"><b>In cash</b> <span>since <time datetime="2026-10-14">Oct 14, 2026</time></span></span>
+<span class="strip" aria-hidden="true"><i class="wait" style="left:40.2%;width:59.8%"></i><i class="on" style="left:40.2%;width:3.1%"></i></span>
+<span class="ct"><span>1 <i>closed</i></span> <span>0 <i>won</i></span> <span>1 <i>lost</i></span></span>
+<span class="net neg"><i>net after fees </i>-$15.88 <small>-1.59%</small></span>
+</summary>
+<div class="detail">
+<div class="when" aria-hidden="true"><span class="axis"><span style="left:9.4%">Sep</span><span style="left:33.1%">Oct</span><span style="left:57.5%">Nov</span><span style="left:81.1%">Dec</span></span><span class="strip" aria-hidden="true"><i class="wait" style="left:40.2%;width:59.8%"></i><i class="on" style="left:40.2%;width:3.1%"></i></span><p><span><i class="on"></i>in its market</span> <span><i class="wait"></i>in cash or <span class="nb">T-bills</span></span></p></div>
+<div class="pairup">
+<dl class="facts"><div><dt>Holds now</dt><dd>Cash</dd></div><div><dt>About this list</dt><dd>A sell shows the result of the position it closed, after the fees for buying and selling. Dates are US Pacific time.</dd></div></dl>
+<table class="trades"><caption>Trades, newest first</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Asset</th><th scope="col">Side</th><th scope="col" class="m">Price</th><th scope="col" class="m">Result</th></tr></thead>
+<tbody>
+<tr><th scope="row"><time datetime="2026-10-14">Oct 14, 2026</time></th><td>BTC</td><td>Sell</td><td class="m">$81,620.00</td><td class="m neg">-$14.97</td></tr>
+<tr><th scope="row"><time datetime="2026-10-10">Oct 10, 2026</time></th><td>BTC</td><td>Buy</td><td class="m">$82,930.00</td><td class="m opened">opened</td></tr>
+</tbody></table>
+</div>
+</div>
+</details></li>
+<li><details id="system-nasdaq-trend-2x-fund">
+<summary class="row row-s">
+<h4 class="nm">Nasdaq trend, 2x fund</h4>
+<span class="ds">A fund (QLD) that aims for twice the daily move of the <span class="nb">Nasdaq-100</span> stock index. While the trend is down the money waits in a fund of <span class="nb">T-bills</span>, <span class="nb">short-term</span> US government debt.</span>
+<span class="vn">On Alpaca (a US broker) since <time datetime="2026-10-14">Oct 14, 2026</time></span>
+<span class="st"><b>In <span class="nb">T-bills</span></b> <span>since <time datetime="2026-11-16">Nov 16, 2026</time></span></span>
+<span class="strip" aria-hidden="true"><i class="wait" style="left:43.3%;width:56.7%"></i><i class="on" style="left:43.3%;width:18.1%"></i><i class="on" style="left:66.1%;width:0.8%"></i></span>
+<span class="ct"><span>2 <i>closed</i></span> <span>1 <i>won</i></span> <span>1 <i>lost</i></span></span>
+<span class="net neg"><i>net after fees </i>-$103.52 <small>-20.70%</small></span>
+</summary>
+<div class="detail">
+<div class="when" aria-hidden="true"><span class="axis"><span style="left:9.4%">Sep</span><span style="left:33.1%">Oct</span><span style="left:57.5%">Nov</span><span style="left:81.1%">Dec</span></span><span class="strip" aria-hidden="true"><i class="wait" style="left:43.3%;width:56.7%"></i><i class="on" style="left:43.3%;width:18.1%"></i><i class="on" style="left:66.1%;width:0.8%"></i></span><p><span><i class="on"></i>in its market</span> <span><i class="wait"></i>in cash or <span class="nb">T-bills</span></span></p></div>
+<div class="pairup">
+<dl class="facts"><div><dt>Holds now</dt><dd><span class="nb">T-bills</span></dd></div><div><dt>About this list</dt><dd>A sell shows the result of the position it closed, after the fee for selling. Dates are US Pacific time. <span class="nb">T-bills</span> are how this system holds cash, so they are not counted as a win or a loss.</dd></div></dl>
+<table class="trades"><caption>Trades, newest first</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Asset</th><th scope="col">Side</th><th scope="col" class="m">Price</th><th scope="col" class="m">Result</th></tr></thead>
+<tbody>
+<tr><th scope="row"><time datetime="2026-11-16">Nov 16, 2026</time></th><td>T-bills</td><td>Buy</td><td class="m">$100.56</td><td class="m opened">cash</td></tr>
+<tr><th scope="row"><time datetime="2026-11-13">Nov 13, 2026</time></th><td>QLD</td><td>Sell</td><td class="m">$79.59</td><td class="m pos">+$0.66</td></tr>
+<tr><th scope="row"><time datetime="2026-11-12">Nov 12, 2026</time></th><td>QLD</td><td>Buy</td><td class="m">$79.45</td><td class="m opened">opened</td></tr>
+<tr><th scope="row"><time datetime="2026-11-12">Nov 12, 2026</time></th><td>T-bills</td><td>Sell</td><td class="m">$100.52</td><td class="m opened">cash</td></tr>
+<tr><th scope="row"><time datetime="2026-11-06">Nov 6, 2026</time></th><td>T-bills</td><td>Buy</td><td class="m">$100.49</td><td class="m opened">cash</td></tr>
+<tr><th scope="row"><time datetime="2026-11-06">Nov 6, 2026</time></th><td>QLD</td><td>Sell</td><td class="m">$74.61</td><td class="m neg">-$106.04</td></tr>
+<tr><th scope="row"><time datetime="2026-10-14">Oct 14, 2026</time></th><td>QLD</td><td>Buy</td><td class="m">$94.95</td><td class="m opened">opened</td></tr>
+</tbody></table>
+</div>
+</div>
+</details></li>
+</ul>
+<p class="row row-s total"><span class="nm">All three systems</span> <span class="ds">Each since its own start</span>
+<span class="ct"><span>9 <i>closed</i></span> <span>4 <i>won</i></span> <span>5 <i>lost</i></span></span>
+<span class="net neg"><i>net after fees </i>-$121.87</span></p></div>
+</div>
+</div>
 </section>
-<section>
-<p class="kicker">Chart two</p>
-<h2>Can it forecast better than the price?</h2>
-<p>Every forecast this system makes is scored against what actually happened, next to the market price at the same moment. The measure is the Brier score, which is just the squared distance between the forecast and the truth. Lower is better. Beating the market price is the entire game, because the price is free and available to everyone.</p>
-<div class="panel wide"><svg class="chart" viewBox="0 0 720 236" role="img" aria-label="Brier score against the market, lower is better" preserveAspectRatio="xMidYMid meet"><text class="ax" x="0" y="12">FORECASTER</text><text class="ax" x="204" y="12">BRIER SCORE, LOWER IS BETTER</text><line x1="0" y1="18" x2="720" y2="18" stroke="#e6e2d8" stroke-width="1"/><text class="name" x="0" y="44">Trained pricer</text><text class="sub" x="0" y="61">852,937 settled markets, holdout</text><rect x="204" y="32" width="63.0" height="14" rx="2" fill="#b4552d"/><text class="sub" x="277.0" y="43.0">0.0464 this system</text><rect x="204" y="54" width="58.1" height="14" rx="2" fill="#9a9384"/><text class="sub" x="272.1" y="65.0">0.0428 market price</text><text class="name" x="0" y="110">Live shadow book</text><text class="sub" x="0" y="127">7,528 forecasts scored vs settlement</text><rect x="204" y="98" width="330.0" height="14" rx="2" fill="#b4552d"/><text class="sub" x="544.0" y="109.0">0.2431 this system</text><rect x="204" y="120" width="230.4" height="14" rx="2" fill="#9a9384"/><text class="sub" x="444.4" y="131.0">0.1697 market price</text><text class="name" x="0" y="176">Language model</text><text class="sub" x="0" y="193">9,293 forecasts scored vs settlement</text><rect x="204" y="164" width="214.9" height="14" rx="2" fill="#b4552d"/><text class="sub" x="428.9" y="175.0">0.1583 this system</text><rect x="204" y="186" width="97.3" height="14" rx="2" fill="#9a9384"/><text class="sub" x="311.3" y="197.0">0.0717 market price</text></svg></div><div class="panel narrow"><svg class="chart" viewBox="0 0 380 314" role="img" aria-label="Brier score against the market, lower is better" preserveAspectRatio="xMidYMid meet"><text class="ax" x="380" y="12" text-anchor="end">BRIER SCORE, LOWER IS BETTER</text><line x1="0" y1="16" x2="380" y2="16" stroke="#e6e2d8" stroke-width="1"/><text class="name" x="0" y="42">Trained pricer</text><text class="sub" x="0" y="59">852,937 settled markets, holdout</text><rect x="0" y="68" width="28.6" height="14" rx="2" fill="#b4552d"/><text class="sub" x="160.0" y="79.0">0.0464 this system</text><rect x="0" y="90" width="26.4" height="14" rx="2" fill="#9a9384"/><text class="sub" x="160.0" y="101.0">0.0428 market price</text><text class="name" x="0" y="136">Live shadow book</text><text class="sub" x="0" y="153">7,528 forecasts scored vs settlement</text><rect x="0" y="162" width="150.0" height="14" rx="2" fill="#b4552d"/><text class="sub" x="160.0" y="173.0">0.2431 this system</text><rect x="0" y="184" width="104.7" height="14" rx="2" fill="#9a9384"/><text class="sub" x="160.0" y="195.0">0.1697 market price</text><text class="name" x="0" y="230">Language model</text><text class="sub" x="0" y="247">9,293 forecasts scored vs settlement</text><rect x="0" y="256" width="97.7" height="14" rx="2" fill="#b4552d"/><text class="sub" x="160.0" y="267.0">0.1583 this system</text><rect x="0" y="278" width="44.2" height="14" rx="2" fill="#9a9384"/><text class="sub" x="160.0" y="289.0">0.0717 market price</text></svg></div>
-<p>So far the answer is no. On every desk measured, the market price is the better forecast. That result is published here at the same size as anything else. The live shadow book has scored 7,528 forecasts against settlement.</p>
+<section id="verify" class="op op-n" aria-labelledby="verify-title">
+<div class="plate stick"><div class="wrap">
+<h2 id="verify-title"><span>How to verify this page</span></h2>
+</div></div>
+<div class="wrap">
+<p class="opening">Anyone can claim a track record after the fact. So every version of this page is kept in public, and you can read what it said on any day it came out.</p>
+<div class="proof">
+<div><h3>Old versions stay public</h3><p>Every version of this page is a separate commit in a public GitHub repository. To change a past number I would have to rewrite that history, and any copy made before then would show it. Read the old versions in <a href="https://github.com/KidusB9/kalshi-quant-research/commits/main">the commit log</a>. The first one is from <time datetime="2026-08-26">August 26, 2026</time>. Kalshi results from before that day, and trend results from before <time datetime="2026-10-16">October 16, 2026</time>, were published later.</p></div>
+<div><h3>The numbers are also a data file</h3><p>Nearly all the numbers above are also in <a href="record.json">record.json</a>, with a note on how each one is counted and when that last changed. The commit log keeps the older files too, and the note says which ones can be compared.</p></div>
+<div><h3>Where the numbers come from</h3><p>Apart from the four markets described under "What is left out", every Kalshi position my programs have taken since <time datetime="2026-06-20">June 20, 2026</time> is counted. The figures come from the exchange's record of orders, fees and results, and from the lists of orders my programs keep. The trend figures come from each system's filled orders, fees and deposits.</p></div>
+<div><h3>Bad days are published too</h3><p>This page has come out on 114 of the 122 days since <time datetime="2026-08-26">August 26, 2026</time>, and the last day it missed was <time datetime="2026-09-25">September 25, 2026</time>. A missing day shows as a gap in the log. I never hold a day back because of its result.</p></div>
+<div><h3>What is not here</h3><p>The rules that decide each trade. I publish the results and keep the method to myself.</p></div>
+</div>
+</div>
 </section>
-<section>
-<p class="kicker">The graveyard</p>
-<h2>What was tested and killed</h2>
-<p>Most of the work here produced a negative result. These are the strategies that were built, measured, and switched off. They are listed because a record that only shows survivors is not a record.</p>
-<div class="kill"><h3>World Cup Poisson totals pricer</h3><p>Went 2 for 12 live and lost $18.60 on its only tournament. It sold fat-tailed deep unders and averaged more of them into a 10-0 runaway it had priced at 1 in 1,326. Retired July 19.</p></div>
-<div class="kill"><h3>Political event harvesting</h3><p>Backtested on 6,615 settled political markets across 953 price paths. Negative in every parameter cell, both halves of the sample, and every family. Removed July 15.</p></div>
-<div class="kill"><h3>Pre-game favorite convergence</h3><p>Looked profitable until the accounting was fixed. Once hidden stop-loss round trips were counted the true live record was about -$90 at a 67% win rate. Demoted to signal only on July 19 and still there.</p></div>
-<div class="kill"><h3>Crypto rung sniping</h3><p>The oracle half works: a free price read lands within $7.80 of the settlement print. The trade half does not exist. Across 9,063 observations the already-decided side asked exactly $1.00 in 100% of the final thirty seconds.</p></div>
-<div class="kill"><h3>Daily temperature ladders</h3><p>1,676 rungs that were already decided by the observation, over 68 days and 20 cities. The certain side was priced at exactly $1.00 in 100.0% of them. There was never a trade here.</p></div>
-<div class="kill"><h3>Hourly weather ladders</h3><p>A real edge, unreachable. Buying the decided side won 103 of 103 for +11.49 cents per contract, but the opportunity decays to zero in about four minutes and the fastest free feed publishes 123 to 154 seconds late. Signal only while the race is measured.</p></div>
-<div class="kill"><h3>Language model forecasting</h3><p>Scored against settlement on thousands of markets. The model loses to the market price by roughly double the Brier score. The chart above is the current standing.</p></div>
-</section>
-<section>
-<p class="kicker">Provenance</p>
-<h2>How to verify this page</h2>
-<p>Anyone can claim a track record after the fact. The defense against that is not a promise, it is a timestamp you do not control.</p>
-<ol class="steps">
-<li><strong>The commit history is the audit trail.</strong> Every version of this page is a separate commit, dated by GitHub, not by me. Rewriting a past number would mean rewriting history in public, and the previous version stays readable at <a href="https://github.com/KidusB9/kalshi-quant-research/commits/main">the commit log</a>.</li>
-<li><strong>Check the data file, not just the prose.</strong> The same numbers are published next to this page as <code>record.json</code>. Pull two dated versions and diff them; the daily change should reconcile.</li>
-<li><strong>The numbers come straight from my ledgers.</strong> Equity is the end-of-day mark recorded at the time. The settled records come from my risk system, which reads filled orders. Nothing here is reconstructed after the fact or recomputed from a nicer angle.</li>
-<li><strong>A bad day cannot be held back.</strong> The build runs every day and I never gate it on the result; a loss prints next to the wins and stays there. What the commit log shows is a commit on each day the record CHANGED, because an identical page produces no commit: the quiet days are quiet, not withheld. The current unbroken run of commits starts 26 September 2026; the earlier gaps are all in the log (29 June to 8 August, 10 to 25 August, 27 to 28 August, and six days in September 2026 when trading was paused and the page did not move).</li>
-</ol>
-<p>Behind this page right now: 5,776 portfolio risk snapshots, 0 positions open at the last mark, 145 daily equity marks.</p>
-<p>What is deliberately not here: entry rules, position sizing, risk limits, or anything else that would let a reader copy the system rather than check it. Results are public. The machinery is not.</p>
-</section>
+</main>
 <footer>
-<p><strong>Not financial advice.</strong> This page is a record of what my system did with one small account. It is published for the record and for no other purpose. It is not advice, not an offer, not a solicitation, and not a recommendation to trade anything.</p>
-<p class="fine">Past results are no guarantee of future results. Prediction markets and event contracts can lose the entire amount committed to a position. Sample sizes on this page are small, most of the measured strategies lost money, and no edge over market prices has been demonstrated. Numbers come straight from my internal ledgers and may contain errors. Nothing here has been audited by a third party.</p>
-<p class="fine">Every update to this page is a timestamped commit. Source of record: <a href="https://github.com/KidusB9/kalshi-quant-research/commits/main">the commit history</a>.</p>
-</footer></div>
+<div class="wrap">
+<p><strong>Not financial advice.</strong> This page is a record of what my trading systems did with a small amount of real money. It is not an offer or a recommendation to trade anything.</p>
+<p>Past results are no guarantee of future results. A yes-or-no contract can lose everything paid for it. The samples here are small, and nothing on this page proves that I can beat market prices. The numbers come from my own records, may contain errors and have not been audited by a third party.</p>
+<p>Source of record: <a href="https://github.com/KidusB9/kalshi-quant-research/commits/main">the commit history</a>.</p>
+</div>
+</footer>
 </body>
 </html>
