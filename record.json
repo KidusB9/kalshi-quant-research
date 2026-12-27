@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "disclaimer": "Not financial advice. Past results are no guarantee of future results. These numbers come from my own records, may contain errors and have not been audited by a third party.",
  "forecast_scores": [
   {
@@ -18,14 +18,14 @@
   },
   {
    "beats_market": false,
-   "brier": 0.156062,
-   "forecasts": 8037,
-   "market_brier": 0.070519,
+   "brier": 0.156004,
+   "forecasts": 8040,
+   "market_brier": 0.070492,
    "name": "Language model"
   }
  ],
  "kalshi": {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "counted_although_a_fault_touched_them": {
    "markets": 3,
    "net_usd": 1.03
@@ -33,9 +33,9 @@
   "first_trade": "2026-06-20",
   "last_30_days": {
    "lost": 8,
-   "net_usd": 54.91,
-   "settled": 97,
-   "won": 89
+   "net_usd": 50.77,
+   "settled": 87,
+   "won": 79
   },
   "left_out_of_every_total": {
    "not_yet_checked": {
@@ -46,7 +46,7 @@
     "net_usd": 129.99
    }
   },
-  "open_positions": 0,
+  "open_positions": 1,
   "split": {
    "kinds_of_market": [
     {
@@ -703,7 +703,7 @@
   "trend_systems": "Each net is the change in the value of the account since its system started, after fees, with deposits taken out. The result of a trade has the fee for selling in it, and for the futures the fee for buying too. It leaves out interest and the regular payments on the futures, so the sum of the trades can differ a little from the net. Dates are US Pacific time."
  },
  "posted": {
-  "days": 114,
+  "days": 115,
   "missed": [
    "2026-08-27",
    "2026-08-28",
@@ -714,7 +714,7 @@
    "2026-09-23",
    "2026-09-25"
   ],
-  "of": 122,
+  "of": 123,
   "since": "2026-08-26"
  },
  "schema": 3,
@@ -729,7 +729,7 @@
     "lost": 3,
     "name": "Crypto trend, spot",
     "net_since_start_pct": -0.19,
-    "net_since_start_usd": -2.47,
+    "net_since_start_usd": -2.46,
     "open": [],
     "running": true,
     "trades": [
@@ -925,6 +925,6 @@
     "won": 1
    }
   ],
-  "total_since_each_start_usd": -121.87
+  "total_since_each_start_usd": -121.86
  }
 }
