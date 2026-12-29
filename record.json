@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "disclaimer": "Not financial advice. Past results are no guarantee of future results. These numbers come from my own records, may contain errors and have not been audited by a third party.",
  "forecast_scores": [
   {
@@ -11,21 +11,21 @@
   },
   {
    "beats_market": false,
-   "brier": 0.243306,
-   "forecasts": 7534,
-   "market_brier": 0.169744,
+   "brier": 0.242844,
+   "forecasts": 7611,
+   "market_brier": 0.169842,
    "name": "Practice model"
   },
   {
    "beats_market": false,
-   "brier": 0.156004,
-   "forecasts": 8040,
-   "market_brier": 0.070492,
+   "brier": 0.155829,
+   "forecasts": 8049,
+   "market_brier": 0.070414,
    "name": "Language model"
   }
  ],
  "kalshi": {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "counted_although_a_fault_touched_them": {
    "markets": 3,
    "net_usd": 1.03
@@ -33,7 +33,7 @@
   "first_trade": "2026-06-20",
   "last_30_days": {
    "lost": 8,
-   "net_usd": 50.18,
+   "net_usd": 50.74,
    "settled": 81,
    "won": 73
   },
@@ -46,7 +46,7 @@
     "net_usd": 129.99
    }
   },
-  "open_positions": 2,
+  "open_positions": 0,
   "split": {
    "kinds_of_market": [
     {
@@ -383,9 +383,9 @@
    "settled": 923,
    "settled_since": {
     "lost": 5,
-    "net_usd": 50.12,
-    "settled": 69,
-    "won": 64
+    "net_usd": 51.03,
+    "settled": 74,
+    "won": 69
    },
    "strategies": [
     {
@@ -690,9 +690,9 @@
   },
   "total": {
    "lost": 207,
-   "net_usd": -84.55,
-   "settled": 992,
-   "won": 785
+   "net_usd": -83.64,
+   "settled": 997,
+   "won": 790
   }
  },
  "method": {
@@ -703,7 +703,7 @@
   "trend_systems": "Each net is the change in the value of the account since its system started, after fees, with deposits taken out. The result of a trade has the fee for selling in it, and for the futures the fee for buying too. It leaves out interest and the regular payments on the futures, so the sum of the trades can differ a little from the net. Dates are US Pacific time."
  },
  "posted": {
-  "days": 116,
+  "days": 117,
   "missed": [
    "2026-08-27",
    "2026-08-28",
@@ -714,13 +714,13 @@
    "2026-09-23",
    "2026-09-25"
   ],
-  "of": 124,
+  "of": 125,
   "since": "2026-08-26"
  },
  "schema": 3,
  "site": "https://kidusb9.github.io/kalshi-quant-research/",
  "trend_systems": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "available": true,
   "systems": [
    {
