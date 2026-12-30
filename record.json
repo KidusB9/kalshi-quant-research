@@ -40,10 +40,6 @@
   "left_out_of_every_total": {
    "not_yet_checked": {
     "markets": 0
-   },
-   "world_cup_fault": {
-    "markets": 4,
-    "net_usd": 129.99
    }
   },
   "open_positions": 1,
@@ -59,11 +55,11 @@
        "won": 59
       },
       {
-       "lost": 31,
+       "lost": 33,
        "name": "Soccer",
-       "net_usd": -0.5,
-       "settled": 82,
-       "won": 51
+       "net_usd": 129.49,
+       "settled": 86,
+       "won": 53
       },
       {
        "lost": 31,
@@ -101,11 +97,11 @@
        "won": 6
       }
      ],
-     "lost": 115,
+     "lost": 117,
      "name": "Sports",
-     "net_usd": -38.97,
-     "settled": 346,
-     "won": 231
+     "net_usd": 91.02,
+     "settled": 350,
+     "won": 233
     },
     {
      "items": [
@@ -378,9 +374,9 @@
      "won": 1
     }
    ],
-   "lost": 202,
-   "net_usd": -134.67,
-   "settled": 923,
+   "lost": 204,
+   "net_usd": -4.68,
+   "settled": 927,
    "settled_since": {
     "lost": 5,
     "net_usd": 52.16,
@@ -647,10 +643,10 @@
     {
      "first_trade": "2026-06",
      "last_trade": "2026-10",
-     "lost": 77,
+     "lost": 79,
      "name": "Smaller experiments",
-     "net_usd": -45.4,
-     "settled": 115,
+     "net_usd": 84.59,
+     "settled": 119,
      "status": "Idle",
      "traded": [
       {
@@ -668,35 +664,35 @@
        "won": 10
       },
       {
+       "lost": 13,
+       "name": "World Cup goals",
+       "net_usd": 113.72,
+       "settled": 20,
+       "won": 7
+      },
+      {
        "lost": 19,
        "name": "Hourly temperatures",
        "net_usd": -15.39,
        "settled": 19,
        "won": 0
-      },
-      {
-       "lost": 11,
-       "name": "World Cup goals",
-       "net_usd": -16.27,
-       "settled": 16,
-       "won": 5
       }
      ],
-     "won": 38
+     "won": 40
     }
    ],
    "through": "2026-11-30",
-   "won": 721
+   "won": 723
   },
   "total": {
-   "lost": 207,
-   "net_usd": -82.51,
-   "settled": 999,
-   "won": 792
+   "lost": 209,
+   "net_usd": 47.48,
+   "settled": 1003,
+   "won": 794
   }
  },
  "method": {
-  "change": "Files with a schema number below 3, the last one from December 25, 2026, took the Kalshi totals from my risk log, which missed some markets and charged some fees twice. They also counted one sale of T-bills as a won trade, booked small jumps of the cash balance as deposits, counted some language model forecasts more than once and gave October 11 as the start of two trend systems instead of the day of their first trade. The pages of those days also put the loss of the first sports strategy at about $90, which was $25.77, and said it had not traded since July 19, but a version that trades far less often started later that month. Compare those files with each other and not with this one.",
+  "change": "Files with a schema number below 3, the last one from December 25, 2026, took the Kalshi totals from my risk log, which missed some markets and charged some fees twice. They also counted one sale of T-bills as a won trade, booked small jumps of the cash balance as deposits, counted some language model forecasts more than once and gave October 11 as the start of two trend systems instead of the day of their first trade. The pages of those days also put the loss of the first sports strategy at about $90, which was $25.77, and said it had not traded since July 19, but a version that trades far less often started later that month. Compare those files with each other and not with this one. Files with schema number 3 that list a world_cup_fault, from December 25 to 29, 2026, left four World Cup markets out of every total. They made $129.99 and are counted now, so the Kalshi net rose by that much without a new trade.",
   "forecast_scores": "Each forecast is scored once, against the market price at the time it was made. The score is the average squared gap between the forecast and the result, so lower is better.",
   "kalshi": "Every market my programs have traded with real money is counted once, except the ones under left_out_of_every_total. The figures come from the exchange's record of filled orders, fees and results, and from the lists of orders my programs keep. The net is what came back minus what was paid, after fees. A market that made money after fees is won, any other is lost. Dates are US Pacific time.",
   "split": "The total, the last 30 days and the number of open positions are from the day of this file. The figures by strategy and by kind of market run through the date given with them and are updated once a month, because a daily split would show single positions.",
