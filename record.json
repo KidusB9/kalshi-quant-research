@@ -725,7 +725,7 @@
     "lost": 3,
     "name": "Crypto trend, spot",
     "net_since_start_pct": -0.19,
-    "net_since_start_usd": -2.44,
+    "net_since_start_usd": -2.43,
     "open": [],
     "running": true,
     "trades": [
@@ -921,6 +921,6 @@
     "won": 1
    }
   ],
-  "total_since_each_start_usd": -121.72
+  "total_since_each_start_usd": -121.71
  }
 }
