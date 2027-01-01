@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "disclaimer": "Not financial advice. Past results are no guarantee of future results. These numbers come from my own records, may contain errors and have not been audited by a third party.",
  "forecast_scores": [
   {
@@ -11,21 +11,21 @@
   },
   {
    "beats_market": false,
-   "brier": 0.242661,
-   "forecasts": 7646,
-   "market_brier": 0.170069,
+   "brier": 0.244253,
+   "forecasts": 7835,
+   "market_brier": 0.170642,
    "name": "Practice model"
   },
   {
    "beats_market": false,
-   "brier": 0.155753,
-   "forecasts": 8062,
-   "market_brier": 0.070478,
+   "brier": 0.155391,
+   "forecasts": 8081,
+   "market_brier": 0.070315,
    "name": "Language model"
   }
  ],
  "kalshi": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "counted_although_a_fault_touched_them": {
    "markets": 3,
    "net_usd": 1.03
@@ -33,9 +33,9 @@
   "first_trade": "2026-06-20",
   "last_30_days": {
    "lost": 5,
-   "net_usd": 52.32,
-   "settled": 77,
-   "won": 72
+   "net_usd": 54.03,
+   "settled": 75,
+   "won": 70
   },
   "left_out_of_every_total": {
    "not_yet_checked": {
@@ -379,9 +379,9 @@
    "settled": 927,
    "settled_since": {
     "lost": 5,
-    "net_usd": 52.3,
-    "settled": 77,
-    "won": 72
+    "net_usd": 54.38,
+    "settled": 79,
+    "won": 74
    },
    "strategies": [
     {
@@ -686,9 +686,9 @@
   },
   "total": {
    "lost": 209,
-   "net_usd": 47.62,
-   "settled": 1004,
-   "won": 795
+   "net_usd": 49.7,
+   "settled": 1006,
+   "won": 797
   }
  },
  "method": {
@@ -699,7 +699,7 @@
   "trend_systems": "Each net is the change in the value of the account since its system started, after fees, with deposits taken out. The result of a trade has the fee for selling in it, and for the futures the fee for buying too. It leaves out interest and the regular payments on the futures, so the sum of the trades can differ a little from the net. Dates are US Pacific time."
  },
  "posted": {
-  "days": 119,
+  "days": 120,
   "missed": [
    "2026-08-27",
    "2026-08-28",
@@ -710,13 +710,13 @@
    "2026-09-23",
    "2026-09-25"
   ],
-  "of": 127,
+  "of": 128,
   "since": "2026-08-26"
  },
  "schema": 3,
  "site": "https://kidusb9.github.io/kalshi-quant-research/",
  "trend_systems": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "available": true,
   "systems": [
    {
@@ -725,7 +725,7 @@
     "lost": 3,
     "name": "Crypto trend, spot",
     "net_since_start_pct": -0.19,
-    "net_since_start_usd": -2.43,
+    "net_since_start_usd": -2.46,
     "open": [],
     "running": true,
     "trades": [
@@ -857,8 +857,8 @@
     "live_since": "2026-10-14",
     "lost": 1,
     "name": "Nasdaq trend, 2x fund",
-    "net_since_start_pct": -20.68,
-    "net_since_start_usd": -103.4,
+    "net_since_start_pct": -20.63,
+    "net_since_start_usd": -103.17,
     "open": [
      {
       "asset": "T-bills",
@@ -921,6 +921,6 @@
     "won": 1
    }
   ],
-  "total_since_each_start_usd": -121.71
+  "total_since_each_start_usd": -121.51
  }
 }
