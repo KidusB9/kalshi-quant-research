@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "disclaimer": "Not financial advice. Past results are no guarantee of future results. These numbers come from my own records, may contain errors and have not been audited by a third party.",
  "forecast_scores": [
   {
@@ -11,21 +11,21 @@
   },
   {
    "beats_market": false,
-   "brier": 0.244253,
-   "forecasts": 7835,
-   "market_brier": 0.170642,
+   "brier": 0.244513,
+   "forecasts": 7875,
+   "market_brier": 0.170254,
    "name": "Practice model"
   },
   {
    "beats_market": false,
-   "brier": 0.155391,
-   "forecasts": 8081,
-   "market_brier": 0.070315,
+   "brier": 0.151976,
+   "forecasts": 8263,
+   "market_brier": 0.068773,
    "name": "Language model"
   }
  ],
  "kalshi": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "counted_although_a_fault_touched_them": {
    "markets": 3,
    "net_usd": 1.03
@@ -33,16 +33,16 @@
   "first_trade": "2026-06-20",
   "last_30_days": {
    "lost": 5,
-   "net_usd": 54.03,
-   "settled": 75,
-   "won": 70
+   "net_usd": 51.31,
+   "settled": 72,
+   "won": 67
   },
   "left_out_of_every_total": {
    "not_yet_checked": {
     "markets": 0
    }
   },
-  "open_positions": 0,
+  "open_positions": 1,
   "split": {
    "kinds_of_market": [
     {
@@ -108,9 +108,9 @@
       {
        "lost": 12,
        "name": "US House",
-       "net_usd": -2.71,
-       "settled": 121,
-       "won": 109
+       "net_usd": -2.24,
+       "settled": 123,
+       "won": 111
       },
       {
        "lost": 2,
@@ -129,9 +129,9 @@
      ],
      "lost": 16,
      "name": "Elections",
-     "net_usd": 1.39,
-     "settled": 148,
-     "won": 132
+     "net_usd": 1.86,
+     "settled": 150,
+     "won": 134
     },
     {
      "items": [
@@ -194,6 +194,50 @@
     {
      "items": [
       {
+       "lost": 4,
+       "name": "Crude oil",
+       "net_usd": -180.92,
+       "settled": 46,
+       "won": 42
+      },
+      {
+       "lost": 2,
+       "name": "Gold",
+       "net_usd": -32.9,
+       "settled": 21,
+       "won": 19
+      },
+      {
+       "lost": 1,
+       "name": "Silver",
+       "net_usd": 57.75,
+       "settled": 16,
+       "won": 15
+      },
+      {
+       "lost": 0,
+       "name": "Natural gas",
+       "net_usd": 46.86,
+       "settled": 15,
+       "won": 15
+      },
+      {
+       "lost": 1,
+       "name": "Copper",
+       "net_usd": 84.38,
+       "settled": 12,
+       "won": 11
+      }
+     ],
+     "lost": 8,
+     "name": "Commodity prices",
+     "net_usd": -24.83,
+     "settled": 110,
+     "won": 102
+    },
+    {
+     "items": [
+      {
        "lost": 13,
        "name": "Daily high temperature",
        "net_usd": -8.1,
@@ -231,99 +275,55 @@
     {
      "items": [
       {
-       "lost": 4,
-       "name": "Crude oil",
-       "net_usd": -182.93,
-       "settled": 30,
-       "won": 26
-      },
-      {
-       "lost": 1,
-       "name": "Gold",
-       "net_usd": -32.76,
-       "settled": 15,
-       "won": 14
-      },
-      {
-       "lost": 0,
-       "name": "Natural gas",
-       "net_usd": 17.81,
-       "settled": 9,
-       "won": 9
-      },
-      {
-       "lost": 1,
-       "name": "Silver",
-       "net_usd": 41.79,
-       "settled": 9,
-       "won": 8
-      },
-      {
-       "lost": 0,
-       "name": "Copper",
-       "net_usd": 81.96,
-       "settled": 6,
-       "won": 6
-      }
-     ],
-     "lost": 6,
-     "name": "Commodity prices",
-     "net_usd": -74.13,
-     "settled": 69,
-     "won": 63
-    },
-    {
-     "items": [
-      {
        "lost": 3,
        "name": "Gasoline and diesel prices",
-       "net_usd": -0.73,
-       "settled": 35,
-       "won": 32
+       "net_usd": 0.35,
+       "settled": 44,
+       "won": 41
       },
       {
        "lost": 1,
        "name": "Economic reports",
-       "net_usd": 3.42,
-       "settled": 15,
-       "won": 14
+       "net_usd": 4.19,
+       "settled": 20,
+       "won": 19
       },
       {
-       "lost": 0,
+       "lost": 3,
        "name": "Airport passenger counts",
-       "net_usd": 5.9,
-       "settled": 11,
-       "won": 11
+       "net_usd": 3.99,
+       "settled": 19,
+       "won": 16
       }
      ],
-     "lost": 4,
+     "lost": 7,
      "name": "Economy, fuel and travel",
-     "net_usd": 8.59,
-     "settled": 61,
-     "won": 57
+     "net_usd": 8.53,
+     "settled": 83,
+     "won": 76
     },
     {
      "items": [
       {
        "lost": 1,
        "name": "Approval ratings",
-       "net_usd": 8.71,
-       "settled": 16,
-       "won": 15
+       "net_usd": 8.88,
+       "settled": 18,
+       "won": 17
       },
       {
        "lost": 1,
        "name": "Other questions",
-       "net_usd": -2.73,
-       "settled": 6,
-       "won": 5
+       "net_usd": -2.63,
+       "settled": 7,
+       "won": 6
       }
      ],
      "lost": 2,
      "name": "Politics and world events",
-     "net_usd": 5.98,
-     "settled": 22,
-     "won": 20
+     "net_usd": 6.25,
+     "settled": 25,
+     "won": 23
     },
     {
      "items": [
@@ -374,70 +374,70 @@
      "won": 1
     }
    ],
-   "lost": 204,
-   "net_usd": -4.68,
-   "settled": 927,
+   "lost": 209,
+   "net_usd": 45.3,
+   "settled": 995,
    "settled_since": {
-    "lost": 5,
-    "net_usd": 54.38,
-    "settled": 79,
-    "won": 74
+    "lost": 0,
+    "net_usd": 4.4,
+    "settled": 11,
+    "won": 11
    },
    "strategies": [
     {
      "first_trade": "2026-10",
      "last_trade": null,
-     "lost": 6,
+     "lost": 8,
      "name": "Daily commodity prices",
-     "net_usd": -74.13,
-     "settled": 69,
+     "net_usd": -24.83,
+     "settled": 110,
      "status": "Running",
      "traded": [
       {
        "lost": 4,
        "name": "Crude oil",
-       "net_usd": -182.93,
-       "settled": 30,
-       "won": 26
+       "net_usd": -180.92,
+       "settled": 46,
+       "won": 42
       },
       {
-       "lost": 1,
+       "lost": 2,
        "name": "Gold",
-       "net_usd": -32.76,
-       "settled": 15,
-       "won": 14
-      },
-      {
-       "lost": 0,
-       "name": "Natural gas",
-       "net_usd": 17.81,
-       "settled": 9,
-       "won": 9
+       "net_usd": -32.9,
+       "settled": 21,
+       "won": 19
       },
       {
        "lost": 1,
        "name": "Silver",
-       "net_usd": 41.79,
-       "settled": 9,
-       "won": 8
+       "net_usd": 57.75,
+       "settled": 16,
+       "won": 15
       },
       {
        "lost": 0,
+       "name": "Natural gas",
+       "net_usd": 46.86,
+       "settled": 15,
+       "won": 15
+      },
+      {
+       "lost": 1,
        "name": "Copper",
-       "net_usd": 81.96,
-       "settled": 6,
-       "won": 6
+       "net_usd": 84.38,
+       "settled": 12,
+       "won": 11
       }
      ],
-     "won": 63
+     "won": 102
     },
     {
      "first_trade": "2026-10",
      "last_trade": null,
-     "lost": 28,
+     "lost": 31,
      "name": "Everyday events",
-     "net_usd": 8.21,
-     "settled": 255,
+     "net_usd": 8.65,
+     "settled": 281,
      "status": "Running",
      "traded": [
       {
@@ -448,11 +448,18 @@
        "won": 70
       },
       {
-       "lost": 4,
+       "lost": 7,
        "name": "Economy, fuel and travel",
-       "net_usd": 8.59,
-       "settled": 61,
-       "won": 57
+       "net_usd": 8.53,
+       "settled": 83,
+       "won": 76
+      },
+      {
+       "lost": 1,
+       "name": "Elections",
+       "net_usd": 0.67,
+       "settled": 32,
+       "won": 31
       },
       {
        "lost": 3,
@@ -462,18 +469,11 @@
        "won": 29
       },
       {
-       "lost": 1,
-       "name": "Elections",
-       "net_usd": 0.44,
-       "settled": 31,
-       "won": 30
-      },
-      {
        "lost": 2,
        "name": "Politics and world events",
-       "net_usd": 5.98,
-       "settled": 22,
-       "won": 20
+       "net_usd": 6.25,
+       "settled": 25,
+       "won": 23
       },
       {
        "lost": 1,
@@ -490,23 +490,23 @@
        "won": 10
       }
      ],
-     "won": 227
+     "won": 250
     },
     {
      "first_trade": "2026-10",
      "last_trade": "2026-10",
      "lost": 13,
      "name": "2026 midterm elections",
-     "net_usd": 0.99,
-     "settled": 115,
+     "net_usd": 1.23,
+     "settled": 116,
      "status": "Finished",
      "traded": [
       {
        "lost": 11,
        "name": "US House",
-       "net_usd": -3.01,
-       "settled": 91,
-       "won": 80
+       "net_usd": -2.77,
+       "settled": 92,
+       "won": 81
       },
       {
        "lost": 0,
@@ -523,7 +523,7 @@
        "won": 7
       }
      ],
-     "won": 102
+     "won": 103
     },
     {
      "first_trade": "2026-10",
@@ -681,8 +681,8 @@
      "won": 40
     }
    ],
-   "through": "2026-11-30",
-   "won": 723
+   "through": "2026-12-25",
+   "won": 786
   },
   "total": {
    "lost": 209,
@@ -699,7 +699,7 @@
   "trend_systems": "Each net is the change in the value of the account since its system started, after fees, with deposits taken out. The result of a trade has the fee for selling in it, and for the futures the fee for buying too. It leaves out interest and the regular payments on the futures, so the sum of the trades can differ a little from the net. Dates are US Pacific time."
  },
  "posted": {
-  "days": 120,
+  "days": 121,
   "missed": [
    "2026-08-27",
    "2026-08-28",
@@ -710,7 +710,7 @@
    "2026-09-23",
    "2026-09-25"
   ],
-  "of": 128,
+  "of": 129,
   "since": "2026-08-26"
  },
  "schema": 3,
@@ -724,8 +724,8 @@
     "live_since": "2026-08-20",
     "lost": 3,
     "name": "Crypto trend, spot",
-    "net_since_start_pct": -0.19,
-    "net_since_start_usd": -2.46,
+    "net_since_start_pct": -0.2,
+    "net_since_start_usd": -2.48,
     "open": [],
     "running": true,
     "trades": [
@@ -832,7 +832,7 @@
     "net_since_start_pct": -1.59,
     "net_since_start_usd": -15.88,
     "open": [],
-    "running": true,
+    "running": false,
     "trades": [
      {
       "asset": "BTC",
@@ -921,6 +921,6 @@
     "won": 1
    }
   ],
-  "total_since_each_start_usd": -121.51
+  "total_since_each_start_usd": -121.53
  }
 }
